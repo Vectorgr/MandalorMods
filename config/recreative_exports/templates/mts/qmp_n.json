@@ -1,0 +1,42 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:qmp_n"
+    ],
+    "icon": "mts:qmp_n.humvee4_5",
+    "remove_items": [],
+    "add_items": [
+      "mts:qmp_n.humvee",
+      "mts:qmp_n.humvee4",
+      "mts:qmp_n.humvee4_1",
+      "mts:qmp_n.humvee4_2",
+      "mts:qmp_n.humvee4_3",
+      "mts:qmp_n.humvee4_4",
+      "mts:qmp_n.humvee4_5",
+      "mts:qmp_n.humvee_1",
+      "mts:qmp_n.humvee_2",
+      "mts:qmp_n.humvee_3",
+      "mts:qmp_n.humvee_4",
+      "mts:qmp_n.humvee_5",
+      "mts:qmp_n.maxxpro",
+      "mts:qmp_n.maxxpro_dshk",
+      "mts:qmp_n.maxxpro_m2",
+      "mts:qmp_n.maxxpro_mk19",
+      "mts:qmp_n.bredly",
+      "mts:qmp_n.bredly1",
+      "mts:qmp_n.bredly3",
+      "mts:qmp_n.cv9035",
+      "mts:qmp_n.leopard2a5",
+      "mts:qmp_n.leopard2a6",
+      "mts:qmp_n.leopard2a7",
+      "mts:qmp_n.leopard2a7hu",
+      "mts:qmp_n.m1a2_sep2",
+      "mts:qmp_n.m60tts",
+      "mts:qmp_n.ah1z",
+      "mts:qmp_n.tow",
+      "mts:qmp_n.towbase"
+    ],
+    "order": []
+  }
+]

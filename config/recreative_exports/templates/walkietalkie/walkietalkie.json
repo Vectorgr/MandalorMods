@@ -1,0 +1,20 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "walkietalkie:walkietalkie"
+    ],
+    "icon": "walkietalkie:wooden_walkietalkie",
+    "remove_items": [],
+    "add_items": [
+      "walkietalkie:wooden_walkietalkie",
+      "walkietalkie:stone_walkietalkie",
+      "walkietalkie:iron_walkietalkie",
+      "walkietalkie:golden_walkietalkie",
+      "walkietalkie:diamond_walkietalkie",
+      "walkietalkie:netherite_walkietalkie",
+      "walkietalkie:speaker"
+    ],
+    "order": []
+  }
+]

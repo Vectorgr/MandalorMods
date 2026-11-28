@@ -1,0 +1,35 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:ah1g"
+    ],
+    "icon": "mts:ah1g.cobra",
+    "remove_items": [],
+    "add_items": [
+      "mts:ah1g.cobra",
+      "mts:ah1g.cobra_arctic",
+      "mts:ah1g.cobra_blacktail",
+      "mts:ah1g.cobra_desert",
+      "mts:ah1g.cobra_jungle",
+      "mts:ah1g.cobra_marine",
+      "mts:ah1g.cobra_shark",
+      "mts:ah1g.cobra_trainer",
+      "mts:ah1g.cobra_lockbox",
+      "mts:ah1g.cobra_nose_camera",
+      "mts:ah1g.cobra_nose_standard",
+      "mts:ah1g.cobra_rocket_pod",
+      "mts:ah1g.cobra_rotor",
+      "mts:ah1g.cobra_rotor_4",
+      "mts:ah1g.cobra_skid",
+      "mts:ah1g.cobra_tow_launcher",
+      "mts:ah1g.cobra_turbine",
+      "mts:ah1g.cobra_turret_basic",
+      "mts:ah1g.cobra_turret_fire",
+      "mts:ah1g.gunpod_cobra",
+      "mts:ah1g.seat_none",
+      "mts:ah1g.tow_rocket"
+    ],
+    "order": []
+  }
+]

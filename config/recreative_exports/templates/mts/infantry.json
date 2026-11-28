@@ -1,0 +1,34 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:infantry"
+    ],
+    "icon": "mts:infantry.browning",
+    "remove_items": [],
+    "add_items": [
+      "mts:infantry.baseplate",
+      "mts:infantry.browning",
+      "mts:infantry.m20",
+      "mts:infantry.m40",
+      "mts:infantry.milan_tripod",
+      "mts:infantry.mk20mod0",
+      "mts:infantry.skysweeper_grey",
+      "mts:infantry.skysweeper_olive",
+      "mts:infantry.skysweeper_sand",
+      "mts:infantry.solothurn",
+      "mts:infantry.106mm_he",
+      "mts:infantry.106mm_heat",
+      "mts:infantry.40mm_buckshot",
+      "mts:infantry.40mm_he",
+      "mts:infantry.40mm_smoke",
+      "mts:infantry.75mm_he",
+      "mts:infantry.75mm_heat",
+      "mts:infantry.75mm_long_prox",
+      "mts:infantry.bullet20mm_mag",
+      "mts:infantry.bullet50cal",
+      "mts:infantry.milan"
+    ],
+    "order": []
+  }
+]

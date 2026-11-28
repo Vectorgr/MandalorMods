@@ -1,0 +1,157 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "chiselsandbits:main"
+    ],
+    "icon": "chiselsandbits:chisel_netherite",
+    "remove_items": [],
+    "add_items": [
+      "chiselsandbits:chisel_stone",
+      "chiselsandbits:chisel_iron",
+      "chiselsandbits:chisel_gold",
+      "chiselsandbits:chisel_diamond",
+      "chiselsandbits:chisel_netherite",
+      "chiselsandbits:bit_bag",
+      {
+        "item": "chiselsandbits:bit_bag_dyed",
+        "components": {
+          "minecraft:custom_data": {
+            "color": "white"
+          }
+        }
+      },
+      {
+        "item": "chiselsandbits:bit_bag_dyed",
+        "components": {
+          "minecraft:custom_data": {
+            "color": "orange"
+          }
+        }
+      },
+      {
+        "item": "chiselsandbits:bit_bag_dyed",
+        "components": {
+          "minecraft:custom_data": {
+            "color": "magenta"
+          }
+        }
+      },
+      {
+        "item": "chiselsandbits:bit_bag_dyed",
+        "components": {
+          "minecraft:custom_data": {
+            "color": "light_blue"
+          }
+        }
+      },
+      {
+        "item": "chiselsandbits:bit_bag_dyed",
+        "components": {
+          "minecraft:custom_data": {
+            "color": "yellow"
+          }
+        }
+      },
+      {
+        "item": "chiselsandbits:bit_bag_dyed",
+        "components": {
+          "minecraft:custom_data": {
+            "color": "lime"
+          }
+        }
+      },
+      {
+        "item": "chiselsandbits:bit_bag_dyed",
+        "components": {
+          "minecraft:custom_data": {
+            "color": "pink"
+          }
+        }
+      },
+      {
+        "item": "chiselsandbits:bit_bag_dyed",
+        "components": {
+          "minecraft:custom_data": {
+            "color": "gray"
+          }
+        }
+      },
+      {
+        "item": "chiselsandbits:bit_bag_dyed",
+        "components": {
+          "minecraft:custom_data": {
+            "color": "light_gray"
+          }
+        }
+      },
+      {
+        "item": "chiselsandbits:bit_bag_dyed",
+        "components": {
+          "minecraft:custom_data": {
+            "color": "cyan"
+          }
+        }
+      },
+      {
+        "item": "chiselsandbits:bit_bag_dyed",
+        "components": {
+          "minecraft:custom_data": {
+            "color": "purple"
+          }
+        }
+      },
+      {
+        "item": "chiselsandbits:bit_bag_dyed",
+        "components": {
+          "minecraft:custom_data": {
+            "color": "blue"
+          }
+        }
+      },
+      {
+        "item": "chiselsandbits:bit_bag_dyed",
+        "components": {
+          "minecraft:custom_data": {
+            "color": "brown"
+          }
+        }
+      },
+      {
+        "item": "chiselsandbits:bit_bag_dyed",
+        "components": {
+          "minecraft:custom_data": {
+            "color": "green"
+          }
+        }
+      },
+      {
+        "item": "chiselsandbits:bit_bag_dyed",
+        "components": {
+          "minecraft:custom_data": {
+            "color": "red"
+          }
+        }
+      },
+      {
+        "item": "chiselsandbits:bit_bag_dyed",
+        "components": {
+          "minecraft:custom_data": {
+            "color": "black"
+          }
+        }
+      },
+      "chiselsandbits:magnifying_glass",
+      "chiselsandbits:bit_storage",
+      "chiselsandbits:modification_table",
+      "chiselsandbits:measuring_tape",
+      "chiselsandbits:pattern_single_use",
+      "chiselsandbits:pattern_multi_use",
+      "chiselsandbits:quill",
+      "chiselsandbits:sealant",
+      "chiselsandbits:chiseled_printer",
+      "chiselsandbits:monocle"
+    ],
+    "order": []
+  }
+]

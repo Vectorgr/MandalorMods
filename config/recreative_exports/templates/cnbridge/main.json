@@ -1,0 +1,19 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "cnbridge:main"
+    ],
+    "icon": "cnbridge:dimensional_drive",
+    "remove_items": [],
+    "add_items": [
+      "cnbridge:dimensional_drive",
+      "cnbridge:debug_dimensional_drive",
+      "cnbridge:telemetry_reader",
+      "cnbridge:altitude_sensor",
+      "cnbridge:gyroscope",
+      "cnbridge:thruster"
+    ],
+    "order": []
+  }
+]

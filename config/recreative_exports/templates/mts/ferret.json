@@ -1,0 +1,29 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:ferret"
+    ],
+    "icon": "mts:ferret.ferret_olive",
+    "remove_items": [],
+    "add_items": [
+      "mts:ferret.ferret_brown",
+      "mts:ferret.ferret_desert",
+      "mts:ferret.ferret_desert_bicolour",
+      "mts:ferret.ferret_green",
+      "mts:ferret.ferret_olive",
+      "mts:ferret.ferret_olive_2",
+      "mts:ferret.ferret_olive_bicolour",
+      "mts:ferret.ferret_un",
+      "mts:ferret.ferret_cargobed",
+      "mts:ferret.ferret_engine",
+      "mts:ferret.ferret_mk5turret",
+      "mts:ferret.ferret_spotlight",
+      "mts:ferret.ferret_storage",
+      "mts:ferret.ferret_turret",
+      "mts:ferret.ferret_wheel",
+      "mts:ferret.swingfire"
+    ],
+    "order": []
+  }
+]

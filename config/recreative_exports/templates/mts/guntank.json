@@ -1,0 +1,28 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:guntank"
+    ],
+    "icon": "mts:guntank.guntank_camo",
+    "remove_items": [],
+    "add_items": [
+      "mts:guntank.guntank_brown",
+      "mts:guntank.guntank_camo",
+      "mts:guntank.guntank_olive",
+      "mts:guntank.guntank_red_comet",
+      "mts:guntank.guntank_sand",
+      "mts:guntank.guntank_un",
+      "mts:guntank.guntank_white_base",
+      "mts:guntank.guntank_engine",
+      "mts:guntank.guntank_loader",
+      "mts:guntank.guntank_track",
+      "mts:guntank.guntank_turret",
+      "mts:guntank.guntank_turret_2",
+      "mts:guntank.35mm_ap",
+      "mts:guntank.35mm_he",
+      "mts:guntank.35mm_prox"
+    ],
+    "order": []
+  }
+]

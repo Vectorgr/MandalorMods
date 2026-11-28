@@ -1,0 +1,173 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "cgm:creative_tab"
+    ],
+    "icon": "cgm:pistol",
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "cgm:pistol",
+        "components": {
+          "cgm:ammo_count": 16
+        }
+      },
+      {
+        "item": "cgm:shotgun",
+        "components": {
+          "cgm:ammo_count": 8
+        }
+      },
+      {
+        "item": "cgm:rifle",
+        "components": {
+          "cgm:ammo_count": 10
+        }
+      },
+      {
+        "item": "cgm:grenade_launcher",
+        "components": {
+          "cgm:ammo_count": 1
+        }
+      },
+      {
+        "item": "cgm:bazooka",
+        "components": {
+          "cgm:ammo_count": 1
+        }
+      },
+      {
+        "item": "cgm:mini_gun",
+        "components": {
+          "cgm:ammo_count": 100
+        }
+      },
+      {
+        "item": "cgm:assault_rifle",
+        "components": {
+          "cgm:ammo_count": 40
+        }
+      },
+      {
+        "item": "cgm:machine_pistol",
+        "components": {
+          "cgm:ammo_count": 80
+        }
+      },
+      {
+        "item": "cgm:heavy_rifle",
+        "components": {
+          "cgm:ammo_count": 4
+        }
+      },
+      "cgm:basic_bullet",
+      "cgm:advanced_bullet",
+      "cgm:shell",
+      "cgm:missile",
+      "cgm:grenade",
+      "cgm:stun_grenade",
+      "cgm:short_scope",
+      "cgm:medium_scope",
+      "cgm:long_scope",
+      "cgm:silencer",
+      "cgm:light_stock",
+      "cgm:tactical_stock",
+      "cgm:weighted_stock",
+      "cgm:light_grip",
+      "cgm:specialised_grip",
+      "cgm:workbench",
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "cgm:quick_hands": 2
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "cgm:trigger_finger": 2
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "cgm:lightweight": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "cgm:collateral": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "cgm:over_capacity": 3
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "cgm:reclaimed": 2
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "cgm:accelerator": 2
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "cgm:puncturing": 4
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "cgm:fire_starter": 1
+            }
+          }
+        }
+      }
+    ],
+    "order": []
+  }
+]

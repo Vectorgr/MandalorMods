@@ -1,0 +1,23 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:pwic_bullets"
+    ],
+    "icon": "mts:pwic_bullets.3bm42",
+    "remove_items": [],
+    "add_items": [
+      "mts:pwic_bullets.127box",
+      "mts:pwic_bullets.3bm26",
+      "mts:pwic_bullets.3bm42",
+      "mts:pwic_bullets.3bm46",
+      "mts:pwic_bullets.3bm60",
+      "mts:pwic_bullets.40mm_smoke",
+      "mts:pwic_bullets.m774",
+      "mts:pwic_bullets.m829",
+      "mts:pwic_bullets.m829a2",
+      "mts:pwic_bullets.m829a4"
+    ],
+    "order": []
+  }
+]

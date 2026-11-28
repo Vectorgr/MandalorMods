@@ -1,0 +1,37 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:mts"
+    ],
+    "icon": "mts:mts.wrench",
+    "remove_items": [],
+    "add_items": [
+      "mts:mts.jerrycan",
+      "mts:mts.charger",
+      "mts:mts.custombench",
+      "mts:mts.decorbench",
+      "mts:mts.enginebench",
+      "mts:mts.fuelpump",
+      "mts:mts.gunbench",
+      "mts:mts.instrumentbench",
+      "mts:mts.itembench",
+      "mts:mts.propellerbench",
+      "mts:mts.seatbench",
+      "mts:mts.vehiclebench",
+      "mts:mts.wheelbench",
+      "mts:mts.fuelhose",
+      "mts:mts.handbook_car",
+      "mts:mts.handbook_plane",
+      "mts:mts.jumpercable",
+      "mts:mts.jumperpack",
+      "mts:mts.key",
+      "mts:mts.paintgun",
+      "mts:mts.partscanner",
+      "mts:mts.ticket",
+      "mts:mts.wrench",
+      "mts:mts.y2kbutton"
+    ],
+    "order": []
+  }
+]

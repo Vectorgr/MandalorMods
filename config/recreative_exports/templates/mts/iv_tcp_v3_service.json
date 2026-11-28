@@ -1,0 +1,25 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:iv_tcp_v3_service"
+    ],
+    "icon": "mts:iv_tcp_v3_service.trin_ropy_4door_police_sheriff_g",
+    "remove_items": [],
+    "add_items": [
+      "mts:iv_tcp_v3_service.trin_footpather_service_firefighter_red_g",
+      "mts:iv_tcp_v3_service.trin_footpather_service_firefighter_yellow_g",
+      "mts:iv_tcp_v3_service.trin_footpather_service_guec_g",
+      "mts:iv_tcp_v3_service.trin_footpather_service_highway_g",
+      "mts:iv_tcp_v3_service.trin_footpather_service_police_generic_g",
+      "mts:iv_tcp_v3_service.trin_footpather_service_police_gramados_g",
+      "mts:iv_tcp_v3_service.trin_footpather_service_police_sheriff_g",
+      "mts:iv_tcp_v3_service.trin_footpather_service_taxi_generic_g",
+      "mts:iv_tcp_v3_service.trin_footpather_service_taxi_gramados_g",
+      "mts:iv_tcp_v3_service.trin_ropy_4door_police_generic_g",
+      "mts:iv_tcp_v3_service.trin_ropy_4door_police_gramados_g",
+      "mts:iv_tcp_v3_service.trin_ropy_4door_police_sheriff_g"
+    ],
+    "order": []
+  }
+]

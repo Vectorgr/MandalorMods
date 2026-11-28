@@ -1,0 +1,20 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:pwic_parts"
+    ],
+    "icon": "mts:pwic_parts.t72_track",
+    "remove_items": [],
+    "add_items": [
+      "mts:pwic_parts.m1_105_gun",
+      "mts:pwic_parts.m1_120_gun",
+      "mts:pwic_parts.m1_track",
+      "mts:pwic_parts.nsvt1",
+      "mts:pwic_parts.nsvt2",
+      "mts:pwic_parts.t72_gun",
+      "mts:pwic_parts.t72_track"
+    ],
+    "order": []
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "sable_schematic_api:main"
+    ],
+    "icon": "sable_schematic_api:camera",
+    "remove_items": [],
+    "add_items": [
+      "sable_schematic_api:blueprint_tool",
+      "sable_schematic_api:physics_manager",
+      "sable_schematic_api:camera",
+      "sable_schematic_api:honey_welder",
+      "sable_schematic_api:blueprint_manuscript",
+      "sable_schematic_api:film",
+      "sable_schematic_api:film_printer",
+      "sable_schematic_api:projector",
+      "sable_schematic_api:projector_base",
+      "sable_schematic_api:projector_screen",
+      "sable_schematic_api:projector_screen_locator"
+    ],
+    "order": []
+  }
+]

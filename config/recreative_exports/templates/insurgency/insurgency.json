@@ -1,0 +1,28 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "insurgency:insurgency"
+    ],
+    "icon": "insurgency:molotov",
+    "remove_items": [],
+    "add_items": [
+      "insurgency:detonator",
+      "insurgency:svest",
+      "insurgency:ied",
+      "insurgency:shotguntrap",
+      "insurgency:shotgunshell",
+      "insurgency:zipgun",
+      "insurgency:molotov",
+      "insurgency:claymore",
+      "insurgency:clacker",
+      "insurgency:pipebomb",
+      "insurgency:flagnepal",
+      "insurgency:pipe",
+      "insurgency:tar",
+      "insurgency:plastic",
+      "insurgency:ballbearings"
+    ],
+    "order": []
+  }
+]

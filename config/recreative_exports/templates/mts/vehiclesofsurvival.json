@@ -1,0 +1,24 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:vehiclesofsurvival"
+    ],
+    "icon": "mts:vehiclesofsurvival.vosexplorerwheel",
+    "remove_items": [],
+    "add_items": [
+      "mts:vehiclesofsurvival.voscarrion",
+      "mts:vehiclesofsurvival.vosexplorer",
+      "mts:vehiclesofsurvival.steeringwheelrace",
+      "mts:vehiclesofsurvival.voscarrioncrate",
+      "mts:vehiclesofsurvival.voscarrionengine",
+      "mts:vehiclesofsurvival.voscarrionseat",
+      "mts:vehiclesofsurvival.voscarrionwheel",
+      "mts:vehiclesofsurvival.vosexplorerengine",
+      "mts:vehiclesofsurvival.vosexplorerseat",
+      "mts:vehiclesofsurvival.vosexplorertrunkchest",
+      "mts:vehiclesofsurvival.vosexplorerwheel"
+    ],
+    "order": []
+  }
+]

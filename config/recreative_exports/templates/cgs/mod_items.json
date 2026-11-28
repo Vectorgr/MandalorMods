@@ -1,0 +1,140 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "cgs:mod_items"
+    ],
+    "icon": "cgs:round_gatling",
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "cgs:flintlock",
+        "components": {
+          "ntgl:ammo_count": 1
+        }
+      },
+      {
+        "item": "cgs:revolver",
+        "components": {
+          "ntgl:ammo_count": 6
+        }
+      },
+      {
+        "item": "cgs:shotgun",
+        "components": {
+          "ntgl:ammo_count": 2
+        }
+      },
+      {
+        "item": "cgs:nailgun",
+        "components": {
+          "ntgl:ammo_count": 40
+        }
+      },
+      {
+        "item": "cgs:gatling",
+        "components": {
+          "ntgl:ammo_count": 100
+        }
+      },
+      {
+        "item": "cgs:blazegun",
+        "components": {
+          "ntgl:ammo_count": 20000
+        }
+      },
+      {
+        "item": "cgs:launcher",
+        "components": {
+          "ntgl:ammo_count": 4
+        }
+      },
+      {
+        "item": "cgs:hammer",
+        "components": {
+          "ntgl:ammo_count": 900
+        }
+      },
+      {
+        "item": "cgs:frag_grenade",
+        "components": {
+          "ntgl:ammo_count": 0
+        }
+      },
+      "cgs:scope",
+      "cgs:stock",
+      "cgs:bayonet",
+      "cgs:flintlock_long_barrel",
+      "cgs:blunderbuss_barrel",
+      "cgs:blunderbuss_barrel_long",
+      "cgs:flintlock_chambers",
+      "cgs:long_barrel",
+      "cgs:round_belt",
+      "cgs:auto_fire",
+      "cgs:shotgun_drum",
+      "cgs:shotgun_pump",
+      "cgs:shotgun_long_barrel",
+      "cgs:shotgun_spread_barrel",
+      "cgs:steam_engine",
+      "cgs:gatling_drum",
+      "cgs:nailgun_splitter",
+      "cgs:launcher_auto",
+      "cgs:ballistazooka",
+      "cgs:big_bayonet",
+      "cgs:hammer_chamber",
+      "cgs:hammer_stone",
+      "cgs:hammer_iron",
+      "cgs:hammer_diamond",
+      "cgs:hammer_netherite",
+      "cgs:axe_stone",
+      "cgs:axe_iron",
+      "cgs:axe_diamond",
+      "cgs:axe_netherite",
+      "cgs:shell_gatling",
+      "cgs:round_gatling_blank",
+      "cgs:round_gatling",
+      "cgs:round_gatling_piercing",
+      "cgs:shell_revolver",
+      "cgs:round_revolver_blank",
+      "cgs:round_revolver",
+      "cgs:round_revolver_piercing",
+      "cgs:shell_shotgun",
+      "cgs:round_shotgun_blank",
+      "cgs:round_shotgun",
+      "cgs:round_shotgun_incendiary",
+      "cgs:round_shotgun_flechette",
+      "cgs:round_shotgun_flechette_steel",
+      "cgs:paper_cartridge",
+      "cgs:paper_shot",
+      "cgs:nail",
+      "cgs:nail_steel",
+      "cgs:rocket",
+      "cgs:rocket_small",
+      "cgs:spear",
+      "cgs:lead_balls",
+      "cgs:tank_empty",
+      "cgs:tank_water",
+      "cgs:tank_lava",
+      "cgs:press_form_gatling",
+      "cgs:press_form_revolver",
+      "cgs:press_form_shotgun",
+      "cgs:lead_ingot",
+      "cgs:steel_ingot",
+      "cgs:lead_nugget",
+      "cgs:steel_nugget",
+      "cgs:steel_sheet",
+      "cgs:raw_lead",
+      "cgs:niter",
+      "cgs:sulfur",
+      "cgs:charcoal_dust",
+      "cgs:guano",
+      "cgs:sulfur_ore",
+      "cgs:lead_ore",
+      "cgs:deepslate_lead_ore",
+      "cgs:raw_lead_block",
+      "cgs:lead_block",
+      "cgs:steel_block"
+    ],
+    "order": []
+  }
+]

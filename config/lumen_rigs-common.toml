@@ -1,0 +1,8 @@
+#How far the lighting remote reaches: linked fixtures and aimed blocks, in blocks.
+# Default: 128
+# Range: 8 ~ 512
+remoteRange = 128
+#Fixtures stop following an entity that is further away than this, in blocks.
+# Default: 96
+# Range: 8 ~ 256
+followRange = 96

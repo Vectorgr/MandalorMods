@@ -1,0 +1,26 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:iv_timp"
+    ],
+    "icon": "mts:iv_timp.trin_cordawmer_blue",
+    "remove_items": [],
+    "add_items": [
+      "mts:iv_timp.trin_commarter_blue",
+      "mts:iv_timp.trin_commarter_orange",
+      "mts:iv_timp.trin_commarter_yellow",
+      "mts:iv_timp.trin_cordawmer_blue",
+      "mts:iv_timp.trin_cordawmer_orange",
+      "mts:iv_timp.trin_cordawmer_yellow",
+      "mts:iv_timp.trin_crimt_blue",
+      "mts:iv_timp.trin_crimt_orange",
+      "mts:iv_timp.trin_crimt_yellow",
+      "mts:iv_timp.header_harvester_4",
+      "mts:iv_timp.header_harvester_6",
+      "mts:iv_timp.header_harvester_8",
+      "mts:iv_timp.tractor_shovel_1"
+    ],
+    "order": []
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "hbs_satellites:hbs_satellites"
+    ],
+    "icon": "hbs_satellites:satellite_block",
+    "remove_items": [],
+    "add_items": [
+      "hbs_satellites:holo_base_block",
+      "hbs_satellites:holo_light_block",
+      "hbs_satellites:holo_dark_block",
+      "hbs_satellites:holo_air_block",
+      "hbs_satellites:satellite_block",
+      "hbs_satellites:satellite_controller_block",
+      "hbs_satellites:satellite_display_block",
+      "hbs_satellites:empty_controller_block",
+      "hbs_satellites:height_controller_block",
+      "hbs_satellites:position_controller_block",
+      "hbs_satellites:target_controller_block",
+      "hbs_satellites:target_receiver_block",
+      "hbs_satellites:upgrade_controller_block",
+      "hbs_satellites:multilink_upgrade",
+      "hbs_satellites:ore_scanner_upgrade",
+      "hbs_satellites:range_upgrade",
+      "hbs_satellites:depth_upgrade",
+      "hbs_satellites:entity_scanner_upgrade",
+      "hbs_satellites:player_scanner_upgrade",
+      "hbs_satellites:entity_detector_upgrade"
+    ],
+    "order": []
+  }
+]

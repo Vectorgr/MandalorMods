@@ -1,0 +1,416 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "automobility:automobility"
+    ],
+    "icon": "automobility:crowbar",
+    "remove_items": [],
+    "add_items": [
+      "automobility:auto_mechanic_table",
+      "automobility:automobile_assembler",
+      "automobility:autopilot_sign",
+      "automobility:automobile_pressure_plate",
+      "automobility:slope",
+      "automobility:steep_slope",
+      "automobility:dash_panel",
+      "automobility:grass_off_road",
+      "automobility:dirt_off_road",
+      "automobility:sand_off_road",
+      "automobility:snow_off_road",
+      "automobility:launch_gel",
+      "automobility:crowbar",
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:amethyst_rickshaw"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:bejeweled_motorcar"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:blue_tractor"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:c_arr"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:copper_motorcar"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:echo_rickshaw"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:golden_motorcar"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:green_tractor"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:pineapple"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:prismarine_rickshaw"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:quartz_rickshaw"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:red_tractor"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:shopping_cart"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:standard_black"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:standard_blue"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:standard_brown"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:standard_cyan"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:standard_gray"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:standard_green"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:standard_light_blue"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:standard_light_gray"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:standard_lime"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:standard_magenta"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:standard_orange"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:standard_pink"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:standard_purple"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:standard_red"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:standard_white"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:standard_yellow"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:steel_motorcar"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:wooden_motorcar"
+        }
+      },
+      {
+        "item": "automobility:automobile_frame",
+        "components": {
+          "automobility:frame": "automobility:yellow_tractor"
+        }
+      },
+      {
+        "item": "automobility:automobile_wheel",
+        "components": {
+          "automobility:wheel": "automobility:bejeweled"
+        }
+      },
+      {
+        "item": "automobility:automobile_wheel",
+        "components": {
+          "automobility:wheel": "automobility:carriage"
+        }
+      },
+      {
+        "item": "automobility:automobile_wheel",
+        "components": {
+          "automobility:wheel": "automobility:gilded"
+        }
+      },
+      {
+        "item": "automobility:automobile_wheel",
+        "components": {
+          "automobility:wheel": "automobility:off_road"
+        }
+      },
+      {
+        "item": "automobility:automobile_wheel",
+        "components": {
+          "automobility:wheel": "automobility:plated"
+        }
+      },
+      {
+        "item": "automobility:automobile_wheel",
+        "components": {
+          "automobility:wheel": "automobility:standard"
+        }
+      },
+      {
+        "item": "automobility:automobile_wheel",
+        "components": {
+          "automobility:wheel": "automobility:steel"
+        }
+      },
+      {
+        "item": "automobility:automobile_wheel",
+        "components": {
+          "automobility:wheel": "automobility:street"
+        }
+      },
+      {
+        "item": "automobility:automobile_wheel",
+        "components": {
+          "automobility:wheel": "automobility:tractor"
+        }
+      },
+      {
+        "item": "automobility:automobile_engine",
+        "components": {
+          "automobility:engine": "automobility:copper"
+        }
+      },
+      {
+        "item": "automobility:automobile_engine",
+        "components": {
+          "automobility:engine": "automobility:creative"
+        }
+      },
+      {
+        "item": "automobility:automobile_engine",
+        "components": {
+          "automobility:engine": "automobility:diamond"
+        }
+      },
+      {
+        "item": "automobility:automobile_engine",
+        "components": {
+          "automobility:engine": "automobility:gold"
+        }
+      },
+      {
+        "item": "automobility:automobile_engine",
+        "components": {
+          "automobility:engine": "automobility:iron"
+        }
+      },
+      {
+        "item": "automobility:automobile_engine",
+        "components": {
+          "automobility:engine": "automobility:stone"
+        }
+      },
+      {
+        "item": "automobility:front_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:mob_controller"
+        }
+      },
+      {
+        "item": "automobility:front_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:autopilot"
+        }
+      },
+      {
+        "item": "automobility:front_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:crop_harvester"
+        }
+      },
+      {
+        "item": "automobility:front_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:grass_cutter"
+        }
+      },
+      {
+        "item": "automobility:rear_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:passenger_seat"
+        }
+      },
+      {
+        "item": "automobility:rear_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:crafting_table"
+        }
+      },
+      {
+        "item": "automobility:rear_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:loom"
+        }
+      },
+      {
+        "item": "automobility:rear_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:cartography_table"
+        }
+      },
+      {
+        "item": "automobility:rear_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:smithing_table"
+        }
+      },
+      {
+        "item": "automobility:rear_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:grindstone"
+        }
+      },
+      {
+        "item": "automobility:rear_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:stonecutter"
+        }
+      },
+      {
+        "item": "automobility:rear_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:auto_mechanic_table"
+        }
+      },
+      {
+        "item": "automobility:rear_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:chest"
+        }
+      },
+      {
+        "item": "automobility:rear_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:ender_chest"
+        }
+      },
+      {
+        "item": "automobility:rear_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:saddled_barrel"
+        }
+      },
+      {
+        "item": "automobility:rear_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:banner_post"
+        }
+      },
+      {
+        "item": "automobility:rear_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:backhoe"
+        }
+      },
+      {
+        "item": "automobility:rear_attachment",
+        "components": {
+          "automobility:automobile_part": "automobility:paver"
+        }
+      }
+    ],
+    "order": []
+  }
+]

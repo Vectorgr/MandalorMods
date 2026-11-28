@@ -1,0 +1,15 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:blockyragecivil"
+    ],
+    "icon": "mts:blockyragecivil.br_volkswagen_golf1_lime",
+    "remove_items": [],
+    "add_items": [
+      "mts:blockyragecivil.br_datsun_100a_orange",
+      "mts:blockyragecivil.br_volkswagen_golf1_lime"
+    ],
+    "order": []
+  }
+]

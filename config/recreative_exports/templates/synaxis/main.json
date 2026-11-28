@@ -1,0 +1,27 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "synaxis:main"
+    ],
+    "icon": "synaxis:compact_flap",
+    "remove_items": [],
+    "add_items": [
+      "synaxis:anchor",
+      "synaxis:compact_flap",
+      "synaxis:jet",
+      "synaxis:jet_rudder",
+      "synaxis:propeller",
+      "synaxis:propeller_blade",
+      "synaxis:control_chair",
+      "synaxis:camera",
+      "synaxis:tweakerminal",
+      "synaxis:dynamic_revolute_motor",
+      "synaxis:dynamic_joint_motor",
+      "synaxis:hydraulic_linear_actuator",
+      "synaxis:kinetic_resistor",
+      "synaxis:controller_wire_cable"
+    ],
+    "order": []
+  }
+]

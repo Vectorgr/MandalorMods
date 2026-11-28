@@ -1,0 +1,38 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "kaleidoscope_doll:custom_doll"
+    ],
+    "icon": "kaleidoscope_doll:custom_doll",
+    "remove_items": [],
+    "add_items": [
+      "kaleidoscope_doll:custom_doll",
+      {
+        "item": "kaleidoscope_doll:custom_doll",
+        "components": {
+          "kaleidoscope_doll:custom_doll_id": "geometry.little_winefox"
+        }
+      },
+      {
+        "item": "kaleidoscope_doll:custom_doll",
+        "components": {
+          "kaleidoscope_doll:custom_doll_id": "geometry.normal_winefox"
+        }
+      },
+      {
+        "item": "kaleidoscope_doll:custom_doll",
+        "components": {
+          "kaleidoscope_doll:custom_doll_id": "geometry.zhiban"
+        }
+      },
+      {
+        "item": "kaleidoscope_doll:custom_doll",
+        "components": {
+          "kaleidoscope_doll:custom_doll_id": "geometry.hailuo"
+        }
+      }
+    ],
+    "order": []
+  }
+]

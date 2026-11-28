@@ -1,0 +1,21 @@
+#Draw visible light beams.
+beams = true
+#How visible the beams are.
+# Default: 1.0
+# Range: 0.1 ~ 2.0
+beamStrength = 1.0
+#Let fixtures light up blocks and mobs. The light is client-side: it does not stop mobs from spawning.
+lighting = true
+#AUTO uses Veil's per-pixel lights (with shadows and volumetric beams) when Veil is installed and Iris is not
+#(Veil turns its lights off with Iris), otherwise the built-in block light. BLOCK_LIGHT always uses the built-in one.
+#Allowed Values: AUTO, BLOCK_LIGHT
+lightingEngine = "AUTO"
+#How strongly colored light tints what it hits.
+# Default: 1.0
+# Range: 0.0 ~ 1.5
+colorStrength = 1.0
+#At most this many fixtures (the nearest ones) light up the world at once. Moving lights re-render the
+#chunks they reach, so lower this on weak computers.
+# Default: 48
+# Range: 1 ~ 512
+maxLights = 48

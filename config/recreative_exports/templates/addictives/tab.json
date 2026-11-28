@@ -1,0 +1,280 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "addictives:tab"
+    ],
+    "icon": "addictives:cigarette_pack",
+    "remove_items": [],
+    "add_items": [
+      "addictives:wild_weed",
+      "addictives:weed_seeds",
+      "addictives:weed",
+      "addictives:thc_cookie",
+      "addictives:weed_block",
+      "addictives:kief",
+      "addictives:hash",
+      {
+        "item": "addictives:joint",
+        "components": {
+          "addictives:jointmaterial": "bud"
+        }
+      },
+      "addictives:small_vape",
+      "addictives:medium_vape",
+      "addictives:big_vape",
+      "addictives:yart",
+      "addictives:dab_pen",
+      {
+        "item": "addictives:small_vape",
+        "components": {
+          "addictives:yart_hits": 800,
+          "addictives:fluid_type": "nicotine"
+        }
+      },
+      {
+        "item": "addictives:medium_vape",
+        "components": {
+          "addictives:yart_hits": 3000,
+          "addictives:fluid_type": "nicotine"
+        }
+      },
+      {
+        "item": "addictives:big_vape",
+        "components": {
+          "addictives:yart_hits": 7000,
+          "addictives:fluid_type": "nicotine"
+        }
+      },
+      {
+        "item": "addictives:yart",
+        "components": {
+          "addictives:yart_hits": 600,
+          "addictives:fluid_type": "thc"
+        }
+      },
+      {
+        "item": "addictives:dab_pen",
+        "components": {
+          "addictives:yart_hits": 300,
+          "addictives:fluid_type": "thc"
+        }
+      },
+      {
+        "item": "addictives:dab_pen",
+        "components": {
+          "addictives:yart_hits": 300,
+          "addictives:fluid_type": "dmt"
+        }
+      },
+      "addictives:nicotine_liquid_bucket",
+      "addictives:thc_oil_bucket",
+      "addictives:dmt_oil_bucket",
+      "addictives:dmt_pipe",
+      "addictives:wild_coca",
+      "addictives:coca_seeds",
+      "addictives:coca_leaf",
+      "addictives:cocaine",
+      "addictives:cocaine_block",
+      "addictives:crack",
+      "addictives:crack_block",
+      "addictives:baggie",
+      "addictives:crack_pipe",
+      "addictives:meth",
+      "addictives:unstable_mix",
+      "addictives:crystal_shards",
+      "addictives:adderall",
+      "addictives:benadryl",
+      "addictives:benzos",
+      "addictives:meth_pipe",
+      "addictives:wild_poppy",
+      "addictives:poppy_seeds",
+      "addictives:poppy_pod",
+      "addictives:heroin",
+      "addictives:heroin_syringe",
+      "addictives:narcan_powder",
+      "addictives:narcan",
+      "addictives:fentanyl",
+      "addictives:fentanyl_block",
+      "addictives:syringe",
+      "addictives:wild_shrooms",
+      "addictives:shroom_spores",
+      "addictives:shrooms",
+      "addictives:mdma",
+      "addictives:dmt",
+      "addictives:lsd",
+      "addictives:wild_tobacco",
+      "addictives:tobacco_seeds",
+      "addictives:tobacco_leaves",
+      "addictives:dried_tobacco",
+      "addictives:crude_extract",
+      "addictives:nicotine",
+      "addictives:caffeine",
+      "addictives:caffeine_pill",
+      "addictives:energydrink",
+      "addictives:coffee",
+      "addictives:nicotine_residue",
+      {
+        "item": "addictives:cigarette_pack",
+        "components": {
+          "addictives:cigarettepackcontent": [
+            {
+              "slot": 0,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 1,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 2,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 3,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 4,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 5,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 6,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 7,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 8,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 9,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 10,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 11,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 12,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 13,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 14,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 15,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 16,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 17,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 18,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            },
+            {
+              "slot": 19,
+              "item": {
+                "id": "addictives:cigarette",
+                "count": 1
+              }
+            }
+          ]
+        }
+      },
+      "addictives:cigarette",
+      "addictives:cigar",
+      "addictives:winna",
+      "addictives:velo",
+      "addictives:greatest",
+      "addictives:killa",
+      "addictives:cuba",
+      "addictives:pablo",
+      "addictives:iceberg",
+      "addictives:makatussin",
+      "addictives:cup",
+      "addictives:lean",
+      "addictives:pipe"
+    ],
+    "order": []
+  }
+]

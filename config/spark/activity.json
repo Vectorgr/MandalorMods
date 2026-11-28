@@ -1,0 +1,80 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "Rikipalooza",
+      "uniqueId": "78d66bc0-1f2e-4c7b-9561-0eaf373441d5"
+    },
+    "time": 1794932577411,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/v73IvvPZ8V"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Rikipalooza",
+      "uniqueId": "78d66bc0-1f2e-4c7b-9561-0eaf373441d5"
+    },
+    "time": 1794778203482,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/MH8LhlsFGM"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Rikipalooza",
+      "uniqueId": "78d66bc0-1f2e-4c7b-9561-0eaf373441d5"
+    },
+    "time": 1794366836666,
+    "type": "Heap dump summary",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/ALFGunXDms"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Rikipalooza",
+      "uniqueId": "78d66bc0-1f2e-4c7b-9561-0eaf373441d5"
+    },
+    "time": 1794366347519,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/bnsPQjKni6"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Rikipalooza",
+      "uniqueId": "78d66bc0-1f2e-4c7b-9561-0eaf373441d5"
+    },
+    "time": 1794310144667,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/fw78qrI1yq"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Rikipalooza",
+      "uniqueId": "78d66bc0-1f2e-4c7b-9561-0eaf373441d5"
+    },
+    "time": 1794309370428,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/KHg7CerW3P"
+    }
+  }
+]

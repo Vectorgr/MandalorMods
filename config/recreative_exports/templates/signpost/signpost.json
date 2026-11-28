@@ -1,0 +1,321 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "signpost:signpost"
+    ],
+    "icon": "signpost:post_wood",
+    "remove_items": [],
+    "add_items": [
+      "signpost:brush",
+      "signpost:tool",
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:acacia",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.acacia\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:amethyst",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.amethyst\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:andesite",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.andesite\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:bamboo",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.bamboo\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:basalt",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.basalt\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:birch",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.birch\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:blackstone",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.blackstone\"}"
+        }
+      },
+      {
+        "item": "signpost:post_mushroom",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:brown_mushroom",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.brown_mushroom\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:cherry",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.cherry\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:crimson",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.crimson\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:darkoak",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.darkoak\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:deepslate",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.deepslate\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:diorite",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.diorite\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:granite",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.granite\"}"
+        }
+      },
+      {
+        "item": "signpost:post_metal",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:iron",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.iron\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:jungle",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.jungle\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:mangrove",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.mangrove\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:nether_bricks",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.nether_bricks\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:oak",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.oak\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:prismarine",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.prismarine\"}"
+        }
+      },
+      {
+        "item": "signpost:post_mushroom",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:red_mushroom",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.red_mushroom\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:red_sandstone",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.red_sandstone\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:sandstone",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.sandstone\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:spruce",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.spruce\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:stone",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.stone\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:tuff",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.tuff\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:warped",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.warped\"}"
+        }
+      },
+      "signpost:waystone",
+      "signpost:waystone_model_simple_0",
+      "signpost:waystone_model_simple_1",
+      "signpost:waystone_model_simple_2",
+      "signpost:waystone_model_detailed_0",
+      "signpost:waystone_model_detailed_1",
+      "signpost:waystone_model_aer",
+      "signpost:waystone_model_dwarf",
+      "signpost:waystone_model_ygnar"
+    ],
+    "order": []
+  }
+]

@@ -1,0 +1,49 @@
+[entityPings]
+	#Entity types produce green ping on the satellite display
+	friendlyEntityTypes = ["minecraft:villager", "minecraft:allay"]
+	#Registers all mobs defined as hostile as red ping
+	addAllHostileMobsAsRedPing = true
+	#Entity types produce red ping on the satellite display
+	hostileEntityTypes = ["minecraft:endermite", "minecraft:vindicator", "minecraft:husk", "minecraft:evoker", "minecraft:zombie", "minecraft:cave_spider", "minecraft:phantom", "minecraft:witch", "minecraft:drowned", "minecraft:blaze", "minecraft:skeleton", "minecraft:zombie_villager", "minecraft:pillager", "minecraft:ghast", "minecraft:stray", "minecraft:wither_skeleton", "minecraft:enderman", "minecraft:magma_cube", "minecraft:silverfish", "minecraft:ravager", "minecraft:spider", "minecraft:creeper"]
+	#Entity types produce a white ping
+	neutralEntityTypes = ["minecraft:iron_golem", "minecraft:wandering_trader"]
+	#Entity types only produce a white ping when grouped in large quantities
+	herdEntityTypes = ["minecraft:horse", "minecraft:sheep", "minecraft:cow", "minecraft:donkey", "minecraft:pig", "minecraft:chicken", "minecraft:cat", "minecraft:llama", "minecraft:wolf"]
+	#Entity types produce blue ping on the satellite display (vehicles and transportation)
+	vehicleEntityTypes = ["minecraft:chest_minecart", "minecraft:boat", "minecraft:chest_boat", "minecraft:spawner_minecart", "minecraft:furnace_minecart", "minecraft:tnt_minecart", "minecraft:hopper_minecart", "minecraft:minecart"]
+	#Minimum count of entities to be considered a herd
+	minHerdCountThreshold = 5
+
+[displayConfig]
+	#If there is no player within this range from the satellite controller, the controller turns off
+	playerRange = 64
+	#Display refresh rate in ticks
+	displayRefreshRate = 60
+	#Display refresh rate for chunks currently inhabited by a player in ticks
+	displayPlayerRefreshRate = 10
+	#Entity refresh rate in ticks
+	entityRefreshRate = 10
+	#Controller path refresh rate in ticks
+	controllerPathRefreshRate = 200
+	#Refresh rate for command processing in ticks
+	controllerUIRefreshRate = 20
+
+[satelliteConfig]
+	#Satellite will not operate below this y level
+	minSatelliteWorkingHeight = 256
+	#Satellite travel rate
+	satelliteTravelRateChunksPerSecond = 8
+	#Surface structures the satellite block interface will seek for you. Overworld only. These locations are not validated on the client side.
+	satelliteStructureTargetOptions = ["minecraft:pillager_outpost", "minecraft:village_taiga", "minecraft:village_desert", "minecraft:desert_pyramid", "minecraft:desert_outpost", "minecraft:village_savanna", "minecraft:village_snowy", "minecraft:mansion", "minecraft:village_plains", "minecraft:swamp_hut", "minecraft:jungle_pyramid", "minecraft:igloo"]
+
+[displayUpgrades]
+	#Maximum chunk sections below surface that a satellite can view by default, each section is 16 blocks tall, larger number indicates deeper reach
+	maxSatelliteDepthSectionDefault = 4
+	#Maximum chunk sections below surface that a satellite can view by default, each section is 16 blocks tall, larger number indicates deeper reach
+	maxSatelliteDepthSectionUpgraded = 12
+	#Maximum number of chunks away from launch station satellite may operate, -1 for no limit
+	satelliteOperationalDistChunksDefault = 2048
+	#Maximum number of chunks away from launch station satellite may operate, -1 for no limit
+	satelliteOperationalDistChunksUpgraded = 65536
+	#Pairs ore blocks with chiseled block representations on the Satellite Display. NOTE: the block after '=' MUST be Chiselable with the chisel & bits mod or it will crash the game. Safest to use Vanilla Blocks.
+	oreScannerBlockMappings = ["minecraft:iron_ore=minecraft:iron_block", "minecraft:deepslate_diamond_ore=minecraft:diamond_block", "minecraft:deepslate_gold_ore=minecraft:gold_block", "minecraft:stone=hbs_satellites:holo_air_block", "minecraft:emerald_ore=minecraft:emerald_block", "minecraft:deepslate_coal_ore=minecraft:coal_block", "minecraft:diamond_ore=minecraft:diamond_block", "minecraft:copper_ore=minecraft:copper_block", "minecraft:deepslate_iron_ore=minecraft:iron_block", "minecraft:lapis_ore=minecraft:lapis_block", "minecraft:deepslate_redstone_ore=minecraft:redstone_block", "minecraft:gold_ore=minecraft:gold_block", "minecraft:coal_ore=minecraft:coal_block", "minecraft:redstone_ore=minecraft:redstone_block", "minecraft:deepslate_emerald_ore=minecraft:emerald_block", "minecraft:deepslate=hbs_satellites:holo_air_block", "minecraft:deepslate_lapis_ore=minecraft:lapis_block"]

@@ -1,0 +1,15 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "sereneseasons:main"
+    ],
+    "icon": "sereneseasons:ss_icon",
+    "remove_items": [],
+    "add_items": [
+      "sereneseasons:calendar",
+      "sereneseasons:season_sensor"
+    ],
+    "order": []
+  }
+]

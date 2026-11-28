@@ -1,0 +1,1062 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "recreative_layout:food_drinks"
+    ],
+    "icon": "minecraft:cooked_beef",
+    "remove_items": [],
+    "add_items": [
+      "cookingforblockheads:tool_rack",
+      "cookingforblockheads:toaster",
+      "cookingforblockheads:milk_jar",
+      "cookingforblockheads:cow_jar",
+      "cookingforblockheads:spice_rack",
+      "cookingforblockheads:fruit_basket",
+      "cookingforblockheads:cutting_board",
+      "cookingforblockheads:white_oven",
+      "cookingforblockheads:orange_oven",
+      "cookingforblockheads:magenta_oven",
+      "cookingforblockheads:light_blue_oven",
+      "cookingforblockheads:yellow_oven",
+      "cookingforblockheads:lime_oven",
+      "cookingforblockheads:pink_oven",
+      "cookingforblockheads:gray_oven",
+      "cookingforblockheads:light_gray_oven",
+      "cookingforblockheads:cyan_oven",
+      "cookingforblockheads:purple_oven",
+      "cookingforblockheads:blue_oven",
+      "cookingforblockheads:brown_oven",
+      "cookingforblockheads:green_oven",
+      "cookingforblockheads:red_oven",
+      "cookingforblockheads:black_oven",
+      "cookingforblockheads:white_fridge",
+      "cookingforblockheads:orange_fridge",
+      "cookingforblockheads:magenta_fridge",
+      "cookingforblockheads:light_blue_fridge",
+      "cookingforblockheads:yellow_fridge",
+      "cookingforblockheads:lime_fridge",
+      "cookingforblockheads:pink_fridge",
+      "cookingforblockheads:gray_fridge",
+      "cookingforblockheads:light_gray_fridge",
+      "cookingforblockheads:cyan_fridge",
+      "cookingforblockheads:purple_fridge",
+      "cookingforblockheads:blue_fridge",
+      "cookingforblockheads:brown_fridge",
+      "cookingforblockheads:green_fridge",
+      "cookingforblockheads:red_fridge",
+      "cookingforblockheads:black_fridge",
+      "cookingforblockheads:connector",
+      "cookingforblockheads:white_connector",
+      "cookingforblockheads:orange_connector",
+      "cookingforblockheads:magenta_connector",
+      "cookingforblockheads:light_blue_connector",
+      "cookingforblockheads:yellow_connector",
+      "cookingforblockheads:lime_connector",
+      "cookingforblockheads:pink_connector",
+      "cookingforblockheads:gray_connector",
+      "cookingforblockheads:light_gray_connector",
+      "cookingforblockheads:cyan_connector",
+      "cookingforblockheads:purple_connector",
+      "cookingforblockheads:blue_connector",
+      "cookingforblockheads:brown_connector",
+      "cookingforblockheads:green_connector",
+      "cookingforblockheads:red_connector",
+      "cookingforblockheads:black_connector",
+      "cookingforblockheads:white_kitchen_floor",
+      "cookingforblockheads:orange_kitchen_floor",
+      "cookingforblockheads:magenta_kitchen_floor",
+      "cookingforblockheads:light_blue_kitchen_floor",
+      "cookingforblockheads:yellow_kitchen_floor",
+      "cookingforblockheads:lime_kitchen_floor",
+      "cookingforblockheads:pink_kitchen_floor",
+      "cookingforblockheads:gray_kitchen_floor",
+      "cookingforblockheads:light_gray_kitchen_floor",
+      "cookingforblockheads:cyan_kitchen_floor",
+      "cookingforblockheads:purple_kitchen_floor",
+      "cookingforblockheads:blue_kitchen_floor",
+      "cookingforblockheads:brown_kitchen_floor",
+      "cookingforblockheads:green_kitchen_floor",
+      "cookingforblockheads:red_kitchen_floor",
+      "cookingforblockheads:black_kitchen_floor",
+      "cookingforblockheads:cooking_table",
+      "cookingforblockheads:white_cooking_table",
+      "cookingforblockheads:orange_cooking_table",
+      "cookingforblockheads:magenta_cooking_table",
+      "cookingforblockheads:light_blue_cooking_table",
+      "cookingforblockheads:yellow_cooking_table",
+      "cookingforblockheads:lime_cooking_table",
+      "cookingforblockheads:pink_cooking_table",
+      "cookingforblockheads:gray_cooking_table",
+      "cookingforblockheads:light_gray_cooking_table",
+      "cookingforblockheads:cyan_cooking_table",
+      "cookingforblockheads:purple_cooking_table",
+      "cookingforblockheads:blue_cooking_table",
+      "cookingforblockheads:brown_cooking_table",
+      "cookingforblockheads:green_cooking_table",
+      "cookingforblockheads:red_cooking_table",
+      "cookingforblockheads:black_cooking_table",
+      "cookingforblockheads:counter",
+      "cookingforblockheads:white_counter",
+      "cookingforblockheads:orange_counter",
+      "cookingforblockheads:magenta_counter",
+      "cookingforblockheads:light_blue_counter",
+      "cookingforblockheads:yellow_counter",
+      "cookingforblockheads:lime_counter",
+      "cookingforblockheads:pink_counter",
+      "cookingforblockheads:gray_counter",
+      "cookingforblockheads:light_gray_counter",
+      "cookingforblockheads:cyan_counter",
+      "cookingforblockheads:purple_counter",
+      "cookingforblockheads:blue_counter",
+      "cookingforblockheads:brown_counter",
+      "cookingforblockheads:green_counter",
+      "cookingforblockheads:red_counter",
+      "cookingforblockheads:black_counter",
+      "cookingforblockheads:cabinet",
+      "cookingforblockheads:white_cabinet",
+      "cookingforblockheads:orange_cabinet",
+      "cookingforblockheads:magenta_cabinet",
+      "cookingforblockheads:light_blue_cabinet",
+      "cookingforblockheads:yellow_cabinet",
+      "cookingforblockheads:lime_cabinet",
+      "cookingforblockheads:pink_cabinet",
+      "cookingforblockheads:gray_cabinet",
+      "cookingforblockheads:light_gray_cabinet",
+      "cookingforblockheads:cyan_cabinet",
+      "cookingforblockheads:purple_cabinet",
+      "cookingforblockheads:blue_cabinet",
+      "cookingforblockheads:brown_cabinet",
+      "cookingforblockheads:green_cabinet",
+      "cookingforblockheads:red_cabinet",
+      "cookingforblockheads:black_cabinet",
+      "cookingforblockheads:sink",
+      "cookingforblockheads:white_sink",
+      "cookingforblockheads:orange_sink",
+      "cookingforblockheads:magenta_sink",
+      "cookingforblockheads:light_blue_sink",
+      "cookingforblockheads:yellow_sink",
+      "cookingforblockheads:lime_sink",
+      "cookingforblockheads:pink_sink",
+      "cookingforblockheads:gray_sink",
+      "cookingforblockheads:light_gray_sink",
+      "cookingforblockheads:cyan_sink",
+      "cookingforblockheads:purple_sink",
+      "cookingforblockheads:blue_sink",
+      "cookingforblockheads:brown_sink",
+      "cookingforblockheads:green_sink",
+      "cookingforblockheads:red_sink",
+      "cookingforblockheads:black_sink",
+      "cookingforblockheads:recipe_book",
+      "cookingforblockheads:no_filter_edition",
+      "cookingforblockheads:crafting_book",
+      "cookingforblockheads:heating_unit",
+      "cookingforblockheads:ice_unit",
+      "cookingforblockheads:preservation_chamber",
+      "kaleidoscope_chinesefood:yellow_croaker_bucket",
+      "kaleidoscope_chinesefood:salt_bucket",
+      "kaleidoscope_chinesefood:dianhong_tea_bag",
+      "kaleidoscope_chinesefood:salt",
+      "kaleidoscope_chinesefood:raw_steamed_rice_rolls",
+      "kaleidoscope_chinesefood:raw_mooncake",
+      "kaleidoscope_chinesefood:raw_bamboo_steamed_egg",
+      "kaleidoscope_chinesefood:salted_egg",
+      "kaleidoscope_chinesefood:century_egg",
+      "kaleidoscope_chinesefood:chinese_sauerkraut",
+      "kaleidoscope_chinesefood:eggplant",
+      "kaleidoscope_chinesefood:yellow_croaker",
+      "kaleidoscope_chinesefood:mooncake",
+      "kaleidoscope_chinesefood:bamboo_steamed_egg",
+      "kaleidoscope_chinesefood:sichuan_wonton",
+      "kaleidoscope_chinesefood:wonton_noodles",
+      "kaleidoscope_chinesefood:yangrou_paomo",
+      "kaleidoscope_chinesefood:sauerkraut_beef_noodles",
+      "kaleidoscope_chinesefood:maocai",
+      "kaleidoscope_chinesefood:seaweed_egg_drop_soup",
+      "kaleidoscope_chinesefood:tomato_egg_drop_soup",
+      "kaleidoscope_chinesefood:century_egg_congee",
+      "kaleidoscope_chinesefood:pumpkin_porridge",
+      "kaleidoscope_chinesefood:douzhi",
+      "kaleidoscope_chinesefood:twice_cooked_pork",
+      "kaleidoscope_chinesefood:twice_cooked_pork_rice",
+      "kaleidoscope_chinesefood:stir_fried_yellow_beef",
+      "kaleidoscope_chinesefood:stir_fried_yellow_beef_rice",
+      "kaleidoscope_chinesefood:beef_with_scrambled_eggs",
+      "kaleidoscope_chinesefood:beef_with_scrambled_eggs_rice",
+      "kaleidoscope_chinesefood:stir_fried_three_fresh_vegetables",
+      "kaleidoscope_chinesefood:stir_fried_three_fresh_vegetables_rice",
+      "kaleidoscope_chinesefood:big_plate_chicken",
+      "kaleidoscope_chinesefood:big_plate_chicken_noodles",
+      "kaleidoscope_chinesefood:tomato_egg_noodles",
+      "kaleidoscope_chinesefood:pork_chili_noodles",
+      "kaleidoscope_chinesefood:dry_pot_potatoes",
+      "kaleidoscope_chinesefood:dry_pot_chicken",
+      "kaleidoscope_chinesefood:dry_pot_spare_ribs",
+      "kaleidoscope_chinesefood:yangzhou_fried_rice",
+      "kaleidoscope_chinesefood:lamb_pilaf",
+      "kaleidoscope_chinesefood:four_joy_meatballs",
+      "kaleidoscope_chinesefood:stuffed_eggplant",
+      "kaleidoscope_chinesefood:steamed_rice_rolls",
+      "kaleidoscope_chinesefood:red_rice_roll",
+      "kaleidoscope_chinesefood:yellow_croaker_tofu_soup",
+      "kaleidoscope_chinesefood:sichuan_boiled_fish",
+      "kaleidoscope_chinesefood:sichuan_boiled_pork_slices",
+      "kaleidoscope_chinesefood:yellow_croaker_soup",
+      "kaleidoscope_chinesefood:dianhong_tea",
+      "kaleidoscope_chinesefood:hk_milk_tea",
+      "kaleidoscope_chinesefood:golden_apple_platter",
+      "kaleidoscope_chinesefood:enchanted_golden_apple_platter",
+      "kaleidoscope_chinesefood:bowl_stack",
+      "kaleidoscope_chinesefood:pickle_jar",
+      "kaleidoscope_chinesefood:freezer",
+      "kaleidoscope_chinesefood:freezer_green",
+      "kaleidoscope_chinesefood:freezer_orange",
+      "kaleidoscope_chinesefood:freezer_pink",
+      "kaleidoscope_chinesefood:freezer_light_blue",
+      "kaleidoscope_chinesefood:freezer_yellow",
+      "kaleidoscope_chinesefood:corn_ristra",
+      "kaleidoscope_chinesefood:eggplant_seed",
+      "kaleidoscope_chinesefood:mooncake_mold",
+      "kaleidoscope_chinesefood:firecracker",
+      "kaleidoscope_chinesefood:fu_character",
+      "kaleidoscope_chinesefood:couplet",
+      "kaleidoscope_chinesefood:horizontal_scroll",
+      "kaleidoscope_chinesefood:kongming_lantern",
+      "kaleidoscope_chinesefood:straw_bed",
+      "kaleidoscope_cookery:stripped_bamboo_eight_immortals_table",
+      "kaleidoscope_cookery:stripped_bamboo_bench",
+      "kaleidoscope_twilight:frozen_bun",
+      "kaleidoscope_cookery:tomato",
+      "kaleidoscope_cookery:red_chili",
+      "kaleidoscope_cookery:green_chili",
+      "kaleidoscope_cookery:lettuce",
+      "kaleidoscope_cookery:rice_panicle",
+      "kaleidoscope_cookery:fresh_tea_leaves",
+      "kaleidoscope_cookery:dried_tea_leaves",
+      "kaleidoscope_cookery:caterpillar",
+      "kaleidoscope_cookery:sashimi",
+      "kaleidoscope_cookery:raw_lamb_chops",
+      "kaleidoscope_cookery:cooked_lamb_chops",
+      "kaleidoscope_cookery:raw_cow_offal",
+      "kaleidoscope_cookery:cooked_cow_offal",
+      "kaleidoscope_cookery:raw_pork_belly",
+      "kaleidoscope_cookery:cooked_pork_belly",
+      "kaleidoscope_cookery:raw_cut_small_meats",
+      "kaleidoscope_cookery:cooked_cut_small_meats",
+      "kaleidoscope_cookery:raw_meatball",
+      "kaleidoscope_cookery:cooked_meatball",
+      "kaleidoscope_cookery:donkey_burger",
+      "kaleidoscope_cookery:mantou",
+      "kaleidoscope_cookery:baozi",
+      "kaleidoscope_cookery:shengjian_mantou",
+      "kaleidoscope_cookery:samsa",
+      "kaleidoscope_cookery:meat_pie",
+      "kaleidoscope_cookery:dumpling",
+      "kaleidoscope_cookery:fried_egg",
+      "kaleidoscope_cookery:tea_egg",
+      "kaleidoscope_cookery:sticky_candy",
+      "kaleidoscope_cookery:sticky_rice_cake",
+      "kaleidoscope_cookery:bamboo_tube_rice",
+      "kaleidoscope_cookery:zongzi",
+      "kaleidoscope_cookery:qingtuan",
+      "kaleidoscope_cookery:cooked_rice",
+      "kaleidoscope_cookery:egg_fried_rice",
+      "kaleidoscope_cookery:scramble_egg_with_tomatoes",
+      "kaleidoscope_cookery:scramble_egg_with_tomatoes_rice_bowl",
+      "kaleidoscope_cookery:braised_beef",
+      "kaleidoscope_cookery:braised_beef_rice_bowl",
+      "kaleidoscope_cookery:stir_fried_pork_with_peppers",
+      "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl",
+      "kaleidoscope_cookery:sweet_and_sour_pork",
+      "kaleidoscope_cookery:sweet_and_sour_pork_rice_bowl",
+      "kaleidoscope_cookery:fish_flavored_shredded_pork",
+      "kaleidoscope_cookery:fish_flavored_shredded_pork_rice_bowl",
+      "kaleidoscope_cookery:pork_bone_soup",
+      "kaleidoscope_cookery:seafood_miso_soup",
+      "kaleidoscope_cookery:fearsome_thick_soup",
+      "kaleidoscope_cookery:lamb_and_radish_soup",
+      "kaleidoscope_cookery:braised_beef_with_potatoes",
+      "kaleidoscope_cookery:wild_mushroom_rabbit_soup",
+      "kaleidoscope_cookery:pufferfish_soup",
+      "kaleidoscope_cookery:borscht",
+      "kaleidoscope_cookery:beef_meatball_soup",
+      "kaleidoscope_cookery:chicken_and_mushroom_stew",
+      "kaleidoscope_cookery:laba_congee",
+      "kaleidoscope_cookery:beef_noodle",
+      "kaleidoscope_cookery:hui_noodle",
+      "kaleidoscope_cookery:udon_noodle",
+      "kaleidoscope_cookery:hot_dry_noodles",
+      "kaleidoscope_cookery:dark_cuisine",
+      "kaleidoscope_cookery:suspicious_stir_fry",
+      "kaleidoscope_cookery:slime_ball_meal",
+      "kaleidoscope_cookery:fondant_pie",
+      "kaleidoscope_cookery:dongpo_pork",
+      "kaleidoscope_cookery:fondant_spider_eye",
+      "kaleidoscope_cookery:chorus_fried_egg",
+      "kaleidoscope_cookery:spicy_chicken",
+      "kaleidoscope_cookery:pan_seared_knight_steak",
+      "kaleidoscope_cookery:stargazy_pie",
+      "kaleidoscope_cookery:sweet_and_sour_ender_pearls",
+      "kaleidoscope_cookery:crystal_lamb_chop",
+      "kaleidoscope_cookery:blaze_lamb_chop",
+      "kaleidoscope_cookery:frost_lamb_chop",
+      "kaleidoscope_cookery:nether_style_sashimi",
+      "kaleidoscope_cookery:end_style_sashimi",
+      "kaleidoscope_cookery:desert_style_sashimi",
+      "kaleidoscope_cookery:tundra_style_sashimi",
+      "kaleidoscope_cookery:cold_style_sashimi",
+      "kaleidoscope_cookery:candied_potato",
+      "kaleidoscope_cookery:stuffed_tiger_skin_pepper",
+      "kaleidoscope_cookery:spicy_rabbit_head",
+      "kaleidoscope_cookery:fried_caterpillar",
+      "kaleidoscope_cookery:fried_spring_roll",
+      "kaleidoscope_cookery:braised_pork_ribs",
+      "kaleidoscope_cookery:cold_roasted_meat",
+      "kaleidoscope_cookery:oil_splashed_fish",
+      "kaleidoscope_cookery:cold_cut_ham_slices",
+      "kaleidoscope_cookery:dough_drop_soup",
+      "kaleidoscope_cookery:four_joy_meatball_soup",
+      "kaleidoscope_cookery:numbing_spicy_chicken",
+      "kaleidoscope_cookery:spicy_blood_stew",
+      "kaleidoscope_cookery:brown_mushroom_pot_soup",
+      "kaleidoscope_cookery:red_mushroom_pot_soup",
+      "kaleidoscope_cookery:warped_fungus_pot_soup",
+      "kaleidoscope_cookery:crimson_fungus_pot_soup",
+      "kaleidoscope_cookery:buddha_jumps_over_the_wall",
+      "kaleidoscope_cookery:golden_salad",
+      "kaleidoscope_cookery:clay_pot_milk_tea",
+      "kaleidoscope_cookery:shengjian_mantou_plate",
+      "kaleidoscope_cookery:baozi_plate",
+      "kaleidoscope_cookery:qingtuan_plate",
+      "kaleidoscope_cookery:sticky_candy_plate",
+      "kaleidoscope_cookery:sticky_rice_cake_plate",
+      "kaleidoscope_cookery:zongzi_plate",
+      "kaleidoscope_cookery:berry_platter",
+      "kaleidoscope_cookery:apple_platter",
+      "kaleidoscope_cookery:tomato_platter",
+      "kaleidoscope_cookery:watermelon_platter",
+      "kaleidoscope_cookery:chorus_fruit_platter",
+      "kaleidoscope_cookery:tieguanyin_tea_bag",
+      "kaleidoscope_cookery:biluochun_tea_bag",
+      "kaleidoscope_cookery:oolong_tea_bag",
+      "kaleidoscope_cookery:sakura_fubuki_tea_bag",
+      "kaleidoscope_cookery:barley_tea_bag",
+      "kaleidoscope_cookery:butter_tea_bag",
+      "kaleidoscope_cookery:empty_cup",
+      "kaleidoscope_cookery:mystery_tea",
+      "kaleidoscope_cookery:barley_tea",
+      "kaleidoscope_cookery:tieguanyin",
+      "kaleidoscope_cookery:biluochun",
+      "kaleidoscope_cookery:oolong",
+      "kaleidoscope_cookery:butter_tea",
+      "kaleidoscope_cookery:sakura_fubuki",
+      "kaleidoscope_cookery:flower_tea",
+      "kaleidoscope_cookery:stove",
+      "kaleidoscope_cookery:shawarma_spit",
+      "kaleidoscope_cookery:straw_block",
+      "kaleidoscope_cookery:oil_block",
+      "kaleidoscope_cookery:pot",
+      "kaleidoscope_cookery:stockpot",
+      "kaleidoscope_cookery:stockpot_lid",
+      "kaleidoscope_cookery:chopping_board",
+      "kaleidoscope_cookery:bamboo_tray",
+      "kaleidoscope_cookery:millstone",
+      "kaleidoscope_cookery:steamer",
+      "kaleidoscope_cookery:teapot",
+      "kaleidoscope_cookery:trash_can",
+      "kaleidoscope_cookery:kitchenware_racks",
+      "kaleidoscope_cookery:fruit_basket",
+      "kaleidoscope_cookery:scarecrow",
+      "kaleidoscope_cookery:enamel_basin",
+      "kaleidoscope_cookery:oil_pot",
+      {
+        "item": "kaleidoscope_cookery:oil_pot",
+        "components": {
+          "kaleidoscope_cookery:oil_pot_oil_count": 256
+        }
+      },
+      "kaleidoscope_cookery:oil",
+      "kaleidoscope_cookery:recipe_item",
+      "kaleidoscope_cookery:transmutation_lunch_bag",
+      "kaleidoscope_cookery:tea_banner",
+      "kaleidoscope_cookery:flour",
+      "kaleidoscope_cookery:raw_dough",
+      "kaleidoscope_cookery:raw_noodles",
+      "kaleidoscope_cookery:stuffed_dough_food",
+      "kaleidoscope_cookery:raw_zongzi",
+      "kaleidoscope_cookery:raw_bamboo_tube_rice",
+      "kaleidoscope_cookery:chili_ristra",
+      "kaleidoscope_cookery:strung_mushrooms",
+      "kaleidoscope_cookery:rice",
+      "kaleidoscope_cookery:wild_rice",
+      "kaleidoscope_cookery:tomato_seed",
+      "kaleidoscope_cookery:chili_seed",
+      "kaleidoscope_cookery:lettuce_seed",
+      "kaleidoscope_cookery:tea_seed",
+      "kaleidoscope_cookery:kitchen_shovel",
+      "kaleidoscope_cookery:sickle",
+      "kaleidoscope_cookery:gold_kitchen_knife",
+      "kaleidoscope_cookery:iron_kitchen_knife",
+      "kaleidoscope_cookery:diamond_kitchen_knife",
+      "kaleidoscope_cookery:netherite_kitchen_knife",
+      "kaleidoscope_cookery:straw_hat",
+      "kaleidoscope_cookery:straw_hat_flower",
+      "kaleidoscope_cookery:farmer_chest_plate",
+      "kaleidoscope_cookery:farmer_leggings",
+      "kaleidoscope_cookery:farmer_boots",
+      "kaleidoscope_cookery:cook_stool_oak",
+      "kaleidoscope_cookery:cook_stool_spruce",
+      "kaleidoscope_cookery:cook_stool_acacia",
+      "kaleidoscope_cookery:cook_stool_bamboo",
+      "kaleidoscope_cookery:cook_stool_birch",
+      "kaleidoscope_cookery:cook_stool_cherry",
+      "kaleidoscope_cookery:cook_stool_crimson",
+      "kaleidoscope_cookery:cook_stool_dark_oak",
+      "kaleidoscope_cookery:cook_stool_jungle",
+      "kaleidoscope_cookery:cook_stool_mangrove",
+      "kaleidoscope_cookery:cook_stool_warped",
+      "kaleidoscope_cookery:chair_oak",
+      "kaleidoscope_cookery:chair_spruce",
+      "kaleidoscope_cookery:chair_acacia",
+      "kaleidoscope_cookery:chair_bamboo",
+      "kaleidoscope_cookery:chair_birch",
+      "kaleidoscope_cookery:chair_cherry",
+      "kaleidoscope_cookery:chair_crimson",
+      "kaleidoscope_cookery:chair_dark_oak",
+      "kaleidoscope_cookery:chair_jungle",
+      "kaleidoscope_cookery:chair_mangrove",
+      "kaleidoscope_cookery:chair_warped",
+      "kaleidoscope_cookery:table_oak",
+      "kaleidoscope_cookery:table_spruce",
+      "kaleidoscope_cookery:table_acacia",
+      "kaleidoscope_cookery:table_bamboo",
+      "kaleidoscope_cookery:table_birch",
+      "kaleidoscope_cookery:table_cherry",
+      "kaleidoscope_cookery:table_crimson",
+      "kaleidoscope_cookery:table_dark_oak",
+      "kaleidoscope_cookery:table_jungle",
+      "kaleidoscope_cookery:table_mangrove",
+      "kaleidoscope_cookery:table_warped",
+      "kaleidoscope_cookery:long_bench",
+      "kaleidoscope_cookery:eight_immortals_table",
+      "kaleidoscope_cookery:red_lantern",
+      "kaleidoscope_grilling:grill",
+      "kaleidoscope_grilling:oil_press",
+      "kaleidoscope_grilling:big_vat",
+      "kaleidoscope_grilling:advanced_rack",
+      {
+        "item": "kaleidoscope_grilling:skewer_recipe_book",
+        "components": {
+          "minecraft:custom_data": {
+            "RecipeResult": "kaleidoscope_grilling:raw_beef_skewer"
+          }
+        }
+      },
+      "kaleidoscope_grilling:empty_seasoning_bottle",
+      {
+        "item": "kaleidoscope_grilling:special_seasoning",
+        "components": {
+          "minecraft:custom_data": {
+            "SeasoningIngredients": [
+              "kaleidoscope_grilling:green_chili_powder",
+              "kaleidoscope_grilling:sichuan_pepper",
+              "kaleidoscope_grilling:onion_powder"
+            ]
+          }
+        }
+      },
+      {
+        "item": "kaleidoscope_cookery:oil_pot",
+        "components": {
+          "minecraft:custom_data": {
+            "grilling_oil_type": "canola"
+          },
+          "kaleidoscope_cookery:oil_pot_oil_count": 64,
+          "minecraft:custom_name": "{\"translate\":\"item.kaleidoscope_grilling.oil_pot.canola\"}"
+        }
+      },
+      {
+        "item": "kaleidoscope_cookery:oil_pot",
+        "components": {
+          "minecraft:custom_data": {
+            "grilling_oil_type": "secret_chili"
+          },
+          "kaleidoscope_cookery:oil_pot_oil_count": 64,
+          "minecraft:custom_name": "{\"translate\":\"item.kaleidoscope_grilling.oil_pot.secret_chili\"}"
+        }
+      },
+      {
+        "item": "kaleidoscope_cookery:oil_pot",
+        "components": {
+          "minecraft:custom_data": {
+            "grilling_oil_type": "premium_chili"
+          },
+          "kaleidoscope_cookery:oil_pot_oil_count": 64,
+          "minecraft:custom_name": "{\"translate\":\"item.kaleidoscope_grilling.oil_pot.premium_chili\"}"
+        }
+      },
+      "kaleidoscope_grilling:canola_oil_bucket",
+      "kaleidoscope_grilling:secret_chili_oil_bucket",
+      "kaleidoscope_grilling:premium_chili_oil_bucket",
+      {
+        "item": "kaleidoscope_grilling:secret_skewer",
+        "components": {
+          "minecraft:custom_data": {
+            "SkewerIngredients": [
+              "minecraft:apple",
+              "kaleidoscope_grilling:beef_chunks",
+              "minecraft:brown_mushroom"
+            ],
+            "SkewerModelVariants": [
+              4,
+              8,
+              6
+            ],
+            "CreativeSkewerPreview": 1
+          }
+        }
+      },
+      "kaleidoscope_grilling:raw_beef_skewer",
+      "kaleidoscope_grilling:raw_pork_belly_skewer",
+      "kaleidoscope_grilling:raw_chicken_skin_skewer",
+      "kaleidoscope_grilling:raw_mid_wing_skewer",
+      "kaleidoscope_grilling:raw_squid_tentacle_skewer",
+      "kaleidoscope_grilling:raw_fish_skewer",
+      "kaleidoscope_grilling:raw_sweet_potato_sheet_skewer",
+      "kaleidoscope_grilling:raw_potato_slice_skewer",
+      "kaleidoscope_grilling:raw_caterpillar_skewer",
+      "kaleidoscope_grilling:raw_mushroom_skewer",
+      "kaleidoscope_grilling:raw_bun_slice_skewer",
+      "kaleidoscope_grilling:raw_ender_pearl_skewer",
+      "kaleidoscope_grilling:raw_meatball_skewer",
+      "kaleidoscope_grilling:raw_slime_skewer",
+      "kaleidoscope_grilling:raw_meat_and_bone_skewer",
+      "kaleidoscope_grilling:raw_fried_egg_skewer",
+      "kaleidoscope_grilling:raw_gluten_skewer",
+      "kaleidoscope_grilling:raw_lamb_skewer",
+      "kaleidoscope_grilling:raw_golden_skewer",
+      "kaleidoscope_grilling:grilled_beef_skewer",
+      "kaleidoscope_grilling:grilled_pork_belly_skewer",
+      "kaleidoscope_grilling:grilled_chicken_skin_skewer",
+      "kaleidoscope_grilling:grilled_mid_wing_skewer",
+      "kaleidoscope_grilling:grilled_squid_tentacle_skewer",
+      "kaleidoscope_grilling:grilled_fish_skewer",
+      "kaleidoscope_grilling:grilled_sweet_potato_sheet_skewer",
+      "kaleidoscope_grilling:grilled_potato_slice_skewer",
+      "kaleidoscope_grilling:grilled_caterpillar_skewer",
+      "kaleidoscope_grilling:grilled_mushroom_skewer",
+      "kaleidoscope_grilling:grilled_bun_slice_skewer",
+      "kaleidoscope_grilling:grilled_ender_pearl_skewer",
+      "kaleidoscope_grilling:grilled_meatball_skewer",
+      "kaleidoscope_grilling:grilled_slime_skewer",
+      "kaleidoscope_grilling:grilled_meat_and_bone_skewer",
+      "kaleidoscope_grilling:grilled_fried_egg_skewer",
+      "kaleidoscope_grilling:grilled_gluten_skewer",
+      "kaleidoscope_grilling:grilled_lamb_skewer",
+      "kaleidoscope_grilling:grilled_golden_skewer",
+      "kaleidoscope_grilling:ordinary_skewer",
+      {
+        "item": "kaleidoscope_grilling:mysterious_skewer",
+        "components": {
+          "minecraft:custom_data": {
+            "SkewerIngredients": [
+              "minecraft:apple",
+              "kaleidoscope_grilling:beef_chunks",
+              "minecraft:brown_mushroom"
+            ],
+            "SkewerModelVariants": [
+              4,
+              8,
+              6
+            ],
+            "FailedSkewerSource": "custom",
+            "Cooked": 1
+          }
+        }
+      },
+      {
+        "item": "kaleidoscope_grilling:dark_grilling",
+        "components": {
+          "minecraft:custom_data": {
+            "FailedSkewerSource": "kaleidoscope_grilling:raw_beef_skewer"
+          }
+        }
+      },
+      "kaleidoscope_grilling:beef_chunks",
+      "kaleidoscope_grilling:chicken_skin",
+      "kaleidoscope_grilling:chicken_wing",
+      "kaleidoscope_grilling:squid_tentacle",
+      "kaleidoscope_grilling:houttuynia",
+      "kaleidoscope_grilling:minced_houttuynia",
+      "kaleidoscope_grilling:carrot_dice",
+      "kaleidoscope_grilling:raw_sweet_potato_sheet",
+      "kaleidoscope_grilling:potato_slice",
+      "kaleidoscope_grilling:raw_mantou_slice",
+      "kaleidoscope_grilling:green_chili_powder",
+      "kaleidoscope_grilling:sichuan_pepper",
+      "kaleidoscope_grilling:onion_powder",
+      "kaleidoscope_grilling:houttuynia_powder",
+      "kaleidoscope_grilling:totem_powder",
+      "kaleidoscope_grilling:dragon_egg_powder",
+      "kaleidoscope_grilling:oil_cake",
+      "kaleidoscope_grilling:oil_residue",
+      "kaleidoscope_grilling:canola_powder",
+      "kaleidoscope_grilling:red_chili_powder",
+      "kaleidoscope_grilling:onion",
+      "kaleidoscope_grilling:sweet_potato",
+      "kaleidoscope_grilling:roasted_sweet_potato",
+      "kaleidoscope_grilling:sweet_potato_powder",
+      "kaleidoscope_grilling:roasted_chicken_wing",
+      "kaleidoscope_grilling:cold_houttuynia",
+      "kaleidoscope_grilling:sugared_tomato",
+      "kaleidoscope_grilling:pepper_honey",
+      "kaleidoscope_grilling:houttuynia_stir_fried_pork",
+      "kaleidoscope_grilling:green_pepper_squid_tentacles",
+      "kaleidoscope_grilling:braised_chicken_wings",
+      "kaleidoscope_grilling:potato_beef_stew",
+      "kaleidoscope_grilling:sour_spicy_noodles",
+      "kaleidoscope_grilling:red_sweet_potato_porridge",
+      "kaleidoscope_grilling:canola_seeds",
+      "kaleidoscope_grilling:pepper_log",
+      "kaleidoscope_grilling:pepper_leaves",
+      "kaleidoscope_grilling:pepper_sapling",
+      "kaleidoscope_tavern:bar_cabinet",
+      "kaleidoscope_tavern:glass_bar_cabinet",
+      "kaleidoscope_tavern:cellar_cabinet",
+      "kaleidoscope_tavern:bar_counter",
+      "kaleidoscope_tavern:table",
+      "kaleidoscope_tavern:tilted_rack",
+      "kaleidoscope_tavern:circular_rack",
+      "kaleidoscope_tavern:holder",
+      "kaleidoscope_tavern:glassware_holder",
+      "kaleidoscope_tavern:stepladder",
+      "kaleidoscope_tavern:string_lights_colorless",
+      "kaleidoscope_tavern:string_lights_white",
+      "kaleidoscope_tavern:string_lights_light_gray",
+      "kaleidoscope_tavern:string_lights_gray",
+      "kaleidoscope_tavern:string_lights_black",
+      "kaleidoscope_tavern:string_lights_brown",
+      "kaleidoscope_tavern:string_lights_red",
+      "kaleidoscope_tavern:string_lights_orange",
+      "kaleidoscope_tavern:string_lights_yellow",
+      "kaleidoscope_tavern:string_lights_lime",
+      "kaleidoscope_tavern:string_lights_green",
+      "kaleidoscope_tavern:string_lights_cyan",
+      "kaleidoscope_tavern:string_lights_light_blue",
+      "kaleidoscope_tavern:string_lights_blue",
+      "kaleidoscope_tavern:string_lights_purple",
+      "kaleidoscope_tavern:string_lights_magenta",
+      "kaleidoscope_tavern:string_lights_pink",
+      "kaleidoscope_tavern:bell_pendant_lamp",
+      "kaleidoscope_tavern:yellow_pendant_lamp",
+      "kaleidoscope_tavern:blue_pendant_lamp",
+      "kaleidoscope_tavern:white_sofa",
+      "kaleidoscope_tavern:light_gray_sofa",
+      "kaleidoscope_tavern:gray_sofa",
+      "kaleidoscope_tavern:black_sofa",
+      "kaleidoscope_tavern:brown_sofa",
+      "kaleidoscope_tavern:red_sofa",
+      "kaleidoscope_tavern:orange_sofa",
+      "kaleidoscope_tavern:yellow_sofa",
+      "kaleidoscope_tavern:lime_sofa",
+      "kaleidoscope_tavern:green_sofa",
+      "kaleidoscope_tavern:cyan_sofa",
+      "kaleidoscope_tavern:light_blue_sofa",
+      "kaleidoscope_tavern:blue_sofa",
+      "kaleidoscope_tavern:purple_sofa",
+      "kaleidoscope_tavern:magenta_sofa",
+      "kaleidoscope_tavern:pink_sofa",
+      "kaleidoscope_tavern:white_bar_stool",
+      "kaleidoscope_tavern:light_gray_bar_stool",
+      "kaleidoscope_tavern:gray_bar_stool",
+      "kaleidoscope_tavern:black_bar_stool",
+      "kaleidoscope_tavern:brown_bar_stool",
+      "kaleidoscope_tavern:red_bar_stool",
+      "kaleidoscope_tavern:orange_bar_stool",
+      "kaleidoscope_tavern:yellow_bar_stool",
+      "kaleidoscope_tavern:lime_bar_stool",
+      "kaleidoscope_tavern:green_bar_stool",
+      "kaleidoscope_tavern:cyan_bar_stool",
+      "kaleidoscope_tavern:light_blue_bar_stool",
+      "kaleidoscope_tavern:blue_bar_stool",
+      "kaleidoscope_tavern:purple_bar_stool",
+      "kaleidoscope_tavern:magenta_bar_stool",
+      "kaleidoscope_tavern:pink_bar_stool",
+      "kaleidoscope_tavern:base_sandwich_board",
+      "kaleidoscope_tavern:grass_sandwich_board",
+      "kaleidoscope_tavern:pink_petals_sandwich_board",
+      "kaleidoscope_tavern:sunflower_sandwich_board",
+      "kaleidoscope_tavern:poppy_sandwich_board",
+      "kaleidoscope_tavern:cornflower_sandwich_board",
+      "kaleidoscope_tavern:orchid_sandwich_board",
+      "kaleidoscope_tavern:allium_sandwich_board",
+      "kaleidoscope_tavern:azure_bluet_sandwich_board",
+      "kaleidoscope_tavern:tulip_sandwich_board",
+      "kaleidoscope_tavern:torchflower_sandwich_board",
+      "kaleidoscope_tavern:wither_rose_sandwich_board",
+      "kaleidoscope_tavern:peony_sandwich_board",
+      "kaleidoscope_tavern:pitcher_plant_sandwich_board",
+      "kaleidoscope_tavern:ysbb_painting",
+      "kaleidoscope_tavern:tartaric_acid_painting",
+      "kaleidoscope_tavern:cr019_painting",
+      "kaleidoscope_tavern:unknown_painting",
+      "kaleidoscope_tavern:master_marisa_painting",
+      "kaleidoscope_tavern:bfxm_painting",
+      "kaleidoscope_tavern:bmt_painting",
+      "kaleidoscope_tavern:chen_painting",
+      "kaleidoscope_tavern:cha_painting",
+      "kaleidoscope_tavern:rabbit_painting",
+      "kaleidoscope_tavern:ch_painting",
+      "kaleidoscope_tavern:dream_painting",
+      "kaleidoscope_tavern:qxxy_painting",
+      "kaleidoscope_tavern:son_of_man_painting",
+      "kaleidoscope_tavern:david_painting",
+      "kaleidoscope_tavern:girl_with_pearl_earring_painting",
+      "kaleidoscope_tavern:starry_night_painting",
+      "kaleidoscope_tavern:van_gogh_self_portrait_painting",
+      "kaleidoscope_tavern:father_painting",
+      "kaleidoscope_tavern:great_wave_painting",
+      "kaleidoscope_tavern:mona_lisa_painting",
+      "kaleidoscope_tavern:mondrian_painting",
+      "kaleidoscope_tavern:chalkboard",
+      "kaleidoscope_tavern:sakura_incense",
+      "kaleidoscope_tavern:pine_incense",
+      "kaleidoscope_tavern:ginkgo_incense",
+      "kaleidoscope_tavern:spore_incense",
+      "kaleidoscope_tavern:catnip_incense",
+      "kaleidoscope_tavern:snow_incense",
+      "kaleidoscope_tavern:butterfly_incense",
+      "kaleidoscope_tavern:firefly_incense",
+      "kaleidoscope_tavern:grapevine",
+      "kaleidoscope_tavern:grape",
+      "kaleidoscope_tavern:ice_grape",
+      "kaleidoscope_tavern:gold_grape",
+      "kaleidoscope_tavern:green_grape",
+      "kaleidoscope_tavern:trellis",
+      "kaleidoscope_tavern:pressing_tub",
+      "kaleidoscope_tavern:barrel",
+      "kaleidoscope_tavern:tap",
+      "kaleidoscope_tavern:shaker",
+      "kaleidoscope_tavern:grape_bucket",
+      "kaleidoscope_tavern:ice_grape_bucket",
+      "kaleidoscope_tavern:gold_grape_bucket",
+      "kaleidoscope_tavern:green_grape_bucket",
+      "kaleidoscope_tavern:sweet_berries_bucket",
+      "kaleidoscope_tavern:glow_berries_bucket",
+      "kaleidoscope_tavern:empty_bottle",
+      "kaleidoscope_tavern:empty_glassware",
+      "kaleidoscope_tavern:molotov",
+      "kaleidoscope_tavern:watermelon_juice",
+      {
+        "item": "kaleidoscope_tavern:vinegar",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:wine",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:sakura_wine",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:champagne",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:brandy",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:carignan",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:ice_wine",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:polaris_sweet_white",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:sherry",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:mother_snow",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:miners_star",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:honey_wine",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:madame_shexiang",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:sunset_glow",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:riesling_dry_white",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:luminous_bride",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:glowflower_brew",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:plum_wine",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:sweet_berry_wine",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:red_queen",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:vodka",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:whiskey",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_tavern:rum",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      "kaleidoscope_tavern:signature_cocktail",
+      "kaleidoscope_tavern:mystery_cocktail",
+      "kaleidoscope_tavern:white_lady",
+      "kaleidoscope_tavern:emerald",
+      "kaleidoscope_tavern:brass_heart",
+      "kaleidoscope_tavern:godfather",
+      "kaleidoscope_tavern:grasshopper",
+      "kaleidoscope_tavern:screwdriver",
+      "kaleidoscope_tavern:mojito",
+      "kaleidoscope_tavern:allium_garden",
+      "kaleidoscope_tavern:depth_charge",
+      "kaleidoscope_tavern:nether_special",
+      "kaleidoscope_tavern:bloody_mary",
+      "kaleidoscope_tavern:sculk_special",
+      {
+        "item": "kaleidoscope_world_liquor:bombay_sapphire_gin",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:jack_daniel",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:smirnoff_red_vodka",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:absolut_vodka",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:pina_colada",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:maotai",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:bacardi_carta_blanca",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:spiryt_vodka",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:skyy_vodka",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:johnnie_walker",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:lafite_1982",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:strongbow",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:dassai",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:bamboo_leaf_green_liquor",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:kwas_chlebowy",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:cool_tea",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:sour_plum",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      "kaleidoscope_world_liquor:cola",
+      "kaleidoscope_world_liquor:tonic_water",
+      "kaleidoscope_world_liquor:jerk",
+      "kaleidoscope_world_liquor:shrimp_cocktail",
+      "kaleidoscope_world_liquor:around_the_world",
+      "kaleidoscope_world_liquor:highball",
+      "kaleidoscope_world_liquor:long_island_iced_tea",
+      "kaleidoscope_world_liquor:pine_colada",
+      "kaleidoscope_world_liquor:gin_tonic",
+      "kaleidoscope_world_liquor:freezer",
+      "kaleidoscope_world_liquor:custom_record",
+      "kaleidoscope_twilight:liangshan_ice_cone",
+      "kaleidoscope_twilight:kita_stuffed_crisp",
+      "kaleidoscope_twilight:pochi_pudding",
+      "kaleidoscope_twilight:magic_crispy_corner",
+      {
+        "item": "smc:ice_tea",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      "kaleidoscope_world_liquor:bar_stool_white",
+      "kaleidoscope_world_liquor:bar_stool_light_gray",
+      "kaleidoscope_world_liquor:bar_stool_gray",
+      "kaleidoscope_world_liquor:bar_stool_black",
+      "kaleidoscope_world_liquor:bar_stool_brown",
+      "kaleidoscope_world_liquor:bar_stool_red",
+      "kaleidoscope_world_liquor:bar_stool_orange",
+      "kaleidoscope_world_liquor:bar_stool_yellow",
+      "kaleidoscope_world_liquor:bar_stool_lime",
+      "kaleidoscope_world_liquor:bar_stool_green",
+      "kaleidoscope_world_liquor:bar_stool_cyan",
+      "kaleidoscope_world_liquor:bar_stool_light_blue",
+      "kaleidoscope_world_liquor:bar_stool_blue",
+      "kaleidoscope_world_liquor:bar_stool_purple",
+      "kaleidoscope_world_liquor:bar_stool_magenta",
+      "kaleidoscope_world_liquor:bar_stool_pink",
+      "kaleidoscope_world_liquor:pink_pendant_lamp",
+      "kaleidoscope_world_liquor:green_pendant_lamp",
+      "kaleidoscope_world_liquor:oak_bar_cabinet",
+      "kaleidoscope_world_liquor:oak_cellar_cabinet",
+      "kaleidoscope_world_liquor:birch_bar_cabinet",
+      "kaleidoscope_world_liquor:birch_cellar_cabinet",
+      "kaleidoscope_world_liquor:spruce_bar_cabinet",
+      "kaleidoscope_world_liquor:spruce_cellar_cabinet",
+      "kaleidoscope_world_liquor:dark_oak_bar_cabinet",
+      "kaleidoscope_world_liquor:dark_oak_cellar_cabinet",
+      "kaleidoscope_world_liquor:cherry_bar_cabinet",
+      "kaleidoscope_world_liquor:cherry_cellar_cabinet"
+    ],
+    "order": []
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "faz_roleplay_plus:roleplay_item_tab"
+    ],
+    "icon": "faz_roleplay_plus:fireman_axe",
+    "remove_items": [],
+    "add_items": [
+      "faz_roleplay_plus:fireman_axe",
+      "faz_roleplay_plus:knife",
+      "faz_roleplay_plus:money"
+    ],
+    "order": []
+  }
+]

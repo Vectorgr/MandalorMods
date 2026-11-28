@@ -1,0 +1,38 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:automotives"
+    ],
+    "icon": "mts:automotives.boilerbox",
+    "remove_items": [],
+    "add_items": [
+      "mts:automotives.biplane",
+      "mts:automotives.boilerbox",
+      "mts:automotives.dashornament_frogport",
+      "mts:automotives.dashornament_kiwi",
+      "mts:automotives.dashornament_smartobserver",
+      "mts:automotives.dashornament_snail",
+      "mts:automotives.upgrade_airhorn",
+      "mts:automotives.upgrade_bombbay",
+      "mts:automotives.upgrade_cab",
+      "mts:automotives.upgrade_cakeloader",
+      "mts:automotives.upgrade_cowcatcher",
+      "mts:automotives.upgrade_fuel",
+      "mts:automotives.upgrade_gunturret",
+      "mts:automotives.upgrade_navalhorn",
+      "mts:automotives.upgrade_nitro",
+      "mts:automotives.upgrade_pontoons",
+      "mts:automotives.upgrade_seat",
+      "mts:automotives.upgrade_storage",
+      "mts:automotives.upgrade_turbo",
+      "mts:automotives.upgrade_urlwings",
+      "mts:automotives.bullet_bomb",
+      "mts:automotives.bullet_cakecapsule",
+      "mts:automotives.bullet_gunturret",
+      "mts:automotives.blowtorch",
+      "mts:automotives.ratchet"
+    ],
+    "order": []
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "kaleidoscope_doll:author_doll"
+    ],
+    "icon": "kaleidoscope_doll:doll_0",
+    "remove_items": [],
+    "add_items": [
+      "kaleidoscope_doll:doll_0",
+      "kaleidoscope_doll:doll_1",
+      "kaleidoscope_doll:doll_67",
+      "kaleidoscope_doll:doll_68",
+      "kaleidoscope_doll:doll_599",
+      "kaleidoscope_doll:doll_601",
+      "kaleidoscope_doll:doll_614",
+      "kaleidoscope_doll:doll_692",
+      "kaleidoscope_doll:doll_708",
+      "kaleidoscope_world_liquor:doll_3",
+      "kaleidoscope_world_liquor:doll_2",
+      "kaleidoscope_world_liquor:doll_1",
+      "kaleidoscope_world_liquor:doll_0",
+      "kaleidoscope_world_liquor:doll_5",
+      "kaleidoscope_world_liquor:doll_4"
+    ],
+    "order": []
+  }
+]

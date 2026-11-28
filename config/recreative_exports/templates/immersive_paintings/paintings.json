@@ -1,0 +1,17 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "immersive_paintings:paintings"
+    ],
+    "icon": "immersive_paintings:painting",
+    "remove_items": [],
+    "add_items": [
+      "immersive_paintings:painting",
+      "immersive_paintings:glow_painting",
+      "immersive_paintings:graffiti",
+      "immersive_paintings:glow_graffiti"
+    ],
+    "order": []
+  }
+]

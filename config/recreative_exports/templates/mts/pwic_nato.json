@@ -1,0 +1,17 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:pwic_nato"
+    ],
+    "icon": "mts:pwic_nato.m1a1_green",
+    "remove_items": [],
+    "add_items": [
+      "mts:pwic_nato.m1a1_green",
+      "mts:pwic_nato.m1a1hc_green",
+      "mts:pwic_nato.m1a2sep_green",
+      "mts:pwic_nato.m1ip_green"
+    ],
+    "order": []
+  }
+]

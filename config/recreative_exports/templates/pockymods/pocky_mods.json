@@ -1,0 +1,18 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "pockymods:pocky_mods"
+    ],
+    "icon": "lumen_rigs:spotlight",
+    "remove_items": [],
+    "add_items": [
+      "lumen_rigs:spotlight",
+      "lumen_rigs:floodlight",
+      "lumen_rigs:searchlight",
+      "lumen_rigs:soft_panel",
+      "lumen_rigs:lighting_remote"
+    ],
+    "order": []
+  }
+]

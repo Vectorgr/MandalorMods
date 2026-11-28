@@ -1,0 +1,21 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:blockyrageother"
+    ],
+    "icon": "mts:blockyrageother.br_2_singularity_emerald",
+    "remove_items": [],
+    "add_items": [
+      "mts:blockyrageother.br_cupholder",
+      "mts:blockyrageother.br_cupholdercan_cola",
+      "mts:blockyrageother.br_cupholdercan_cola0",
+      "mts:blockyrageother.br_cupholdercan_ge",
+      "mts:blockyrageother.br_cupholdercan_nymphaee",
+      "mts:blockyrageother.br_cupholdercan_redcow",
+      "mts:blockyrageother.br_1_powered_emerald",
+      "mts:blockyrageother.br_2_singularity_emerald"
+    ],
+    "order": []
+  }
+]

@@ -1,0 +1,2130 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "recreative_layout:tech_utility"
+    ],
+    "icon": "mobilenetworks:mobile_phone",
+    "remove_items": [],
+    "add_items": [
+      "cold_sweat:waterskin",
+      "cold_sweat:filled_waterskin",
+      "cold_sweat:goat_fur",
+      "cold_sweat:hoglin_hide",
+      "cold_sweat:chameleon_molt",
+      "cold_sweat:minecart_insulation",
+      "cold_sweat:insulated_minecart",
+      "cold_sweat:soulspring_lamp",
+      "cold_sweat:soul_sprout",
+      "cold_sweat:thermometer",
+      "cold_sweat:thermolith",
+      "cold_sweat:hearth",
+      "cold_sweat:boiler",
+      "cold_sweat:icebox",
+      "cold_sweat:smokestack",
+      "cold_sweat:sewing_table",
+      "cold_sweat:hoglin_helmet",
+      "cold_sweat:hoglin_chestplate",
+      "cold_sweat:hoglin_leggings",
+      "cold_sweat:hoglin_boots",
+      "cold_sweat:goat_fur_helmet",
+      "cold_sweat:goat_fur_chestplate",
+      "cold_sweat:goat_fur_leggings",
+      "cold_sweat:goat_fur_boots",
+      "cold_sweat:chameleon_helmet",
+      "cold_sweat:chameleon_chestplate",
+      "cold_sweat:chameleon_leggings",
+      "cold_sweat:chameleon_boots",
+      "cold_sweat:chameleon_spawn_egg",
+      "minecraft:white_wool",
+      "minecraft:leather",
+      "minecraft:rabbit_hide",
+      "minecraft:leather_helmet",
+      "minecraft:leather_chestplate",
+      "minecraft:leather_leggings",
+      "minecraft:leather_boots",
+      "create:netherite_backtank",
+      "cuffed:handcuffs",
+      "cuffed:shackles",
+      "cuffed:fuzzy_handcuffs",
+      "cuffed:handcuffs_key",
+      "cuffed:shackles_key",
+      "minecraft:bundle",
+      "cuffed:possessions_box",
+      "cuffed:search_lens",
+      "cuffed:warning_tape",
+      "cuffed:prisoner_tag",
+      "cuffed:duck_tape",
+      "cuffed:bandage",
+      "cuffed:tray",
+      "cuffed:fork",
+      "cuffed:spoon",
+      "cuffed:knife",
+      "cuffed:padlock",
+      "cuffed:key",
+      "cuffed:key_ring",
+      "cuffed:key_mold",
+      "cuffed:baked_key_mold",
+      "cuffed:lockpick",
+      "cuffed:weighted_anchor",
+      "cuffed:cell_door",
+      "cuffed:reinforced_bars",
+      "cuffed:reinforced_bars_gap",
+      "cuffed:reinforced_smooth_stone",
+      "cuffed:reinforced_stone",
+      "cuffed:reinforced_stone_slab",
+      "cuffed:reinforced_stone_stairs",
+      "cuffed:chiseled_reinforced_stone",
+      "cuffed:reinforced_lamp",
+      "cuffed:pillory",
+      "cuffed:guillotine",
+      "cuffed:bunk",
+      "cuffed:safe",
+      {
+        "item": "cuffed:poster",
+        "components": {
+          "minecraft:custom_data": {
+            "Poster": "none"
+          }
+        }
+      },
+      {
+        "item": "cuffed:poster",
+        "components": {
+          "minecraft:custom_data": {
+            "Poster": "serenity"
+          }
+        }
+      },
+      {
+        "item": "cuffed:poster",
+        "components": {
+          "minecraft:custom_data": {
+            "Poster": "skeleton"
+          }
+        }
+      },
+      {
+        "item": "cuffed:poster",
+        "components": {
+          "minecraft:custom_data": {
+            "Poster": "impunity"
+          }
+        }
+      },
+      {
+        "item": "cuffed:poster",
+        "components": {
+          "minecraft:custom_data": {
+            "Poster": "zooom"
+          }
+        }
+      },
+      {
+        "item": "cuffed:poster",
+        "components": {
+          "minecraft:custom_data": {
+            "Poster": "a_shadow_locked_away"
+          }
+        }
+      },
+      {
+        "item": "cuffed:poster",
+        "components": {
+          "minecraft:custom_data": {
+            "Poster": "prisoner"
+          }
+        }
+      },
+      {
+        "item": "cuffed:poster",
+        "components": {
+          "minecraft:custom_data": {
+            "Poster": "lantern"
+          }
+        }
+      },
+      "cuffed:creative_restraint_cutter",
+      "cuffed:creative_key",
+      "cuffed:creative_bind_breaker",
+      "hbs_satellites:holo_base_block",
+      "hbs_satellites:holo_light_block",
+      "hbs_satellites:holo_dark_block",
+      "hbs_satellites:holo_air_block",
+      "hbs_satellites:satellite_block",
+      "hbs_satellites:satellite_controller_block",
+      "hbs_satellites:satellite_display_block",
+      "hbs_satellites:empty_controller_block",
+      "hbs_satellites:height_controller_block",
+      "hbs_satellites:position_controller_block",
+      "hbs_satellites:target_controller_block",
+      "hbs_satellites:target_receiver_block",
+      "hbs_satellites:upgrade_controller_block",
+      "hbs_satellites:multilink_upgrade",
+      "hbs_satellites:ore_scanner_upgrade",
+      "hbs_satellites:range_upgrade",
+      "hbs_satellites:depth_upgrade",
+      "hbs_satellites:entity_scanner_upgrade",
+      "hbs_satellites:player_scanner_upgrade",
+      "hbs_satellites:entity_detector_upgrade",
+      "kirrisarcade:cabinet_cave_chase",
+      "kirrisarcade:cabinet_deep_dig",
+      "kirrisarcade:cabinet_phantom_raid",
+      "kirrisarcade:cabinet_ender_serpent",
+      "kirrisarcade:cabinet_brick_blast",
+      "kirrisarcade:cabinet_rail_rush",
+      "kirrisarcade:arcade_token",
+      "kirrisarcade:arcade_ticket",
+      "kirrisarcade:prize_counter",
+      "kirrisarcade:plush_creeper",
+      "kirrisarcade:plush_phantom",
+      "kirrisarcade:plush_serpent",
+      "kirrisarcade:plush_slime",
+      "kirrisarcade:plush_miner",
+      "kirrisarcade:plush_pig",
+      "kirrisarcade:giant_plush_creeper",
+      "kirrisarcade:giant_plush_slime",
+      "kirrisarcade:trophy_bronze",
+      "kirrisarcade:trophy_silver",
+      "kirrisarcade:trophy_gold",
+      "kirrisarcade:mini_arcade",
+      "kirrisarcade:arcade_neon_sign",
+      "kirrisarcade:arcade_carpet_cosmic",
+      "kirrisarcade:arcade_carpet_neon",
+      "kirriscasino:roulette_mini",
+      "kirriscasino:roulette_table",
+      "kirriscasino:roulette_grand",
+      "kirriscasino:blackjack_table",
+      "kirriscasino:poker_table",
+      "kirriscasino:slot_machine_ruby",
+      "kirriscasino:slot_machine_gold",
+      "kirriscasino:slot_machine_emerald",
+      "kirriscasino:slot_machine_sapphire",
+      "kirriscasino:sicbo_table",
+      "kirriscasino:fortune_wheel",
+      "kirriscasino:fortune_wheel_mini",
+      "kirriscasino:fortune_wheel_grand",
+      "kirriscasino:race_track",
+      "kirriscasino:leaderboard",
+      "kirriscasino:jackpot_sign",
+      "kirriscasino:live_board",
+      "kirriscasino:neon_sign_casino",
+      "kirriscasino:neon_sign_open",
+      "kirriscasino:neon_sign_bar",
+      "kirriscasino:neon_sign_777",
+      "kirriscasino:neon_sign_cards",
+      "kirriscasino:casino_carpet_red",
+      "kirriscasino:casino_carpet_blue",
+      "kirriscasino:velvet_rope",
+      "kirriscasino:bar_stool",
+      "kirriscasino:casino_lamp",
+      "kirriscasino:chip_stack",
+      "kirriscasino:champagne_bucket",
+      "kirriscasino:ashtray",
+      "kirriscasino:giant_dice",
+      "kirriscasino:bar_counter",
+      "kirriscasino:casino_pillar",
+      "kirriscasino:casino_floor",
+      "kirriscasino:velvet_wall",
+      "kirriscasino:white_marble",
+      "kirriscasino:white_marble_stairs",
+      "kirriscasino:white_marble_slab",
+      "kirriscasino:polished_white_marble",
+      "kirriscasino:black_marble",
+      "kirriscasino:black_marble_stairs",
+      "kirriscasino:black_marble_slab",
+      "kirriscasino:polished_black_marble",
+      "kirriscasino:marble_checker_floor",
+      "kirriscasino:vegas_carpet_red",
+      "kirriscasino:vegas_carpet_red_edge",
+      "kirriscasino:vegas_carpet_red_corner",
+      "kirriscasino:vegas_carpet_blue",
+      "kirriscasino:vegas_carpet_blue_edge",
+      "kirriscasino:vegas_carpet_blue_corner",
+      "kirriscasino:mahogany_wall_panel",
+      "kirriscasino:gilded_coffer_ceiling",
+      "kirriscasino:gold_mirror",
+      "kirriscasino:coin_fountain",
+      "kirriscasino:golden_lion_statue",
+      "kirriscasino:grand_stairs",
+      "kirriscasino:velvet_curtain",
+      "kirriscasino:crystal_chandelier",
+      "kirriscasino:baccarat_table",
+      "kirriscasino:slot_stool",
+      "kirriscasino:ticket_machine",
+      "kirriscasino:lounge_armchair",
+      "kirriscasino:velvet_sofa",
+      "kirriscasino:gold_chandelier",
+      "kirriscasino:side_table",
+      "kirriscasino:glass_table",
+      "kirriscasino:card_table",
+      "kirriscasino:velvet_ottoman",
+      "kirriscasino:casino_speaker",
+      "kirriscasino:marquee_sign",
+      "kirriscasino:casino_safe",
+      "kirriscasino:arcade_machine",
+      "kirriscasino:cigar",
+      "kirriscasino:tuxedo_hat",
+      "kirriscasino:tuxedo_jacket",
+      "kirriscasino:tuxedo_trousers",
+      "kirriscasino:tuxedo_shoes",
+      "kirriscasino:scratch_card",
+      "kirriscasino:casino_guide",
+      "kirriscasino:casino_builder",
+      "kirriscasino:casino_configurator",
+      "mimi:guide",
+      "mimi:banjo",
+      "mimi:acguitar",
+      "mimi:acguitar2",
+      "mimi:acguitar3",
+      "mimi:elecguitar",
+      "mimi:elecguitar2",
+      "mimi:elecguitar3",
+      "mimi:elecguitar4",
+      "mimi:elecguitar5",
+      "mimi:bassguitar",
+      "mimi:bassguitar2",
+      "mimi:bassguitar3",
+      "mimi:violin",
+      "mimi:violin2",
+      "mimi:viola",
+      "mimi:cello",
+      "mimi:microphone",
+      "mimi:microphone2",
+      "mimi:microphone3",
+      "mimi:microphone4",
+      "mimi:microphone5",
+      "mimi:microphone6",
+      "mimi:trumpet",
+      "mimi:trumpet2",
+      "mimi:trombone",
+      "mimi:tuba",
+      "mimi:frenchhorn",
+      "mimi:saxophone",
+      "mimi:saxophone2",
+      "mimi:saxophone3",
+      "mimi:saxophone4",
+      "mimi:clarinet",
+      "mimi:flute",
+      "mimi:piccolo",
+      "mimi:ocarina",
+      "mimi:synlead",
+      "mimi:synlead2",
+      "mimi:synlead3",
+      "mimi:synlead4",
+      "mimi:kalimba",
+      "mimi:bagpipe",
+      "mimi:oboe",
+      "mimi:accordion",
+      "mimi:accordion2",
+      "mimi:harmonica",
+      "mimi:handbell",
+      "mimi:witchpipe",
+      "mimi:bonelute",
+      "mimi:glockenspiel",
+      "mimi:musicbox",
+      "mimi:bassoon",
+      "mimi:woodblock",
+      "mimi:bottle",
+      "mimi:panflute",
+      "mimi:recorder",
+      "mimi:piano",
+      "mimi:piano2",
+      "mimi:piano3",
+      "mimi:piano4",
+      "mimi:contrabass",
+      "mimi:harp",
+      "mimi:drums",
+      "mimi:drums2",
+      "mimi:drums3",
+      "mimi:drums4",
+      "mimi:drums5",
+      "mimi:organ",
+      "mimi:organ2",
+      "mimi:organ3",
+      "mimi:organ4",
+      "mimi:organ5",
+      "mimi:steeldrum",
+      "mimi:timpani",
+      "mimi:xylophone",
+      "mimi:vibraphone",
+      "mimi:marimba",
+      "mimi:celesta",
+      "mimi:tubularbells",
+      "mimi:harpsichord",
+      "mimi:keyboard",
+      "mimi:keyboard2",
+      "mimi:keyboard3",
+      "mimi:keyboard4",
+      "mimi:keyboard5",
+      "mimi:prophet",
+      "mimi:prophet2",
+      "mimi:prophet3",
+      "mimi:prophet4",
+      "mimi:prophet5",
+      "mimi:prophet6",
+      "mimi:prophet7",
+      "mimi:prophet8",
+      "mimi:prophet9",
+      "mimi:edrums",
+      "mimi:edrums2",
+      "mimi:sourcelinker",
+      "mimi:settingssync",
+      "mimi:transmitter",
+      "mimi:listener",
+      "mimi:receiver",
+      "mimi:mechanicalmaestro",
+      "mimi:effectemitter",
+      "mimi:relay",
+      "mimi:transmitterblock",
+      "mimi:tuningtable",
+      "mimi:ledcube_a",
+      "mimi:ledcube_b",
+      "mimi:ledcube_c",
+      "mimi:ledcube_d",
+      "mimi:ledcube_e",
+      "mimi:ledcube_f",
+      "mimi:ledcube_g",
+      "mimi:ledcube_h",
+      "mobilenetworks:mobile_phone",
+      "mobilenetworks:screwdriver",
+      "mobilenetworks:copper_antenna",
+      "mobilenetworks:iron_antenna",
+      "mobilenetworks:diamond_antenna",
+      "mobilenetworks:server",
+      "mobilenetworks:wifi_router",
+      "parcool:parcool_guide",
+      "parcool:iron_zipline_hook",
+      "parcool:wooden_zipline_hook",
+      "parcool:zipline_rope",
+      "parcool:traceur_boots",
+      "parcool:traceur_gloves",
+      "parcool:grappling_hook",
+      "parcool:hook",
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 16383998
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 16351261
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 13061821
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 3847130
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 16701501
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 8439583
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 15961002
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 4673362
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 10329495
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 1481884
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 8991416
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 3949738
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 8606770
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 6192150
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 11546150
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 1908001
+          }
+        }
+      },
+      "lumen_rigs:spotlight",
+      "lumen_rigs:floodlight",
+      "lumen_rigs:searchlight",
+      "lumen_rigs:soft_panel",
+      "lumen_rigs:lighting_remote",
+      "searchlight:searchlight",
+      "searchlight:wall_light_iron",
+      "searchlight:wall_light_copper",
+      "searchlight:wall_light_prismarine",
+      "searchlight:wall_light_white",
+      "searchlight:wall_light_orange",
+      "searchlight:wall_light_magenta",
+      "searchlight:wall_light_light_blue",
+      "searchlight:wall_light_yellow",
+      "searchlight:wall_light_lime",
+      "searchlight:wall_light_pink",
+      "searchlight:wall_light_gray",
+      "searchlight:wall_light_light_gray",
+      "searchlight:wall_light_cyan",
+      "searchlight:wall_light_purple",
+      "searchlight:wall_light_blue",
+      "searchlight:wall_light_brown",
+      "searchlight:wall_light_green",
+      "searchlight:wall_light_red",
+      "searchlight:wall_light_black",
+      "securitycraft:universal_block_reinforcer_lvl1",
+      "securitycraft:universal_block_reinforcer_lvl2",
+      "securitycraft:universal_block_reinforcer_lvl3",
+      "securitycraft:universal_block_remover",
+      "securitycraft:reinforced_oak_log",
+      "securitycraft:reinforced_oak_wood",
+      "securitycraft:reinforced_stripped_oak_log",
+      "securitycraft:reinforced_stripped_oak_wood",
+      "securitycraft:reinforced_oak_planks",
+      "securitycraft:reinforced_oak_stairs",
+      "securitycraft:reinforced_oak_slab",
+      "securitycraft:reinforced_oak_fence",
+      "securitycraft:reinforced_oak_fence_gate",
+      "securitycraft:reinforced_oak_pressure_plate",
+      "securitycraft:reinforced_oak_button",
+      "securitycraft:reinforced_spruce_log",
+      "securitycraft:reinforced_spruce_wood",
+      "securitycraft:reinforced_stripped_spruce_log",
+      "securitycraft:reinforced_stripped_spruce_wood",
+      "securitycraft:reinforced_spruce_planks",
+      "securitycraft:reinforced_spruce_stairs",
+      "securitycraft:reinforced_spruce_slab",
+      "securitycraft:reinforced_spruce_fence",
+      "securitycraft:reinforced_spruce_fence_gate",
+      "securitycraft:reinforced_spruce_pressure_plate",
+      "securitycraft:reinforced_spruce_button",
+      "securitycraft:reinforced_birch_log",
+      "securitycraft:reinforced_birch_wood",
+      "securitycraft:reinforced_stripped_birch_log",
+      "securitycraft:reinforced_stripped_birch_wood",
+      "securitycraft:reinforced_birch_planks",
+      "securitycraft:reinforced_birch_stairs",
+      "securitycraft:reinforced_birch_slab",
+      "securitycraft:reinforced_birch_fence",
+      "securitycraft:reinforced_birch_fence_gate",
+      "securitycraft:reinforced_birch_pressure_plate",
+      "securitycraft:reinforced_birch_button",
+      "securitycraft:reinforced_jungle_log",
+      "securitycraft:reinforced_jungle_wood",
+      "securitycraft:reinforced_stripped_jungle_log",
+      "securitycraft:reinforced_stripped_jungle_wood",
+      "securitycraft:reinforced_jungle_planks",
+      "securitycraft:reinforced_jungle_stairs",
+      "securitycraft:reinforced_jungle_slab",
+      "securitycraft:reinforced_jungle_fence",
+      "securitycraft:reinforced_jungle_fence_gate",
+      "securitycraft:reinforced_jungle_pressure_plate",
+      "securitycraft:reinforced_jungle_button",
+      "securitycraft:reinforced_acacia_log",
+      "securitycraft:reinforced_acacia_wood",
+      "securitycraft:reinforced_stripped_acacia_log",
+      "securitycraft:reinforced_stripped_acacia_wood",
+      "securitycraft:reinforced_acacia_planks",
+      "securitycraft:reinforced_acacia_stairs",
+      "securitycraft:reinforced_acacia_slab",
+      "securitycraft:reinforced_acacia_fence",
+      "securitycraft:reinforced_acacia_fence_gate",
+      "securitycraft:reinforced_acacia_pressure_plate",
+      "securitycraft:reinforced_acacia_button",
+      "securitycraft:reinforced_dark_oak_log",
+      "securitycraft:reinforced_dark_oak_wood",
+      "securitycraft:reinforced_stripped_dark_oak_log",
+      "securitycraft:reinforced_stripped_dark_oak_wood",
+      "securitycraft:reinforced_dark_oak_planks",
+      "securitycraft:reinforced_dark_oak_stairs",
+      "securitycraft:reinforced_dark_oak_slab",
+      "securitycraft:reinforced_dark_oak_fence",
+      "securitycraft:reinforced_dark_oak_fence_gate",
+      "securitycraft:reinforced_dark_oak_pressure_plate",
+      "securitycraft:reinforced_dark_oak_button",
+      "securitycraft:reinforced_mangrove_log",
+      "securitycraft:reinforced_mangrove_wood",
+      "securitycraft:reinforced_stripped_mangrove_log",
+      "securitycraft:reinforced_stripped_mangrove_wood",
+      "securitycraft:reinforced_mangrove_planks",
+      "securitycraft:reinforced_mangrove_stairs",
+      "securitycraft:reinforced_mangrove_slab",
+      "securitycraft:reinforced_mangrove_fence",
+      "securitycraft:reinforced_mangrove_fence_gate",
+      "securitycraft:reinforced_mangrove_pressure_plate",
+      "securitycraft:reinforced_mangrove_button",
+      "securitycraft:reinforced_cherry_log",
+      "securitycraft:reinforced_cherry_wood",
+      "securitycraft:reinforced_stripped_cherry_log",
+      "securitycraft:reinforced_stripped_cherry_wood",
+      "securitycraft:reinforced_cherry_planks",
+      "securitycraft:reinforced_cherry_stairs",
+      "securitycraft:reinforced_cherry_slab",
+      "securitycraft:reinforced_cherry_fence",
+      "securitycraft:reinforced_cherry_fence_gate",
+      "securitycraft:reinforced_cherry_pressure_plate",
+      "securitycraft:reinforced_cherry_button",
+      "securitycraft:reinforced_bamboo_block",
+      "securitycraft:reinforced_stripped_bamboo_block",
+      "securitycraft:reinforced_bamboo_planks",
+      "securitycraft:reinforced_bamboo_mosaic",
+      "securitycraft:reinforced_bamboo_stairs",
+      "securitycraft:reinforced_bamboo_mosaic_stairs",
+      "securitycraft:reinforced_bamboo_slab",
+      "securitycraft:reinforced_bamboo_mosaic_slab",
+      "securitycraft:reinforced_bamboo_fence",
+      "securitycraft:reinforced_bamboo_fence_gate",
+      "securitycraft:reinforced_bamboo_pressure_plate",
+      "securitycraft:reinforced_bamboo_button",
+      "securitycraft:reinforced_crimson_stem",
+      "securitycraft:reinforced_crimson_hyphae",
+      "securitycraft:reinforced_stripped_crimson_stem",
+      "securitycraft:reinforced_stripped_crimson_hyphae",
+      "securitycraft:reinforced_crimson_planks",
+      "securitycraft:reinforced_crimson_stairs",
+      "securitycraft:reinforced_crimson_slab",
+      "securitycraft:reinforced_crimson_fence",
+      "securitycraft:reinforced_crimson_fence_gate",
+      "securitycraft:reinforced_crimson_pressure_plate",
+      "securitycraft:reinforced_crimson_button",
+      "securitycraft:reinforced_warped_stem",
+      "securitycraft:reinforced_warped_hyphae",
+      "securitycraft:reinforced_stripped_warped_stem",
+      "securitycraft:reinforced_stripped_warped_hyphae",
+      "securitycraft:reinforced_warped_planks",
+      "securitycraft:reinforced_warped_stairs",
+      "securitycraft:reinforced_warped_slab",
+      "securitycraft:reinforced_warped_fence",
+      "securitycraft:reinforced_warped_fence_gate",
+      "securitycraft:reinforced_warped_pressure_plate",
+      "securitycraft:reinforced_warped_button",
+      "securitycraft:reinforced_stone",
+      "securitycraft:reinforced_stone_stairs",
+      "securitycraft:reinforced_normal_stone_slab",
+      "securitycraft:reinforced_stone_pressure_plate",
+      "securitycraft:reinforced_stone_button",
+      "securitycraft:reinforced_cobblestone",
+      "securitycraft:reinforced_cobblestone_stairs",
+      "securitycraft:reinforced_cobblestone_slab",
+      "securitycraft:reinforced_cobblestone_wall",
+      "securitycraft:reinforced_mossy_cobblestone",
+      "securitycraft:reinforced_mossy_cobblestone_stairs",
+      "securitycraft:reinforced_mossy_cobblestone_slab",
+      "securitycraft:reinforced_mossy_cobblestone_wall",
+      "securitycraft:reinforced_smooth_stone",
+      "securitycraft:reinforced_stone_slab",
+      "securitycraft:reinforced_stone_bricks",
+      "securitycraft:reinforced_cracked_stone_bricks",
+      "securitycraft:reinforced_stone_brick_stairs",
+      "securitycraft:reinforced_stone_brick_slab",
+      "securitycraft:reinforced_stone_brick_wall",
+      "securitycraft:reinforced_chiseled_stone_bricks",
+      "securitycraft:reinforced_mossy_stone_bricks",
+      "securitycraft:reinforced_mossy_stone_brick_stairs",
+      "securitycraft:reinforced_mossy_stone_brick_slab",
+      "securitycraft:reinforced_mossy_stone_brick_wall",
+      "securitycraft:reinforced_granite",
+      "securitycraft:reinforced_granite_stairs",
+      "securitycraft:reinforced_granite_slab",
+      "securitycraft:reinforced_granite_wall",
+      "securitycraft:reinforced_polished_granite",
+      "securitycraft:reinforced_polished_granite_stairs",
+      "securitycraft:reinforced_polished_granite_slab",
+      "securitycraft:reinforced_diorite",
+      "securitycraft:reinforced_diorite_stairs",
+      "securitycraft:reinforced_diorite_slab",
+      "securitycraft:reinforced_diorite_wall",
+      "securitycraft:reinforced_polished_diorite",
+      "securitycraft:reinforced_polished_diorite_stairs",
+      "securitycraft:reinforced_polished_diorite_slab",
+      "securitycraft:reinforced_andesite",
+      "securitycraft:reinforced_andesite_stairs",
+      "securitycraft:reinforced_andesite_slab",
+      "securitycraft:reinforced_andesite_wall",
+      "securitycraft:reinforced_polished_andesite",
+      "securitycraft:reinforced_polished_andesite_stairs",
+      "securitycraft:reinforced_polished_andesite_slab",
+      "securitycraft:reinforced_deepslate",
+      "securitycraft:reinforced_cobbled_deepslate",
+      "securitycraft:reinforced_cobbled_deepslate_stairs",
+      "securitycraft:reinforced_cobbled_deepslate_slab",
+      "securitycraft:reinforced_cobbled_deepslate_wall",
+      "securitycraft:reinforced_chiseled_deepslate",
+      "securitycraft:reinforced_polished_deepslate",
+      "securitycraft:reinforced_polished_deepslate_stairs",
+      "securitycraft:reinforced_polished_deepslate_slab",
+      "securitycraft:reinforced_polished_deepslate_wall",
+      "securitycraft:reinforced_deepslate_bricks",
+      "securitycraft:reinforced_cracked_deepslate_bricks",
+      "securitycraft:reinforced_deepslate_brick_stairs",
+      "securitycraft:reinforced_deepslate_brick_slab",
+      "securitycraft:reinforced_deepslate_brick_wall",
+      "securitycraft:reinforced_deepslate_tiles",
+      "securitycraft:reinforced_cracked_deepslate_tiles",
+      "securitycraft:reinforced_deepslate_tile_stairs",
+      "securitycraft:reinforced_deepslate_tile_slab",
+      "securitycraft:reinforced_deepslate_tile_wall",
+      "securitycraft:reinforced_tuff",
+      "securitycraft:reinforced_tuff_stairs",
+      "securitycraft:reinforced_tuff_slab",
+      "securitycraft:reinforced_tuff_wall",
+      "securitycraft:reinforced_chiseled_tuff",
+      "securitycraft:reinforced_polished_tuff",
+      "securitycraft:reinforced_polished_tuff_stairs",
+      "securitycraft:reinforced_polished_tuff_slab",
+      "securitycraft:reinforced_polished_tuff_wall",
+      "securitycraft:reinforced_tuff_bricks",
+      "securitycraft:reinforced_tuff_brick_stairs",
+      "securitycraft:reinforced_tuff_brick_slab",
+      "securitycraft:reinforced_tuff_brick_wall",
+      "securitycraft:reinforced_chiseled_tuff_bricks",
+      "securitycraft:reinforced_bricks",
+      "securitycraft:reinforced_brick_stairs",
+      "securitycraft:reinforced_brick_slab",
+      "securitycraft:reinforced_brick_wall",
+      "securitycraft:reinforced_packed_mud",
+      "securitycraft:reinforced_mud_bricks",
+      "securitycraft:reinforced_mud_brick_stairs",
+      "securitycraft:reinforced_mud_brick_slab",
+      "securitycraft:reinforced_mud_brick_wall",
+      "securitycraft:reinforced_sandstone",
+      "securitycraft:reinforced_sandstone_stairs",
+      "securitycraft:reinforced_sandstone_slab",
+      "securitycraft:reinforced_sandstone_wall",
+      "securitycraft:reinforced_chiseled_sandstone",
+      "securitycraft:reinforced_smooth_sandstone",
+      "securitycraft:reinforced_smooth_sandstone_stairs",
+      "securitycraft:reinforced_smooth_sandstone_slab",
+      "securitycraft:reinforced_cut_sandstone",
+      "securitycraft:reinforced_cut_sandstone_slab",
+      "securitycraft:reinforced_red_sandstone",
+      "securitycraft:reinforced_red_sandstone_stairs",
+      "securitycraft:reinforced_red_sandstone_slab",
+      "securitycraft:reinforced_red_sandstone_wall",
+      "securitycraft:reinforced_chiseled_red_sandstone",
+      "securitycraft:reinforced_smooth_red_sandstone",
+      "securitycraft:reinforced_smooth_red_sandstone_stairs",
+      "securitycraft:reinforced_smooth_red_sandstone_slab",
+      "securitycraft:reinforced_cut_red_sandstone",
+      "securitycraft:reinforced_cut_red_sandstone_slab",
+      "securitycraft:reinforced_sea_lantern",
+      "securitycraft:reinforced_prismarine",
+      "securitycraft:reinforced_prismarine_stairs",
+      "securitycraft:reinforced_prismarine_slab",
+      "securitycraft:reinforced_prismarine_wall",
+      "securitycraft:reinforced_prismarine_bricks",
+      "securitycraft:reinforced_prismarine_brick_stairs",
+      "securitycraft:reinforced_prismarine_brick_slab",
+      "securitycraft:reinforced_dark_prismarine",
+      "securitycraft:reinforced_dark_prismarine_stairs",
+      "securitycraft:reinforced_dark_prismarine_slab",
+      "securitycraft:reinforced_netherrack",
+      "securitycraft:reinforced_nether_bricks",
+      "securitycraft:reinforced_cracked_nether_bricks",
+      "securitycraft:reinforced_nether_brick_stairs",
+      "securitycraft:reinforced_nether_brick_slab",
+      "securitycraft:reinforced_nether_brick_wall",
+      "securitycraft:reinforced_nether_brick_fence",
+      "securitycraft:reinforced_chiseled_nether_bricks",
+      "securitycraft:reinforced_red_nether_bricks",
+      "securitycraft:reinforced_red_nether_brick_stairs",
+      "securitycraft:reinforced_red_nether_brick_slab",
+      "securitycraft:reinforced_red_nether_brick_wall",
+      "securitycraft:reinforced_basalt",
+      "securitycraft:reinforced_smooth_basalt",
+      "securitycraft:reinforced_polished_basalt",
+      "securitycraft:reinforced_blackstone",
+      "securitycraft:reinforced_blackstone_stairs",
+      "securitycraft:reinforced_blackstone_slab",
+      "securitycraft:reinforced_blackstone_wall",
+      "securitycraft:reinforced_chiseled_polished_blackstone",
+      "securitycraft:reinforced_polished_blackstone",
+      "securitycraft:reinforced_polished_blackstone_stairs",
+      "securitycraft:reinforced_polished_blackstone_slab",
+      "securitycraft:reinforced_polished_blackstone_wall",
+      "securitycraft:reinforced_polished_blackstone_pressure_plate",
+      "securitycraft:reinforced_polished_blackstone_button",
+      "securitycraft:reinforced_polished_blackstone_bricks",
+      "securitycraft:reinforced_cracked_polished_blackstone_bricks",
+      "securitycraft:reinforced_polished_blackstone_brick_stairs",
+      "securitycraft:reinforced_polished_blackstone_brick_slab",
+      "securitycraft:reinforced_polished_blackstone_brick_wall",
+      "securitycraft:reinforced_end_stone",
+      "securitycraft:reinforced_end_stone_bricks",
+      "securitycraft:reinforced_end_stone_brick_stairs",
+      "securitycraft:reinforced_end_stone_brick_slab",
+      "securitycraft:reinforced_end_stone_brick_wall",
+      "securitycraft:reinforced_purpur_block",
+      "securitycraft:reinforced_purpur_pillar",
+      "securitycraft:reinforced_purpur_stairs",
+      "securitycraft:reinforced_purpur_slab",
+      "securitycraft:reinforced_coal_block",
+      "securitycraft:reinforced_iron_block",
+      "securitycraft:reinforced_iron_bars",
+      "securitycraft:reinforced_chain",
+      "securitycraft:reinforced_gold_block",
+      "securitycraft:reinforced_redstone_block",
+      "securitycraft:reinforced_emerald_block",
+      "securitycraft:reinforced_lapis_block",
+      "securitycraft:reinforced_diamond_block",
+      "securitycraft:reinforced_netherite_block",
+      "securitycraft:reinforced_quartz_block",
+      "securitycraft:reinforced_quartz_stairs",
+      "securitycraft:reinforced_quartz_slab",
+      "securitycraft:reinforced_chiseled_quartz_block",
+      "securitycraft:reinforced_quartz_bricks",
+      "securitycraft:reinforced_quartz_pillar",
+      "securitycraft:reinforced_smooth_quartz",
+      "securitycraft:reinforced_smooth_quartz_stairs",
+      "securitycraft:reinforced_smooth_quartz_slab",
+      "securitycraft:reinforced_amethyst_block",
+      "securitycraft:reinforced_copper_block",
+      "securitycraft:reinforced_chiseled_copper",
+      "securitycraft:reinforced_copper_grate",
+      "securitycraft:reinforced_cut_copper",
+      "securitycraft:reinforced_cut_copper_stairs",
+      "securitycraft:reinforced_cut_copper_slab",
+      "securitycraft:reinforced_copper_bulb",
+      "securitycraft:reinforced_exposed_copper",
+      "securitycraft:reinforced_exposed_chiseled_copper",
+      "securitycraft:reinforced_exposed_copper_grate",
+      "securitycraft:reinforced_exposed_cut_copper",
+      "securitycraft:reinforced_exposed_cut_copper_stairs",
+      "securitycraft:reinforced_exposed_cut_copper_slab",
+      "securitycraft:reinforced_exposed_copper_bulb",
+      "securitycraft:reinforced_weathered_copper",
+      "securitycraft:reinforced_weathered_chiseled_copper",
+      "securitycraft:reinforced_weathered_copper_grate",
+      "securitycraft:reinforced_weathered_cut_copper",
+      "securitycraft:reinforced_weathered_cut_copper_stairs",
+      "securitycraft:reinforced_weathered_cut_copper_slab",
+      "securitycraft:reinforced_weathered_copper_bulb",
+      "securitycraft:reinforced_oxidized_copper",
+      "securitycraft:reinforced_oxidized_chiseled_copper",
+      "securitycraft:reinforced_oxidized_copper_grate",
+      "securitycraft:reinforced_oxidized_cut_copper",
+      "securitycraft:reinforced_oxidized_cut_copper_stairs",
+      "securitycraft:reinforced_oxidized_cut_copper_slab",
+      "securitycraft:reinforced_oxidized_copper_bulb",
+      "securitycraft:reinforced_white_wool",
+      "securitycraft:reinforced_light_gray_wool",
+      "securitycraft:reinforced_gray_wool",
+      "securitycraft:reinforced_black_wool",
+      "securitycraft:reinforced_brown_wool",
+      "securitycraft:reinforced_red_wool",
+      "securitycraft:reinforced_orange_wool",
+      "securitycraft:reinforced_yellow_wool",
+      "securitycraft:reinforced_lime_wool",
+      "securitycraft:reinforced_green_wool",
+      "securitycraft:reinforced_cyan_wool",
+      "securitycraft:reinforced_light_blue_wool",
+      "securitycraft:reinforced_blue_wool",
+      "securitycraft:reinforced_purple_wool",
+      "securitycraft:reinforced_magenta_wool",
+      "securitycraft:reinforced_pink_wool",
+      "securitycraft:reinforced_white_carpet",
+      "securitycraft:reinforced_light_gray_carpet",
+      "securitycraft:reinforced_gray_carpet",
+      "securitycraft:reinforced_black_carpet",
+      "securitycraft:reinforced_brown_carpet",
+      "securitycraft:reinforced_red_carpet",
+      "securitycraft:reinforced_orange_carpet",
+      "securitycraft:reinforced_yellow_carpet",
+      "securitycraft:reinforced_lime_carpet",
+      "securitycraft:reinforced_green_carpet",
+      "securitycraft:reinforced_cyan_carpet",
+      "securitycraft:reinforced_light_blue_carpet",
+      "securitycraft:reinforced_blue_carpet",
+      "securitycraft:reinforced_purple_carpet",
+      "securitycraft:reinforced_magenta_carpet",
+      "securitycraft:reinforced_pink_carpet",
+      "securitycraft:reinforced_hardened_clay",
+      "securitycraft:reinforced_white_terracotta",
+      "securitycraft:reinforced_light_gray_terracotta",
+      "securitycraft:reinforced_gray_terracotta",
+      "securitycraft:reinforced_black_terracotta",
+      "securitycraft:reinforced_brown_terracotta",
+      "securitycraft:reinforced_red_terracotta",
+      "securitycraft:reinforced_orange_terracotta",
+      "securitycraft:reinforced_yellow_terracotta",
+      "securitycraft:reinforced_lime_terracotta",
+      "securitycraft:reinforced_green_terracotta",
+      "securitycraft:reinforced_cyan_terracotta",
+      "securitycraft:reinforced_light_blue_terracotta",
+      "securitycraft:reinforced_blue_terracotta",
+      "securitycraft:reinforced_purple_terracotta",
+      "securitycraft:reinforced_magenta_terracotta",
+      "securitycraft:reinforced_pink_terracotta",
+      "securitycraft:reinforced_white_concrete",
+      "securitycraft:reinforced_light_gray_concrete",
+      "securitycraft:reinforced_gray_concrete",
+      "securitycraft:reinforced_black_concrete",
+      "securitycraft:reinforced_brown_concrete",
+      "securitycraft:reinforced_red_concrete",
+      "securitycraft:reinforced_orange_concrete",
+      "securitycraft:reinforced_yellow_concrete",
+      "securitycraft:reinforced_lime_concrete",
+      "securitycraft:reinforced_green_concrete",
+      "securitycraft:reinforced_cyan_concrete",
+      "securitycraft:reinforced_light_blue_concrete",
+      "securitycraft:reinforced_blue_concrete",
+      "securitycraft:reinforced_purple_concrete",
+      "securitycraft:reinforced_magenta_concrete",
+      "securitycraft:reinforced_pink_concrete",
+      "securitycraft:reinforced_white_glazed_terracotta",
+      "securitycraft:reinforced_light_gray_glazed_terracotta",
+      "securitycraft:reinforced_gray_glazed_terracotta",
+      "securitycraft:reinforced_black_glazed_terracotta",
+      "securitycraft:reinforced_brown_glazed_terracotta",
+      "securitycraft:reinforced_red_glazed_terracotta",
+      "securitycraft:reinforced_orange_glazed_terracotta",
+      "securitycraft:reinforced_yellow_glazed_terracotta",
+      "securitycraft:reinforced_lime_glazed_terracotta",
+      "securitycraft:reinforced_green_glazed_terracotta",
+      "securitycraft:reinforced_cyan_glazed_terracotta",
+      "securitycraft:reinforced_light_blue_glazed_terracotta",
+      "securitycraft:reinforced_blue_glazed_terracotta",
+      "securitycraft:reinforced_purple_glazed_terracotta",
+      "securitycraft:reinforced_magenta_glazed_terracotta",
+      "securitycraft:reinforced_pink_glazed_terracotta",
+      "securitycraft:reinforced_glass",
+      "securitycraft:reinforced_tinted_glass",
+      "securitycraft:reinforced_white_stained_glass",
+      "securitycraft:reinforced_light_gray_stained_glass",
+      "securitycraft:reinforced_gray_stained_glass",
+      "securitycraft:reinforced_black_stained_glass",
+      "securitycraft:reinforced_brown_stained_glass",
+      "securitycraft:reinforced_red_stained_glass",
+      "securitycraft:reinforced_orange_stained_glass",
+      "securitycraft:reinforced_yellow_stained_glass",
+      "securitycraft:reinforced_lime_stained_glass",
+      "securitycraft:reinforced_green_stained_glass",
+      "securitycraft:reinforced_cyan_stained_glass",
+      "securitycraft:reinforced_light_blue_stained_glass",
+      "securitycraft:reinforced_blue_stained_glass",
+      "securitycraft:reinforced_purple_stained_glass",
+      "securitycraft:reinforced_magenta_stained_glass",
+      "securitycraft:reinforced_pink_stained_glass",
+      "securitycraft:reinforced_glass_pane",
+      "securitycraft:reinforced_white_stained_glass_pane",
+      "securitycraft:reinforced_light_gray_stained_glass_pane",
+      "securitycraft:reinforced_gray_stained_glass_pane",
+      "securitycraft:reinforced_black_stained_glass_pane",
+      "securitycraft:reinforced_brown_stained_glass_pane",
+      "securitycraft:reinforced_red_stained_glass_pane",
+      "securitycraft:reinforced_orange_stained_glass_pane",
+      "securitycraft:reinforced_yellow_stained_glass_pane",
+      "securitycraft:reinforced_lime_stained_glass_pane",
+      "securitycraft:reinforced_green_stained_glass_pane",
+      "securitycraft:reinforced_cyan_stained_glass_pane",
+      "securitycraft:reinforced_light_blue_stained_glass_pane",
+      "securitycraft:reinforced_blue_stained_glass_pane",
+      "securitycraft:reinforced_purple_stained_glass_pane",
+      "securitycraft:reinforced_magenta_stained_glass_pane",
+      "securitycraft:reinforced_pink_stained_glass_pane",
+      "securitycraft:reinforced_grass_block",
+      "securitycraft:reinforced_podzol",
+      "securitycraft:reinforced_mycelium",
+      "securitycraft:reinforced_grass_path",
+      "securitycraft:reinforced_dirt",
+      "securitycraft:reinforced_coarse_dirt",
+      "securitycraft:reinforced_rooted_dirt",
+      "securitycraft:reinforced_mud",
+      "securitycraft:reinforced_clay",
+      "securitycraft:reinforced_gravel",
+      "securitycraft:reinforced_sand",
+      "securitycraft:reinforced_red_sand",
+      "securitycraft:reinforced_ice",
+      "securitycraft:reinforced_packed_ice",
+      "securitycraft:reinforced_blue_ice",
+      "securitycraft:reinforced_snow_block",
+      "securitycraft:reinforced_moss_block",
+      "securitycraft:reinforced_moss_carpet",
+      "securitycraft:reinforced_calcite",
+      "securitycraft:reinforced_dripstone_block",
+      "securitycraft:reinforced_magma_block",
+      "securitycraft:reinforced_obsidian",
+      "securitycraft:reinforced_crying_obsidian",
+      "securitycraft:reinforced_crimson_nylium",
+      "securitycraft:reinforced_warped_nylium",
+      "securitycraft:reinforced_soul_sand",
+      "securitycraft:reinforced_soul_soil",
+      "securitycraft:reinforced_bone_block",
+      "securitycraft:reinforced_raw_iron_block",
+      "securitycraft:reinforced_raw_copper_block",
+      "securitycraft:reinforced_raw_gold_block",
+      "securitycraft:reinforced_glowstone",
+      "securitycraft:reinforced_nether_wart_block",
+      "securitycraft:reinforced_warped_wart_block",
+      "securitycraft:reinforced_shroomlight",
+      "securitycraft:reinforced_ochre_froglight",
+      "securitycraft:reinforced_verdant_froglight",
+      "securitycraft:reinforced_pearlescent_froglight",
+      "securitycraft:reinforced_cobweb",
+      "securitycraft:reinforced_lantern",
+      "securitycraft:reinforced_soul_lantern",
+      "securitycraft:reinforced_end_rod",
+      "securitycraft:reinforced_redstone_lamp",
+      "securitycraft:reinforced_cauldron",
+      "securitycraft:reinforced_ladder",
+      "securitycraft:reinforced_scaffolding",
+      "securitycraft:reinforced_lightning_rod",
+      "securitycraft:reinforced_bookshelf",
+      "securitycraft:reinforced_chiseled_bookshelf",
+      "securitycraft:reinforced_lectern",
+      "securitycraft:secret_sign_item",
+      "securitycraft:secret_oak_hanging_sign",
+      "securitycraft:secret_spruce_sign_item",
+      "securitycraft:secret_spruce_hanging_sign",
+      "securitycraft:secret_birch_sign_item",
+      "securitycraft:secret_birch_hanging_sign",
+      "securitycraft:secret_jungle_sign_item",
+      "securitycraft:secret_jungle_hanging_sign",
+      "securitycraft:secret_acacia_sign_item",
+      "securitycraft:secret_acacia_hanging_sign",
+      "securitycraft:secret_dark_oak_sign_item",
+      "securitycraft:secret_dark_oak_hanging_sign",
+      "securitycraft:secret_mangrove_sign_item",
+      "securitycraft:secret_mangrove_hanging_sign",
+      "securitycraft:secret_cherry_sign_item",
+      "securitycraft:secret_cherry_hanging_sign",
+      "securitycraft:secret_bamboo_sign_item",
+      "securitycraft:secret_bamboo_hanging_sign",
+      "securitycraft:secret_crimson_sign_item",
+      "securitycraft:secret_crimson_hanging_sign",
+      "securitycraft:secret_warped_sign_item",
+      "securitycraft:secret_warped_hanging_sign",
+      "securitycraft:reinforced_lever",
+      "securitycraft:reinforced_piston",
+      "securitycraft:reinforced_sticky_piston",
+      "securitycraft:reinforced_dispenser",
+      "securitycraft:reinforced_dropper",
+      "securitycraft:reinforced_hopper",
+      "securitycraft:reinforced_observer",
+      "securitycraft:crystal_quartz",
+      "securitycraft:crystal_quartz_stairs",
+      "securitycraft:crystal_quartz_slab",
+      "securitycraft:chiseled_crystal_quartz",
+      "securitycraft:crystal_quartz_bricks",
+      "securitycraft:crystal_quartz_pillar",
+      "securitycraft:smooth_crystal_quartz",
+      "securitycraft:smooth_crystal_quartz_stairs",
+      "securitycraft:smooth_crystal_quartz_slab",
+      "securitycraft:reinforced_crystal_quartz_block",
+      "securitycraft:reinforced_crystal_quartz_stairs",
+      "securitycraft:reinforced_crystal_quartz_slab",
+      "securitycraft:reinforced_chiseled_crystal_quartz_block",
+      "securitycraft:reinforced_crystal_quartz_bricks",
+      "securitycraft:reinforced_crystal_quartz_pillar",
+      "securitycraft:reinforced_smooth_crystal_quartz",
+      "securitycraft:reinforced_smooth_crystal_quartz_stairs",
+      "securitycraft:reinforced_smooth_crystal_quartz_slab",
+      "securitycraft:block_pocket_wall",
+      "securitycraft:electrified_iron_fence",
+      "securitycraft:reinforced_fence_gate",
+      "securitycraft:reinforced_iron_trapdoor",
+      "securitycraft:keypad_trapdoor",
+      "securitycraft:scanner_trapdoor",
+      "securitycraft:door_indestructible_iron_item",
+      "securitycraft:keypad_door_item",
+      "securitycraft:scanner_door_item",
+      "securitycraft:display_case",
+      "securitycraft:glow_display_case",
+      "securitycraft:remote_access_mine",
+      "securitycraft:wire_cutters",
+      "minecraft:flint_and_steel",
+      "securitycraft:mine",
+      "securitycraft:bouncing_betty",
+      "securitycraft:claymore",
+      "securitycraft:ims",
+      "securitycraft:track_mine",
+      "securitycraft:stone_mine",
+      "securitycraft:cobblestone_mine",
+      "securitycraft:deepslate_mine",
+      "securitycraft:cobbled_deepslate_mine",
+      "securitycraft:netherrack_mine",
+      "securitycraft:gilded_blackstone_mine",
+      "securitycraft:end_stone_mine",
+      "securitycraft:dirt_mine",
+      "securitycraft:gravel_mine",
+      "securitycraft:sand_mine",
+      "securitycraft:coal_mine",
+      "securitycraft:deepslate_coal_mine",
+      "securitycraft:iron_mine",
+      "securitycraft:deepslate_iron_mine",
+      "securitycraft:copper_mine",
+      "securitycraft:deepslate_copper_mine",
+      "securitycraft:gold_mine",
+      "securitycraft:deepslate_gold_mine",
+      "securitycraft:redstone_mine",
+      "securitycraft:deepslate_redstone_mine",
+      "securitycraft:emerald_mine",
+      "securitycraft:deepslate_emerald_mine",
+      "securitycraft:lapis_mine",
+      "securitycraft:deepslate_lapis_mine",
+      "securitycraft:diamond_mine",
+      "securitycraft:deepslate_diamond_mine",
+      "securitycraft:nether_gold_mine",
+      "securitycraft:quartz_mine",
+      "securitycraft:suspicious_sand_mine",
+      "securitycraft:suspicious_gravel_mine",
+      "securitycraft:ancient_debris_mine",
+      "securitycraft:furnace_mine",
+      "securitycraft:smoker_mine",
+      "securitycraft:blast_furnace_mine",
+      "securitycraft:sc_manual",
+      "securitycraft:keypad_frame",
+      "securitycraft:keypad_item",
+      "securitycraft:keypad",
+      "securitycraft:keypad_chest",
+      "securitycraft:keypad_barrel",
+      "securitycraft:keypad_furnace",
+      "securitycraft:keypad_smoker",
+      "securitycraft:keypad_blast_furnace",
+      "securitycraft:keycard_reader",
+      "securitycraft:keycard_lock",
+      "securitycraft:keycard_lv1",
+      "securitycraft:keycard_lv2",
+      "securitycraft:keycard_lv3",
+      "securitycraft:keycard_lv4",
+      "securitycraft:keycard_lv5",
+      "securitycraft:keycard_holder",
+      "securitycraft:limited_use_keycard",
+      "securitycraft:codebreaker",
+      "securitycraft:universal_key_changer",
+      "securitycraft:retinal_scanner",
+      "securitycraft:laser_block",
+      "securitycraft:inventory_scanner",
+      "securitycraft:secure_trading_station",
+      "securitycraft:username_logger",
+      "securitycraft:portable_radar",
+      "securitycraft:trophy_system",
+      "securitycraft:rift_stabilizer",
+      "securitycraft:block_change_detector",
+      "securitycraft:projector",
+      "securitycraft:protecto",
+      "securitycraft:motion_activated_light",
+      "securitycraft:security_camera",
+      "securitycraft:camera_monitor",
+      "securitycraft:alarm",
+      "securitycraft:panic_button",
+      "securitycraft:sentry",
+      "securitycraft:remote_access_sentry",
+      "securitycraft:floor_trap",
+      "securitycraft:cage_trap",
+      "securitycraft:block_pocket_manager",
+      "securitycraft:sonic_security_system",
+      "securitycraft:portable_tune_player",
+      "securitycraft:secure_redstone_interface",
+      "securitycraft:lens",
+      {
+        "item": "securitycraft:lens",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 6591124
+          }
+        }
+      },
+      "securitycraft:whitelist_module",
+      "securitycraft:blacklist_module",
+      "securitycraft:disguise_module",
+      "securitycraft:redstone_module",
+      "securitycraft:speed_module",
+      "securitycraft:smart_module",
+      "securitycraft:storage_module",
+      "securitycraft:harming_module",
+      "securitycraft:universal_block_modifier",
+      "securitycraft:universal_owner_changer",
+      "securitycraft:taser",
+      "securitycraft:briefcase",
+      "securitycraft:incognito_mask",
+      "securitycraft:bucket_f_water",
+      "securitycraft:bucket_f_lava",
+      "securitycraft:admin_tool",
+      "securitycraft:oak_security_sea_boat",
+      "securitycraft:spruce_security_sea_boat",
+      "securitycraft:birch_security_sea_boat",
+      "securitycraft:jungle_security_sea_boat",
+      "securitycraft:acacia_security_sea_boat",
+      "securitycraft:dark_oak_security_sea_boat",
+      "securitycraft:mangrove_security_sea_boat",
+      "securitycraft:cherry_security_sea_boat",
+      "securitycraft:bamboo_security_sea_raft",
+      "sereneseasons:calendar",
+      "sereneseasons:season_sensor",
+      "signpost:brush",
+      "signpost:tool",
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:acacia",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.acacia\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:amethyst",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.amethyst\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:andesite",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.andesite\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:bamboo",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.bamboo\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:basalt",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.basalt\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:birch",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.birch\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:blackstone",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.blackstone\"}"
+        }
+      },
+      {
+        "item": "signpost:post_mushroom",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:brown_mushroom",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.brown_mushroom\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:cherry",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.cherry\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:crimson",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.crimson\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:darkoak",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.darkoak\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:deepslate",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.deepslate\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:diorite",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.diorite\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:granite",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.granite\"}"
+        }
+      },
+      {
+        "item": "signpost:post_metal",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:iron",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.iron\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:jungle",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.jungle\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:mangrove",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.mangrove\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:nether_bricks",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.nether_bricks\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:oak",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.oak\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:prismarine",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.prismarine\"}"
+        }
+      },
+      {
+        "item": "signpost:post_mushroom",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:red_mushroom",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.red_mushroom\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:red_sandstone",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.red_sandstone\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:sandstone",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.sandstone\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:spruce",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.spruce\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:stone",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.stone\"}"
+        }
+      },
+      {
+        "item": "signpost:post_stone",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:tuff",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.tuff\"}"
+        }
+      },
+      {
+        "item": "signpost:post_wood",
+        "components": {
+          "signpost:post_data": {
+            "ModelType": "signpost:warped",
+            "Parts": {},
+            "DataVersion": 2
+          },
+          "minecraft:item_name": "{\"translate\":\"item.signpost.post.signpost.warped\"}"
+        }
+      },
+      "signpost:waystone",
+      "signpost:waystone_model_simple_0",
+      "signpost:waystone_model_simple_1",
+      "signpost:waystone_model_simple_2",
+      "signpost:waystone_model_detailed_0",
+      "signpost:waystone_model_detailed_1",
+      "signpost:waystone_model_aer",
+      "signpost:waystone_model_dwarf",
+      "signpost:waystone_model_ygnar",
+      "simply_traps:stake_wall",
+      "simply_traps:stake",
+      "simply_traps:spike_trap",
+      "simply_traps:slime_trap",
+      "simply_traps:circular_barbed_wire_ivy",
+      "simply_traps:circular_barbed_wire_iron",
+      "simply_traps:grass_trap",
+      "travelersbackpack:backpack_tank",
+      "travelersbackpack:hose_nozzle",
+      "travelersbackpack:hose",
+      "travelersbackpack:blank_upgrade",
+      "travelersbackpack:iron_tier_upgrade",
+      "travelersbackpack:gold_tier_upgrade",
+      "travelersbackpack:diamond_tier_upgrade",
+      "travelersbackpack:netherite_tier_upgrade",
+      "travelersbackpack:tanks_upgrade",
+      "travelersbackpack:crafting_upgrade",
+      "travelersbackpack:furnace_upgrade",
+      "travelersbackpack:smoker_upgrade",
+      "travelersbackpack:blast_furnace_upgrade",
+      "travelersbackpack:feeding_upgrade",
+      "travelersbackpack:refill_upgrade",
+      "travelersbackpack:pickup_upgrade",
+      "travelersbackpack:magnet_upgrade",
+      "travelersbackpack:void_upgrade",
+      "travelersbackpack:jukebox_upgrade",
+      "travelersbackpack:lantern_upgrade",
+      {
+        "item": "travelersbackpack:standard",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:standard",
+        "components": {
+          "travelersbackpack:tier": 1,
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:standard",
+        "components": {
+          "travelersbackpack:tier": 2,
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:standard",
+        "components": {
+          "travelersbackpack:tier": 3,
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:standard",
+        "components": {
+          "travelersbackpack:tier": 4,
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:netherite",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:diamond",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:gold",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:emerald",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:iron",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:lapis",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:redstone",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:coal",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:quartz",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:bookshelf",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:end",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:nether",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:sandstone",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:snow",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:sponge",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:cake",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:cactus",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:hay",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:melon",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:pumpkin",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:creeper",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:dragon",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:enderman",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:blaze",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:ghast",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:magma_cube",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:skeleton",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:spider",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:wither",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:warden",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:bat",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:bee",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:wolf",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:fox",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:ocelot",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:horse",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:cow",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:pig",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:sheep",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:chicken",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:squid",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:villager",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      {
+        "item": "travelersbackpack:iron_golem",
+        "components": {
+          "travelersbackpack:starter_upgrades": [
+            {
+              "id": "travelersbackpack:tanks_upgrade",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "travelersbackpack:white_sleeping_bag",
+      "travelersbackpack:orange_sleeping_bag",
+      "travelersbackpack:magenta_sleeping_bag",
+      "travelersbackpack:light_blue_sleeping_bag",
+      "travelersbackpack:yellow_sleeping_bag",
+      "travelersbackpack:lime_sleeping_bag",
+      "travelersbackpack:pink_sleeping_bag",
+      "travelersbackpack:gray_sleeping_bag",
+      "travelersbackpack:light_gray_sleeping_bag",
+      "travelersbackpack:cyan_sleeping_bag",
+      "travelersbackpack:purple_sleeping_bag",
+      "travelersbackpack:blue_sleeping_bag",
+      "travelersbackpack:brown_sleeping_bag",
+      "travelersbackpack:green_sleeping_bag",
+      "travelersbackpack:red_sleeping_bag",
+      "travelersbackpack:black_sleeping_bag",
+      "walkietalkie:wooden_walkietalkie",
+      "walkietalkie:stone_walkietalkie",
+      "walkietalkie:iron_walkietalkie",
+      "walkietalkie:golden_walkietalkie",
+      "walkietalkie:diamond_walkietalkie",
+      "walkietalkie:netherite_walkietalkie",
+      "walkietalkie:speaker"
+    ],
+    "order": []
+  }
+]

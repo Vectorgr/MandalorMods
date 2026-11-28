@@ -1,0 +1,26 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "shuttered:example_tab"
+    ],
+    "icon": "shuttered:copper_shutters",
+    "remove_items": [],
+    "add_items": [
+      "shuttered:copper_shutters",
+      "shuttered:acacia_shutters",
+      "shuttered:dark_oak_shutters",
+      "shuttered:iron_shutters",
+      "shuttered:spruce_shutters",
+      "shuttered:warped_shutters",
+      "shuttered:jungle_shutters",
+      "shuttered:mangrove_shutters",
+      "shuttered:oak_shutters",
+      "shuttered:crimson_shutters",
+      "shuttered:bamboo_shutters",
+      "shuttered:birch_shutters",
+      "shuttered:cherry_shutters"
+    ],
+    "order": []
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "hallowcostumes:hallowcostumes_tab"
+    ],
+    "icon": "hallowcostumes:ghostface_helmet",
+    "remove_items": [],
+    "add_items": [
+      "hallowcostumes:prop_knife",
+      "hallowcostumes:prop_kitchen_knife",
+      "hallowcostumes:freddys_microphone",
+      "hallowcostumes:foxys_hook",
+      "hallowcostumes:ghostface_helmet",
+      "hallowcostumes:ghostface_chestplate",
+      "hallowcostumes:ghostface_leggings",
+      "hallowcostumes:ghostface_boots",
+      "hallowcostumes:michael_myers_helmet",
+      "hallowcostumes:michael_myers_chestplate",
+      "hallowcostumes:michael_myers_leggings",
+      "hallowcostumes:michael_myers_boots",
+      "hallowcostumes:mummy_helmet",
+      "hallowcostumes:mummy_chestplate",
+      "hallowcostumes:mummy_leggings",
+      "hallowcostumes:mummy_boots",
+      "hallowcostumes:clown_helmet",
+      "hallowcostumes:clown_chestplate",
+      "hallowcostumes:clown_leggings",
+      "hallowcostumes:clown_boots",
+      "hallowcostumes:frankensteins_monster_helmet",
+      "hallowcostumes:ghost_helmet",
+      "hallowcostumes:ghost_chestplate",
+      "hallowcostumes:freddy_helmet",
+      "hallowcostumes:bonnie_helmet",
+      "hallowcostumes:bonnie_alt_helmet",
+      "hallowcostumes:chica_helmet",
+      "hallowcostumes:foxy_helmet"
+    ],
+    "order": []
+  }
+]

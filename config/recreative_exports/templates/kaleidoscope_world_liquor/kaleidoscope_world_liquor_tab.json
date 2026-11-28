@@ -1,0 +1,164 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "kaleidoscope_world_liquor:kaleidoscope_world_liquor_tab"
+    ],
+    "icon": "kaleidoscope_world_liquor:bombay_sapphire_gin",
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "kaleidoscope_world_liquor:bombay_sapphire_gin",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:jack_daniel",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:smirnoff_red_vodka",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:absolut_vodka",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:pina_colada",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:maotai",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:bacardi_carta_blanca",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:spiryt_vodka",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:skyy_vodka",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:johnnie_walker",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:lafite_1982",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:strongbow",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:dassai",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:bamboo_leaf_green_liquor",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:kwas_chlebowy",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:cool_tea",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      {
+        "item": "kaleidoscope_world_liquor:sour_plum",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      "kaleidoscope_world_liquor:cola",
+      "kaleidoscope_world_liquor:tonic_water",
+      "kaleidoscope_world_liquor:jerk",
+      "kaleidoscope_world_liquor:shrimp_cocktail",
+      "kaleidoscope_world_liquor:around_the_world",
+      "kaleidoscope_world_liquor:highball",
+      "kaleidoscope_world_liquor:long_island_iced_tea",
+      "kaleidoscope_world_liquor:pine_colada",
+      "kaleidoscope_world_liquor:gin_tonic",
+      "kaleidoscope_world_liquor:freezer",
+      "kaleidoscope_world_liquor:custom_record",
+      "kaleidoscope_twilight:liangshan_ice_cone",
+      "kaleidoscope_twilight:kita_stuffed_crisp",
+      "kaleidoscope_twilight:pochi_pudding",
+      "kaleidoscope_twilight:magic_crispy_corner",
+      {
+        "item": "smc:ice_tea",
+        "components": {
+          "kaleidoscope_tavern:brew_level": 6
+        }
+      },
+      "kaleidoscope_world_liquor:bar_stool_white",
+      "kaleidoscope_world_liquor:bar_stool_light_gray",
+      "kaleidoscope_world_liquor:bar_stool_gray",
+      "kaleidoscope_world_liquor:bar_stool_black",
+      "kaleidoscope_world_liquor:bar_stool_brown",
+      "kaleidoscope_world_liquor:bar_stool_red",
+      "kaleidoscope_world_liquor:bar_stool_orange",
+      "kaleidoscope_world_liquor:bar_stool_yellow",
+      "kaleidoscope_world_liquor:bar_stool_lime",
+      "kaleidoscope_world_liquor:bar_stool_green",
+      "kaleidoscope_world_liquor:bar_stool_cyan",
+      "kaleidoscope_world_liquor:bar_stool_light_blue",
+      "kaleidoscope_world_liquor:bar_stool_blue",
+      "kaleidoscope_world_liquor:bar_stool_purple",
+      "kaleidoscope_world_liquor:bar_stool_magenta",
+      "kaleidoscope_world_liquor:bar_stool_pink",
+      "kaleidoscope_world_liquor:pink_pendant_lamp",
+      "kaleidoscope_world_liquor:green_pendant_lamp",
+      "kaleidoscope_world_liquor:oak_bar_cabinet",
+      "kaleidoscope_world_liquor:oak_cellar_cabinet",
+      "kaleidoscope_world_liquor:birch_bar_cabinet",
+      "kaleidoscope_world_liquor:birch_cellar_cabinet",
+      "kaleidoscope_world_liquor:spruce_bar_cabinet",
+      "kaleidoscope_world_liquor:spruce_cellar_cabinet",
+      "kaleidoscope_world_liquor:dark_oak_bar_cabinet",
+      "kaleidoscope_world_liquor:dark_oak_cellar_cabinet",
+      "kaleidoscope_world_liquor:cherry_bar_cabinet",
+      "kaleidoscope_world_liquor:cherry_cellar_cabinet"
+    ],
+    "order": []
+  }
+]

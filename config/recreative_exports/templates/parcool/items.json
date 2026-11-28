@@ -1,0 +1,149 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "parcool:items"
+    ],
+    "icon": "parcool:parcool_guide",
+    "remove_items": [],
+    "add_items": [
+      "parcool:parcool_guide",
+      "parcool:iron_zipline_hook",
+      "parcool:wooden_zipline_hook",
+      "parcool:zipline_rope",
+      "parcool:traceur_boots",
+      "parcool:traceur_gloves",
+      "parcool:grappling_hook",
+      "parcool:hook",
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 16383998
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 16351261
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 13061821
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 3847130
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 16701501
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 8439583
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 15961002
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 4673362
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 10329495
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 1481884
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 8991416
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 3949738
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 8606770
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 6192150
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 11546150
+          }
+        }
+      },
+      {
+        "item": "parcool:zipline_rope",
+        "components": {
+          "minecraft:dyed_color": {
+            "rgb": 1908001
+          }
+        }
+      }
+    ],
+    "order": []
+  }
+]

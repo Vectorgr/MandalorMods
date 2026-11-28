@@ -1,0 +1,15 @@
+#World that players joining for the first time are sent to (its spawn).
+#Use the name shown by /mv list. Leave empty to keep vanilla behaviour.
+firstSpawnWorld = ""
+#Vanilla and other mods' dimensions (the Nether, the End...) can only be reached through their portals,
+#as in a game without cheats: the teleport menu and /mv tp only lead to the overworld and to Multiversal worlds.
+#Players with multiversal.bypass.portals (ops by default) are exempt.
+portalOnlyDimensions = true
+#Prefix chat messages with the alias (or name) of the sender's world.
+prefixChat = false
+#When teleporting to a world spawn, move the player up if the spot is blocked.
+safeTeleport = true
+#Seconds to run /mv confirm after a destructive command (delete, regen).
+# Default: 15
+# Range: 5 ~ 300
+confirmSeconds = 15

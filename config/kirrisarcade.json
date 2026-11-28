@@ -1,0 +1,7 @@
+{
+  "freePlay": false,
+  "freePlayTickets": false,
+  "ticketMultiplier": 1.0,
+  "maxTicketsPerGame": 50,
+  "liveScreens": true
+}

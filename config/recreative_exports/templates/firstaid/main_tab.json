@@ -1,0 +1,16 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "firstaid:main_tab"
+    ],
+    "icon": "firstaid:bandage",
+    "remove_items": [],
+    "add_items": [
+      "firstaid:bandage",
+      "firstaid:plaster",
+      "firstaid:morphine"
+    ],
+    "order": []
+  }
+]

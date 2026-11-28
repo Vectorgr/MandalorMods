@@ -1,0 +1,20 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mobilenetworks:mobile_networks"
+    ],
+    "icon": "mobilenetworks:mobile_phone",
+    "remove_items": [],
+    "add_items": [
+      "mobilenetworks:mobile_phone",
+      "mobilenetworks:screwdriver",
+      "mobilenetworks:copper_antenna",
+      "mobilenetworks:iron_antenna",
+      "mobilenetworks:diamond_antenna",
+      "mobilenetworks:server",
+      "mobilenetworks:wifi_router"
+    ],
+    "order": []
+  }
+]

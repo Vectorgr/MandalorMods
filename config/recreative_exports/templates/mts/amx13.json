@@ -1,0 +1,37 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:amx13"
+    ],
+    "icon": "mts:amx13.amx13_olive",
+    "remove_items": [],
+    "add_items": [
+      "mts:amx13.amx13_arid",
+      "mts:amx13.amx13_bicolour",
+      "mts:amx13.amx13_green",
+      "mts:amx13.amx13_olive",
+      "mts:amx13.amx13_olive_2",
+      "mts:amx13.amx13_sand",
+      "mts:amx13.amx13_un",
+      "mts:amx13.amx13_engine",
+      "mts:amx13.amx13_gun_105mm",
+      "mts:amx13.amx13_gun_75mm",
+      "mts:amx13.amx13_gun_90mm",
+      "mts:amx13.amx13_hot",
+      "mts:amx13.amx13_loader",
+      "mts:amx13.amx13_ss11",
+      "mts:amx13.amx13_track",
+      "mts:amx13.amx13_turret",
+      "mts:amx13.105mm_ap",
+      "mts:amx13.105mm_he",
+      "mts:amx13.75mm_long_ap",
+      "mts:amx13.75mm_long_he",
+      "mts:amx13.90mm_he",
+      "mts:amx13.90mm_heat",
+      "mts:amx13.hot_2_missile",
+      "mts:amx13.ss11"
+    ],
+    "order": []
+  }
+]

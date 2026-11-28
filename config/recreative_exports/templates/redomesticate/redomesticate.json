@@ -1,0 +1,386 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "redomesticate:redomesticate"
+    ],
+    "icon": "redomesticate:collar_tag",
+    "remove_items": [],
+    "add_items": [
+      "redomesticate:collar_tag",
+      "redomesticate:feather_on_a_stick",
+      "redomesticate:rotten_apple",
+      "redomesticate:sinister_carrot",
+      "redomesticate:deed_of_ownership",
+      "redomesticate:wayward_lantern",
+      "redomesticate:drum",
+      "redomesticate:pet_bed_white",
+      "redomesticate:pet_bed_light_gray",
+      "redomesticate:pet_bed_gray",
+      "redomesticate:pet_bed_black",
+      "redomesticate:pet_bed_brown",
+      "redomesticate:pet_bed_red",
+      "redomesticate:pet_bed_orange",
+      "redomesticate:pet_bed_yellow",
+      "redomesticate:pet_bed_lime",
+      "redomesticate:pet_bed_green",
+      "redomesticate:pet_bed_cyan",
+      "redomesticate:pet_bed_light_blue",
+      "redomesticate:pet_bed_blue",
+      "redomesticate:pet_bed_purple",
+      "redomesticate:pet_bed_magenta",
+      "redomesticate:pet_bed_pink",
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:amphibious": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:blazing_protection": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:blight_curse": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:bubbling": 2
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:chain_lightning": 2
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:charisma": 3
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:deflection": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:defusal": 3
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:disc_jockey": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:fireproof": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:frost_fang": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:gluttonous": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:healing_aura": 2
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:health_boost": 3
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:health_siphon": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:herding": 2
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:immaturity_curse": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:immunity_frame": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:infamy_curse": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:intimidation": 2
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:linked_inventory": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:magnetic": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:muffled": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:ore_scenting": 3
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:poison_resistance": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:psychic_wall": 3
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:rejuvenation": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:shadow_hands": 4
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:speedster": 3
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:tethered_teleport": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:total_recall": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:undead_curse": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:vampire": 2
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:void_cloud": 1
+            }
+          }
+        }
+      },
+      {
+        "item": "minecraft:enchanted_book",
+        "components": {
+          "minecraft:stored_enchantments": {
+            "levels": {
+              "redomesticate:warping_bite": 1
+            }
+          }
+        }
+      }
+    ],
+    "order": []
+  }
+]

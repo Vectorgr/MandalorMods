@@ -1,0 +1,38 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "nenus_pop_plushies:supporters_plushies_tab"
+    ],
+    "icon": "nenus_pop_plushies:high_quality_plush_filler",
+    "remove_items": [],
+    "add_items": [
+      "nenus_pop_plushies:sat_plushie",
+      "nenus_pop_plushies:mist_plushie",
+      "nenus_pop_plushies:neo_plushie",
+      "nenus_pop_plushies:friday_plushie",
+      "nenus_pop_plushies:gingle_gorf_plush",
+      "nenus_pop_plushies:solaris_plush",
+      "nenus_pop_plushies:star_v_tuber_plushie",
+      "nenus_pop_plushies:kiwi_plushie",
+      "nenus_pop_plushies:cuackman_plush",
+      "nenus_pop_plushies:the_magma_boi_plushie",
+      "nenus_pop_plushies:aya_plushie",
+      "nenus_pop_plushies:zane_plushie",
+      "nenus_pop_plushies:miira_plush",
+      "nenus_pop_plushies:lil_moo_plushie",
+      "nenus_pop_plushies:rodney_plushie",
+      "nenus_pop_plushies:nether_rodney_plushie",
+      "nenus_pop_plushies:mallory_plushie",
+      "nenus_pop_plushies:tofu_moon_plushie",
+      "nenus_pop_plushies:casual_tofu_moon_plushie",
+      "nenus_pop_plushies:quizzard_plushie",
+      "nenus_pop_plushies:alternative_vivi_plushie",
+      "nenus_pop_plushies:bon_cacao_plushie",
+      "nenus_pop_plushies:tori_duvalml_plushie",
+      "nenus_pop_plushies:lebuh_plushie",
+      "nenus_pop_plushies:scamtech_united_plushie"
+    ],
+    "order": []
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "create_aero_radar:main"
+    ],
+    "icon": "create_aero_radar:radar_link",
+    "remove_items": [],
+    "add_items": [
+      "create_aero_radar:mechanical_yaw_controller",
+      "create_aero_radar:mechanical_pitch_controller",
+      "create_aero_radar:radar_link",
+      "create_aero_radar:ballistics_debug_stick",
+      "create_aero_radar:white_monster"
+    ],
+    "order": []
+  }
+]

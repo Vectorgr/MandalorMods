@@ -1,0 +1,25 @@
+["Shotgun Trap"]
+	#How much damage the Shotgun Trap does
+	# Default: 32.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	"Shotgun Trap Damage" = 32.0
+	#Whether or not loading two shells deals more damage
+	"Shotgun Trap Double Load" = false
+
+[Claymore]
+	#How much damage the Claymore does
+	# Default: 24.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	"Claymore Damage" = 24.0
+
+["Pipe Bomb"]
+	#How long the Pipe Bomb fuse is
+	# Default: 90.0
+	# Range: 2.0 ~ 1.7976931348623157E308
+	"Pipe Bomb Fuse" = 90.0
+
+["Zip Gun"]
+	#How much damage the Zip Gun does
+	# Default: 18.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	"Zip Gun Damage" = 18.0

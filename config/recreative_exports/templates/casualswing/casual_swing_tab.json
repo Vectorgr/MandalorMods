@@ -1,0 +1,45 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "casualswing:casual_swing_tab"
+    ],
+    "icon": "casualswing:backed_oak_swing_seat",
+    "remove_items": [],
+    "add_items": [
+      "casualswing:thick_swing_rope",
+      "casualswing:thin_swing_rope",
+      "casualswing:fine_swing_rope",
+      "casualswing:fabric_rope",
+      "casualswing:end_rod_rope",
+      "casualswing:oak_swing_seat",
+      "casualswing:backed_oak_swing_seat",
+      "casualswing:spruce_swing_seat",
+      "casualswing:backed_spruce_swing_seat",
+      "casualswing:birch_swing_seat",
+      "casualswing:backed_birch_swing_seat",
+      "casualswing:jungle_swing_seat",
+      "casualswing:backed_jungle_swing_seat",
+      "casualswing:acacia_swing_seat",
+      "casualswing:backed_acacia_swing_seat",
+      "casualswing:dark_oak_swing_seat",
+      "casualswing:backed_dark_oak_swing_seat",
+      "casualswing:mangrove_swing_seat",
+      "casualswing:backed_mangrove_swing_seat",
+      "casualswing:cherry_swing_seat",
+      "casualswing:backed_cherry_swing_seat",
+      "casualswing:bamboo_swing_seat",
+      "casualswing:backed_bamboo_swing_seat",
+      "casualswing:crimson_swing_seat",
+      "casualswing:backed_crimson_swing_seat",
+      "casualswing:warped_swing_seat",
+      "casualswing:backed_warped_swing_seat",
+      "casualswing:moss_swing_seat",
+      "casualswing:backed_moss_swing_seat",
+      "casualswing:sea_lantern_moon_swing_seat",
+      "casualswing:quartz_moon_swing_seat",
+      "casualswing:blue_ice_moon_swing_seat"
+    ],
+    "order": []
+  }
+]

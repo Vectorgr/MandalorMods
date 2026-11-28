@@ -1,0 +1,35 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:craftspeedengines"
+    ],
+    "icon": "mts:craftspeedengines.deltaengines4",
+    "remove_items": [],
+    "add_items": [
+      "mts:craftspeedengines.240zenginedevil",
+      "mts:craftspeedengines.bmw3liters55gtsstage1",
+      "mts:craftspeedengines.camarosmallblockv8stage1",
+      "mts:craftspeedengines.chargerenginebugcatcher",
+      "mts:craftspeedengines.chargerenginehellephantautomatic",
+      "mts:craftspeedengines.chargerenginehellephantmanual",
+      "mts:craftspeedengines.chargerenginetoretto",
+      "mts:craftspeedengines.civicengineitb",
+      "mts:craftspeedengines.civicengineturbo",
+      "mts:craftspeedengines.corradoengine2",
+      "mts:craftspeedengines.deltaengines4",
+      "mts:craftspeedengines.enginefordsmallblock3024vblower",
+      "mts:craftspeedengines.enginefordsmallblock3024vitb",
+      "mts:craftspeedengines.enginefordsmallblock3024vsupercharged",
+      "mts:craftspeedengines.engineshelby52v8supercharged",
+      "mts:craftspeedengines.f40enginestage1",
+      "mts:craftspeedengines.f40enginestage2",
+      "mts:craftspeedengines.sn95enginevindicator",
+      "mts:craftspeedengines.viperenginezbii",
+      "mts:craftspeedengines.vw19tdiengine",
+      "mts:craftspeedengines.vw19tdienginetuning",
+      "mts:craftspeedengines.vw19tdienginetuningtransverse"
+    ],
+    "order": []
+  }
+]

@@ -1,0 +1,1968 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "minecraft:functional_blocks"
+    ],
+    "icon": "minecraft:oak_sign",
+    "remove_items": [],
+    "add_items": [
+      "minecraft:torch",
+      "minecraft:soul_torch",
+      "minecraft:copper_torch",
+      "minecraft:redstone_torch",
+      "minecraft:lantern",
+      "minecraft:soul_lantern",
+      "minecraft:copper_lantern",
+      "minecraft:exposed_copper_lantern",
+      "minecraft:weathered_copper_lantern",
+      "minecraft:oxidized_copper_lantern",
+      "minecraft:waxed_copper_lantern",
+      "minecraft:waxed_exposed_copper_lantern",
+      "minecraft:waxed_weathered_copper_lantern",
+      "minecraft:waxed_oxidized_copper_lantern",
+      "minecraft:chain",
+      "minecraft:copper_chain",
+      "minecraft:exposed_copper_chain",
+      "minecraft:weathered_copper_chain",
+      "minecraft:oxidized_copper_chain",
+      "minecraft:waxed_copper_chain",
+      "minecraft:waxed_exposed_copper_chain",
+      "minecraft:waxed_weathered_copper_chain",
+      "minecraft:waxed_oxidized_copper_chain",
+      "minecraft:end_rod",
+      "minecraft:sea_lantern",
+      "minecraft:redstone_lamp",
+      "minecraft:copper_bulb",
+      "minecraft:exposed_copper_bulb",
+      "minecraft:weathered_copper_bulb",
+      "minecraft:oxidized_copper_bulb",
+      "minecraft:waxed_copper_bulb",
+      "minecraft:waxed_exposed_copper_bulb",
+      "minecraft:waxed_weathered_copper_bulb",
+      "minecraft:waxed_oxidized_copper_bulb",
+      "minecraft:glowstone",
+      "minecraft:shroomlight",
+      "minecraft:ochre_froglight",
+      "minecraft:verdant_froglight",
+      "minecraft:pearlescent_froglight",
+      "minecraft:crying_obsidian",
+      "minecraft:glow_lichen",
+      "minecraft:magma_block",
+      "minecraft:crafting_table",
+      "minecraft:stonecutter",
+      "minecraft:cartography_table",
+      "minecraft:fletching_table",
+      "minecraft:smithing_table",
+      "minecraft:grindstone",
+      "minecraft:loom",
+      "minecraft:furnace",
+      "minecraft:smoker",
+      "minecraft:blast_furnace",
+      "minecraft:campfire",
+      "minecraft:soul_campfire",
+      "minecraft:anvil",
+      "minecraft:chipped_anvil",
+      "minecraft:damaged_anvil",
+      "minecraft:composter",
+      "minecraft:note_block",
+      "minecraft:jukebox",
+      "minecraft:enchanting_table",
+      "minecraft:end_crystal",
+      "minecraft:brewing_stand",
+      "minecraft:cauldron",
+      "minecraft:bell",
+      "minecraft:beacon",
+      "minecraft:conduit",
+      "minecraft:lodestone",
+      "minecraft:ladder",
+      "minecraft:scaffolding",
+      "minecraft:bee_nest",
+      "minecraft:beehive",
+      "minecraft:suspicious_sand",
+      "minecraft:suspicious_gravel",
+      "minecraft:lightning_rod",
+      "minecraft:weathered_lightning_rod",
+      "minecraft:exposed_lightning_rod",
+      "minecraft:oxidized_lightning_rod",
+      "minecraft:waxed_lightning_rod",
+      "minecraft:waxed_weathered_lightning_rod",
+      "minecraft:waxed_exposed_lightning_rod",
+      "minecraft:waxed_oxidized_lightning_rod",
+      "minecraft:flower_pot",
+      "minecraft:decorated_pot",
+      "minecraft:armor_stand",
+      "minecraft:item_frame",
+      "minecraft:glow_item_frame",
+      "minecraft:painting",
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:alban"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:aztec"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:aztec2"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:bomb"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:bonsai"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:candle"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:cat_short"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:cliffs"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:coffee"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:crow_on_a_beach"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:eggplants_lynnhays"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:etienne_carolhoffnagle"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:flower_pots"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:green_plant"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:kebab"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:lemons"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:lights"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "furniture:lonely_daisy"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:meditative"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:mimikyu"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:mushroom_island"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:plant"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:potted_plant"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:red_mushroom"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:scenery_lava"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:scenery_lava2"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:scenery_tree"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:scenery_tree2"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:scenery_tree3"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:scenery_tree4"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:stiefmutterchen_heidedahl"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:taiga_small"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:tiny_island"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:tropical_fish"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:two_cats"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:wasteland"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:arakanga_macaw"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:autumn_river"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:birch_forest"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:cacti"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:cat_tall"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:day_sky"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:frogman_washington"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:ghost"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:graham"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:hissing"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:macaw"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:mysterious_taiga"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:night_sky"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:oasis"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:prairie_ride"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:puffer_life"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:snake_plant"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "furniture:sunflower"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:taiga_tall"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:van_gogh_flamenettle"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:vase_of_sunflowers"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:wanderer"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:worm"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:badlands"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:bats"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:beach"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:cacti_desert"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:courbet"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:creebet"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:daisy"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:fall"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:finding"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:fox"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:halloween_pumpkin"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:igloo"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:island"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:lighthouse"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:mountains"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:pinned_butterflies"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:pool"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "furniture:rabbit"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:sakura"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:sea"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:sunflowers"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:sunset"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:swamp_land"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:van_gogh_horse"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:warped_forest"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "furniture:sleeping_fox"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "furniture:ants"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:bridge"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:nether_portal"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:savana"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:savanna_medium"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:skyblock"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:taiga_medium"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "furniture:honey_fall"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:arctic_sky"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:autumn"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:autumn_feel"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:baroque"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:bat"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:bust"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:capybara_spa"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:cat"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:chicken"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:choo_choo"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:coastal_plains"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:coral_reef"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:forest_sunset"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:fox_view"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:gold_sunflower"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:humble"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:icy_waves"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:jack_o_lantern"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:lava_fall"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "furniture:lavender_fields"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:lily_pad_frog"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:match"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:mountain"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:mystery_cave"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:panda"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:pumpkin"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:puppy"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:raccoon_view"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:ridley_dimension"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:ridley_fire"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:skull_and_roses"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:stage"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:swamp"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:the_creaking"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "cluttered:van_gogh_wheatfield"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:void"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:wither"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "furniture:strong"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:beaver"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:hill"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "furniture:roses"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:badlands_large"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "furniture:butterfly"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:fireflies"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:savanna_large"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:sunset_forest"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:taiga_large"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "furniture:foraging_woodpecker"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:axolotls"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:changing"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:fighters"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:finding"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:lowmist"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:passage"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "furniture:sakura_grove"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:bouquet"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:cavebird"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:cherry_tree"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:cotan"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:dennis"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:endboss"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:fern"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:glow_squid"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:magnolia"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:owlemons"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:shinto"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "furniture:sitting_bear"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:sunflowers"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:tides"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:wither_rose"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:backyard"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:pond"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "furniture:waterfall"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:donkey_kong"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:skeleton"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "furniture:tulip_fields"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "naturalist:bear_necessities"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:burning_skull"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:farm_friends"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "mcwpaintings:halloween_house"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "furniture:hopper"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:orb"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:pigscene"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:pointer"
+          }
+        }
+      },
+      {
+        "item": "minecraft:painting",
+        "components": {
+          "minecraft:entity_data": {
+            "id": "minecraft:painting",
+            "variant": "minecraft:unpacked"
+          }
+        }
+      },
+      "minecraft:bookshelf",
+      "minecraft:chiseled_bookshelf",
+      "minecraft:oak_shelf",
+      "minecraft:spruce_shelf",
+      "minecraft:birch_shelf",
+      "minecraft:jungle_shelf",
+      "minecraft:acacia_shelf",
+      "minecraft:dark_oak_shelf",
+      "minecraft:mangrove_shelf",
+      "minecraft:cherry_shelf",
+      "minecraft:pale_oak_shelf",
+      "minecraft:poplar_shelf",
+      "minecraft:bamboo_shelf",
+      "minecraft:crimson_shelf",
+      "minecraft:warped_shelf",
+      "minecraft:lectern",
+      "minecraft:tinted_glass",
+      "minecraft:oak_sign",
+      "minecraft:oak_hanging_sign",
+      "minecraft:spruce_sign",
+      "minecraft:spruce_hanging_sign",
+      "minecraft:birch_sign",
+      "minecraft:birch_hanging_sign",
+      "minecraft:jungle_sign",
+      "minecraft:jungle_hanging_sign",
+      "minecraft:acacia_sign",
+      "minecraft:acacia_hanging_sign",
+      "minecraft:dark_oak_sign",
+      "minecraft:dark_oak_hanging_sign",
+      "minecraft:mangrove_sign",
+      "minecraft:mangrove_hanging_sign",
+      "minecraft:cherry_sign",
+      "minecraft:cherry_hanging_sign",
+      "minecraft:pale_oak_sign",
+      "minecraft:pale_oak_hanging_sign",
+      "minecraft:poplar_sign",
+      "minecraft:poplar_hanging_sign",
+      "minecraft:bamboo_sign",
+      "minecraft:bamboo_hanging_sign",
+      "minecraft:crimson_sign",
+      "minecraft:crimson_hanging_sign",
+      "minecraft:warped_sign",
+      "minecraft:warped_hanging_sign",
+      "minecraft:chest",
+      "minecraft:copper_chest",
+      "minecraft:weathered_copper_chest",
+      "minecraft:exposed_copper_chest",
+      "minecraft:oxidized_copper_chest",
+      "minecraft:waxed_copper_chest",
+      "minecraft:waxed_weathered_copper_chest",
+      "minecraft:waxed_exposed_copper_chest",
+      "minecraft:waxed_oxidized_copper_chest",
+      "minecraft:barrel",
+      "minecraft:ender_chest",
+      "minecraft:shulker_box",
+      "minecraft:white_shulker_box",
+      "minecraft:light_gray_shulker_box",
+      "minecraft:gray_shulker_box",
+      "minecraft:black_shulker_box",
+      "minecraft:brown_shulker_box",
+      "minecraft:red_shulker_box",
+      "minecraft:orange_shulker_box",
+      "minecraft:yellow_shulker_box",
+      "minecraft:lime_shulker_box",
+      "minecraft:green_shulker_box",
+      "minecraft:cyan_shulker_box",
+      "minecraft:light_blue_shulker_box",
+      "minecraft:blue_shulker_box",
+      "minecraft:purple_shulker_box",
+      "minecraft:magenta_shulker_box",
+      "minecraft:pink_shulker_box",
+      "minecraft:respawn_anchor",
+      "minecraft:white_bed",
+      "minecraft:light_gray_bed",
+      "minecraft:gray_bed",
+      "minecraft:black_bed",
+      "minecraft:brown_bed",
+      "minecraft:red_bed",
+      "minecraft:orange_bed",
+      "minecraft:yellow_bed",
+      "minecraft:lime_bed",
+      "minecraft:green_bed",
+      "minecraft:cyan_bed",
+      "minecraft:light_blue_bed",
+      "minecraft:blue_bed",
+      "minecraft:purple_bed",
+      "minecraft:magenta_bed",
+      "minecraft:pink_bed",
+      "minecraft:straw_bed",
+      "minecraft:candle",
+      "minecraft:white_candle",
+      "minecraft:light_gray_candle",
+      "minecraft:gray_candle",
+      "minecraft:black_candle",
+      "minecraft:brown_candle",
+      "minecraft:red_candle",
+      "minecraft:orange_candle",
+      "minecraft:yellow_candle",
+      "minecraft:lime_candle",
+      "minecraft:green_candle",
+      "minecraft:cyan_candle",
+      "minecraft:light_blue_candle",
+      "minecraft:blue_candle",
+      "minecraft:purple_candle",
+      "minecraft:magenta_candle",
+      "minecraft:pink_candle",
+      "minecraft:white_banner",
+      "minecraft:light_gray_banner",
+      "minecraft:gray_banner",
+      "minecraft:black_banner",
+      "minecraft:brown_banner",
+      "minecraft:red_banner",
+      "minecraft:orange_banner",
+      "minecraft:yellow_banner",
+      "minecraft:lime_banner",
+      "minecraft:green_banner",
+      "minecraft:cyan_banner",
+      "minecraft:light_blue_banner",
+      "minecraft:blue_banner",
+      "minecraft:purple_banner",
+      "minecraft:magenta_banner",
+      "minecraft:pink_banner",
+      {
+        "item": "minecraft:white_banner",
+        "components": {
+          "minecraft:banner_patterns": [
+            {
+              "pattern": "minecraft:rhombus",
+              "color": "cyan"
+            },
+            {
+              "pattern": "minecraft:stripe_bottom",
+              "color": "light_gray"
+            },
+            {
+              "pattern": "minecraft:stripe_center",
+              "color": "gray"
+            },
+            {
+              "pattern": "minecraft:border",
+              "color": "light_gray"
+            },
+            {
+              "pattern": "minecraft:stripe_middle",
+              "color": "black"
+            },
+            {
+              "pattern": "minecraft:half_horizontal",
+              "color": "light_gray"
+            },
+            {
+              "pattern": "minecraft:circle",
+              "color": "light_gray"
+            },
+            {
+              "pattern": "minecraft:border",
+              "color": "black"
+            }
+          ],
+          "minecraft:hide_additional_tooltip": {},
+          "minecraft:item_name": "{\"color\":\"gold\",\"translate\":\"block.minecraft.ominous_banner\"}"
+        }
+      },
+      "minecraft:skeleton_skull",
+      "minecraft:wither_skeleton_skull",
+      "minecraft:player_head",
+      "minecraft:zombie_head",
+      "minecraft:creeper_head",
+      "minecraft:piglin_head",
+      "minecraft:dragon_head",
+      "minecraft:dragon_egg",
+      "minecraft:end_portal_frame",
+      "minecraft:ender_eye",
+      "minecraft:copper_golem_statue",
+      "minecraft:weathered_copper_golem_statue",
+      "minecraft:exposed_copper_golem_statue",
+      "minecraft:oxidized_copper_golem_statue",
+      "minecraft:waxed_copper_golem_statue",
+      "minecraft:waxed_weathered_copper_golem_statue",
+      "minecraft:waxed_exposed_copper_golem_statue",
+      "minecraft:waxed_oxidized_copper_golem_statue",
+      "minecraft:vault",
+      "minecraft:infested_stone",
+      "minecraft:infested_cobblestone",
+      "minecraft:infested_stone_bricks",
+      "minecraft:infested_mossy_stone_bricks",
+      "minecraft:infested_cracked_stone_bricks",
+      "minecraft:infested_chiseled_stone_bricks",
+      "minecraft:infested_deepslate",
+      "chimes:bamboo_chimes",
+      "chimes:iron_chimes",
+      "chimes:carved_bamboo_chimes",
+      "chimes:copper_chimes",
+      "chimes:amethyst_chimes",
+      "chimes:glass_bells",
+      "recruits:recruit_block",
+      "recruits:bowman_block",
+      "recruits:recruit_shield_block",
+      "recruits:crossbowman_block",
+      "recruits:horseman_block",
+      "recruits:nomad_block",
+      "sootychimneys:brick_chimney",
+      "sootychimneys:dirty_brick_chimney",
+      "sootychimneys:cobblestone_chimney",
+      "sootychimneys:dirty_cobblestone_chimney",
+      "sootychimneys:stone_brick_chimney",
+      "sootychimneys:dirty_stone_brick_chimney",
+      "sootychimneys:mud_brick_chimney",
+      "sootychimneys:dirty_mud_brick_chimney",
+      "sootychimneys:iron_chimney",
+      "sootychimneys:dirty_iron_chimney",
+      "sootychimneys:copper_chimney",
+      "sootychimneys:dirty_copper_chimney",
+      "sootychimneys:terracotta_chimney",
+      "sootychimneys:dirty_terracotta_chimney",
+      "burnt:burnt_barrel",
+      "burnt:burnt_campfire",
+      "burnt:white_flag",
+      "burnt:black_flag",
+      "burnt:yellow_flag",
+      "burnt:pink_flag",
+      "burnt:blue_flag",
+      "burnt:light_blue_flag",
+      "burnt:cyan_flag",
+      "burnt:green_flag",
+      "burnt:lime_flag",
+      "burnt:purple_flag",
+      "burnt:magenta_flag",
+      "burnt:orange_flag",
+      "burnt:brown_flag",
+      "burnt:grey_flag",
+      "burnt:light_grey_flag",
+      "burnt:red_flag",
+      "burnt:wind_flag",
+      "burnt:rainbow_flag",
+      "burnt:pirate_flag",
+      "burnt:creeper_flag",
+      "burnt:wilderness_flag",
+      "burnt:fire_flag",
+      "messenger_crow:scarecrow",
+      "etched:etching_table",
+      "etched:album_jukebox",
+      "etched:radio",
+      "pooltable:pool_table",
+      "pooltable:oak_pool_table",
+      "pooltable:spruce_pool_table",
+      "pooltable:birch_pool_table",
+      "pooltable:dark_oak_pool_table",
+      "pooltable:cherry_pool_table",
+      "pooltable:cue",
+      "pooltable:wall_cue_rack",
+      "pooltable:floor_cue_rack",
+      "pooltable:tiffany_lamp",
+      "pooltable:banker_lamp",
+      "pooltable:tavern_lanterns",
+      "pooltable:linear_lamp",
+      "pooltable:cone_lamps",
+      "pooltable:saucer_lamps",
+      "pooltable:halo_lamp",
+      "pooltable:drone_lamp",
+      "pooltable:neon_grid_lamp",
+      "lumen_rigs:spotlight",
+      "lumen_rigs:floodlight",
+      "lumen_rigs:searchlight",
+      "lumen_rigs:soft_panel"
+    ],
+    "order": []
+  }
+]

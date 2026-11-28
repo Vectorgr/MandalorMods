@@ -1,0 +1,34 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "synaxis:cimulink"
+    ],
+    "icon": "synaxis:cimulink_weighted_sum",
+    "remove_items": [],
+    "add_items": [
+      "synaxis:cimulink_constant",
+      "synaxis:cimulink_input_port",
+      "synaxis:cimulink_output_port",
+      "synaxis:cimulink_weighted_sum",
+      "synaxis:cimulink_function_dispatch",
+      "synaxis:cimulink_low_pass",
+      "synaxis:cimulink_pid_controller",
+      "synaxis:cimulink_real_comparator",
+      "synaxis:cimulink_flexible_boolean",
+      "synaxis:cimulink_logic_gate",
+      "synaxis:cimulink_flip_flop",
+      "synaxis:cimulink_shifter",
+      "synaxis:cimulink_mux2",
+      "synaxis:cimulink_bus",
+      "synaxis:cimulink_plant_proxy",
+      "synaxis:cimulink_luacuit",
+      "synaxis:cimulink_imu",
+      "synaxis:circuit",
+      "synaxis:circuit_diagram",
+      "synaxis:cimulink_vector_adapter",
+      "synaxis:awe_in_wand"
+    ],
+    "order": []
+  }
+]

@@ -1,0 +1,5854 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "simpleplanes:planes_tab"
+    ],
+    "icon": "simpleplanes:plane",
+    "remove_items": [],
+    "add_items": [
+      "simpleplanes:propeller",
+      "simpleplanes:floaty_bedding",
+      "simpleplanes:booster",
+      "simpleplanes:healing",
+      "simpleplanes:armor",
+      "simpleplanes:solar_panel",
+      "simpleplanes:folding",
+      "simpleplanes:supply_crate",
+      "simpleplanes:seats",
+      "simpleplanes:shooter",
+      "simpleplanes:electric_engine",
+      "simpleplanes:furnace_engine",
+      "simpleplanes:liquid_engine",
+      "simpleplanes:wrench",
+      "simpleplanes:plane_workbench",
+      "simpleplanes:charging_station",
+      "simpleplanes:parachute",
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:spruce_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:spruce_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:spruce_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:spruce_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:birch_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:birch_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:birch_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:birch_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:jungle_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:jungle_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:jungle_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:jungle_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:acacia_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:acacia_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:acacia_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:acacia_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:dark_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:dark_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:dark_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:dark_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:crimson_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:crimson_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:crimson_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:crimson_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:warped_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:warped_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:warped_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:warped_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:mangrove_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:mangrove_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:mangrove_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:mangrove_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:bamboo_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:bamboo_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:bamboo_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:bamboo_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:cherry_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:cherry_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:cherry_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:cherry_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:pale_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:pale_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:pale_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:pale_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:poplar_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:poplar_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:poplar_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:poplar_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:waxed_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:waxed_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:waxed_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:waxed_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:red_painted_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:red_painted_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:red_painted_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:red_painted_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:weathered_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:weathered_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:weathered_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:weathered_oak_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:charred_spruce_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:charred_spruce_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:charred_spruce_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:charred_spruce_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:waxed_acacia_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:waxed_acacia_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:waxed_acacia_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:waxed_acacia_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:painted_acacia_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:painted_acacia_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:painted_acacia_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "dawnoftimebuilder:painted_acacia_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:palm_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:palm_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:palm_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:palm_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:dark_cherry_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:dark_cherry_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:dark_cherry_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:dark_cherry_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "candlelight:floorboard"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "candlelight:floorboard"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "candlelight:floorboard"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "candlelight:floorboard"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:willow_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:willow_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:willow_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:willow_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_willow_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_willow_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_willow_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_willow_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:poplar_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:poplar_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:poplar_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:poplar_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_poplar_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_poplar_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_poplar_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_poplar_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:crabapple_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:crabapple_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:crabapple_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:crabapple_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_crabapple_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_crabapple_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_crabapple_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_crabapple_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:sycamore_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:sycamore_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:sycamore_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:sycamore_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:fluorescent_maple_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:fluorescent_maple_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:fluorescent_maple_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:fluorescent_maple_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:blue_mushroom_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:blue_mushroom_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:blue_mushroom_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:blue_mushroom_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:red_mushroom_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:red_mushroom_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:red_mushroom_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:red_mushroom_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "interiors:seatwood_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "interiors:seatwood_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "interiors:seatwood_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "interiors:seatwood_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:wilter_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:wilter_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:wilter_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:wilter_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:argyre_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:argyre_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:argyre_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:argyre_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:coiler_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:coiler_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:coiler_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:coiler_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:calorian_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:calorian_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:calorian_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:calorian_planks"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:dark_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:dark_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:dark_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:dark_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:dark_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:dark_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:dark_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:dark_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_dark_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_dark_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_dark_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_dark_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_dark_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_dark_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_dark_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_dark_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:acacia_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:acacia_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:acacia_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:acacia_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:acacia_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:acacia_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:acacia_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:acacia_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_acacia_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_acacia_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_acacia_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_acacia_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_acacia_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_acacia_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_acacia_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_acacia_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:birch_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:birch_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:birch_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:birch_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:birch_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:birch_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:birch_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:birch_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_birch_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_birch_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_birch_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_birch_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_birch_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_birch_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_birch_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_birch_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:jungle_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:jungle_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:jungle_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:jungle_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:jungle_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:jungle_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:jungle_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:jungle_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_jungle_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_jungle_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_jungle_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_jungle_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_jungle_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_jungle_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_jungle_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_jungle_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:spruce_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:spruce_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:spruce_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:spruce_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:spruce_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:spruce_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:spruce_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:spruce_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_spruce_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_spruce_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_spruce_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_spruce_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_spruce_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_spruce_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_spruce_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_spruce_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:mangrove_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:mangrove_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:mangrove_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:mangrove_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:mangrove_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:mangrove_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:mangrove_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:mangrove_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_mangrove_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_mangrove_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_mangrove_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_mangrove_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_mangrove_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_mangrove_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_mangrove_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_mangrove_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:cherry_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:cherry_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:cherry_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:cherry_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_cherry_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_cherry_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_cherry_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_cherry_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:pale_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:pale_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:pale_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:pale_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:pale_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:pale_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:pale_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:pale_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_pale_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_pale_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_pale_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_pale_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_pale_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_pale_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_pale_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_pale_oak_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:palm_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:palm_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:palm_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:palm_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:stripped_palm_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:stripped_palm_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:stripped_palm_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:stripped_palm_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:palm_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:palm_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:palm_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:palm_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:stripped_palm_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:stripped_palm_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:stripped_palm_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "beachparty:stripped_palm_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:dark_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:dark_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:dark_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:dark_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:stripped_dark_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:stripped_dark_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:stripped_dark_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:stripped_dark_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:dark_cherry_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:dark_cherry_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:dark_cherry_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:dark_cherry_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:stripped_dark_cherry_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:stripped_dark_cherry_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:stripped_dark_cherry_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:stripped_dark_cherry_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:apple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:apple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:apple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:apple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:apple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:apple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:apple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "vinery:apple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:willow_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:willow_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:willow_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:willow_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:willow_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:willow_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:willow_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:willow_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_willow_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_willow_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_willow_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_willow_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_willow_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_willow_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_willow_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_willow_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_willow_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_willow_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_willow_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_willow_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_willow_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_willow_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_willow_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_willow_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_willow_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_willow_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_willow_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_willow_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_willow_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_willow_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_willow_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_willow_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_poplar_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_poplar_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:crabapple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:crabapple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:crabapple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:crabapple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:crabapple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:crabapple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:crabapple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:crabapple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_crabapple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_crabapple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_crabapple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_crabapple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_crabapple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_crabapple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_crabapple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_crabapple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_crabapple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_crabapple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_crabapple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_crabapple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_crabapple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_crabapple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_crabapple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:flowering_crabapple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_crabapple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_crabapple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_crabapple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_crabapple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_crabapple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_crabapple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_crabapple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_flowering_crabapple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:sycamore_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:sycamore_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:sycamore_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:sycamore_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:sycamore_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:sycamore_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:sycamore_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:sycamore_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_sycamore_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_sycamore_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_sycamore_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_sycamore_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_sycamore_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_sycamore_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_sycamore_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_sycamore_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:fluorescent_maple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:fluorescent_maple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:fluorescent_maple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:fluorescent_maple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:fluorescent_maple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:fluorescent_maple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:fluorescent_maple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:fluorescent_maple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_fluorescent_maple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_fluorescent_maple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_fluorescent_maple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_fluorescent_maple_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_fluorescent_maple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_fluorescent_maple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_fluorescent_maple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:stripped_fluorescent_maple_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:blue_mushroom_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:blue_mushroom_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:blue_mushroom_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:blue_mushroom_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:blue_mushroom_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:blue_mushroom_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:blue_mushroom_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:blue_mushroom_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:red_mushroom_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:red_mushroom_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:red_mushroom_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:red_mushroom_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:red_mushroom_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:red_mushroom_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:red_mushroom_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "cluttered:red_mushroom_wood"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "kaleidoscope_grilling:pepper_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "kaleidoscope_grilling:pepper_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "kaleidoscope_grilling:pepper_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "kaleidoscope_grilling:pepper_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:crimson_stem"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:crimson_stem"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:crimson_stem"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:crimson_stem"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_crimson_stem"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_crimson_stem"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_crimson_stem"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_crimson_stem"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:crimson_hyphae"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:crimson_hyphae"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:crimson_hyphae"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:crimson_hyphae"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_crimson_hyphae"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_crimson_hyphae"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_crimson_hyphae"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_crimson_hyphae"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:warped_stem"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:warped_stem"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:warped_stem"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:warped_stem"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_warped_stem"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_warped_stem"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_warped_stem"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_warped_stem"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:warped_hyphae"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:warped_hyphae"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:warped_hyphae"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:warped_hyphae"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_warped_hyphae"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_warped_hyphae"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_warped_hyphae"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "minecraft:stripped_warped_hyphae"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_dark_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_dark_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_dark_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_dark_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:smoldering_log_2"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:smoldering_log_2"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:smoldering_log_2"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:smoldering_log_2"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:broken_burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:broken_burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:broken_burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:broken_burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_acacia_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_acacia_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_acacia_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_acacia_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_spruce_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_spruce_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_spruce_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_spruce_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:stripped_broken_burnt_log_2"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:stripped_broken_burnt_log_2"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:stripped_broken_burnt_log_2"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:stripped_broken_burnt_log_2"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_cherry_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:stripped_burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:stripped_burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:stripped_burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:stripped_burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_acacia_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_acacia_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_acacia_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_acacia_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:smoldering_stripped_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:smoldering_stripped_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:smoldering_stripped_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:smoldering_stripped_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:ember_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:ember_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:ember_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:ember_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_birch_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_birch_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_birch_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_birch_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:creeking_burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:creeking_burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:creeking_burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:creeking_burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:broken_blazing_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:broken_blazing_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:broken_blazing_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:broken_blazing_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_jungle_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_jungle_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_jungle_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_jungle_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_spruce_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_spruce_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_spruce_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_spruce_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:broken_blazing_log_2"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:broken_blazing_log_2"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:broken_blazing_log_2"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:broken_blazing_log_2"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_birch_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_birch_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_birch_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_birch_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:smoldering_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:smoldering_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:smoldering_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:smoldering_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_mangrove_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_mangrove_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_mangrove_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_mangrove_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_mangrove_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_mangrove_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_mangrove_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_mangrove_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:blazing_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:blazing_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:blazing_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:blazing_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:stripped_broken_burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:stripped_broken_burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:stripped_broken_burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:stripped_broken_burnt_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_dark_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_dark_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_dark_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_dark_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_jungle_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_jungle_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_jungle_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_jungle_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:smoldering_log_3"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:smoldering_log_3"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:smoldering_log_3"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:smoldering_log_3"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_pale_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_pale_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_pale_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_pale_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_pale_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_pale_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_pale_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "burnt:sooty_stripped_pale_oak_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:oak_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:oak_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:oak_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:oak_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:spruce_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:spruce_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:spruce_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:spruce_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:dark_oak_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:dark_oak_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:dark_oak_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:dark_oak_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:pale_oak_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:pale_oak_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:pale_oak_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:pale_oak_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:cherry_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:cherry_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:cherry_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:cherry_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:jungle_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:jungle_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:jungle_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:jungle_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:mangrove_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:mangrove_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:mangrove_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:mangrove_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:acacia_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:acacia_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:acacia_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:acacia_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:birch_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:birch_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:birch_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:birch_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:palm_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:palm_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:palm_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:palm_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:dark_cherry_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:dark_cherry_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:dark_cherry_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "hearth_and_timber:dark_cherry_beam"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:stripped_wilter_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:stripped_wilter_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:stripped_wilter_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:stripped_wilter_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:wilter_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:wilter_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:wilter_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:wilter_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:stripped_argyre_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:stripped_argyre_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:stripped_argyre_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:stripped_argyre_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:argyre_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:argyre_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:argyre_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:argyre_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:stripped_coiler_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:stripped_coiler_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:stripped_coiler_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:stripped_coiler_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:coiler_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:coiler_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:coiler_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:coiler_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:calorian_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:large_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:calorian_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:cargo_plane",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:calorian_log"
+          }
+        }
+      },
+      {
+        "item": "simpleplanes:helicopter",
+        "components": {
+          "simpleplanes:entity_tag": {
+            "material": "northstar:calorian_log"
+          }
+        }
+      }
+    ],
+    "order": []
+  }
+]

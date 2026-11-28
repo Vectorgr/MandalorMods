@@ -1,0 +1,25 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mtrlite:escalators_and_fences"
+    ],
+    "icon": "mtrlite:escalator",
+    "remove_items": [],
+    "add_items": [
+      "mtrlite:escalator",
+      "mtrlite:brush",
+      "mtrlite:glass_fence_cio",
+      "mtrlite:glass_fence_ckt",
+      "mtrlite:glass_fence_heo",
+      "mtrlite:glass_fence_mos",
+      "mtrlite:glass_fence_plain",
+      "mtrlite:glass_fence_shm",
+      "mtrlite:glass_fence_stained",
+      "mtrlite:glass_fence_stw",
+      "mtrlite:glass_fence_tsh",
+      "mtrlite:glass_fence_wks"
+    ],
+    "order": []
+  }
+]

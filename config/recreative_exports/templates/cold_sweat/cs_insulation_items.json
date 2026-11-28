@@ -1,0 +1,36 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "cold_sweat:cs_insulation_items"
+    ],
+    "icon": "cold_sweat:chameleon_molt",
+    "remove_items": [],
+    "add_items": [
+      "cold_sweat:goat_fur",
+      "minecraft:white_wool",
+      "minecraft:leather",
+      "cold_sweat:hoglin_hide",
+      "minecraft:rabbit_hide",
+      "cold_sweat:chameleon_molt",
+      "cold_sweat:chameleon_helmet",
+      "cold_sweat:chameleon_chestplate",
+      "cold_sweat:chameleon_leggings",
+      "cold_sweat:chameleon_boots",
+      "cold_sweat:goat_fur_helmet",
+      "cold_sweat:goat_fur_chestplate",
+      "cold_sweat:goat_fur_leggings",
+      "cold_sweat:goat_fur_boots",
+      "cold_sweat:hoglin_helmet",
+      "cold_sweat:hoglin_chestplate",
+      "cold_sweat:hoglin_leggings",
+      "cold_sweat:hoglin_boots",
+      "minecraft:leather_helmet",
+      "minecraft:leather_chestplate",
+      "minecraft:leather_leggings",
+      "minecraft:leather_boots",
+      "create:netherite_backtank"
+    ],
+    "order": []
+  }
+]

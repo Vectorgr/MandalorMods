@@ -1,0 +1,17 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:pwic_ovd"
+    ],
+    "icon": "mts:pwic_ovd.t72b3m18_green",
+    "remove_items": [],
+    "add_items": [
+      "mts:pwic_ovd.t72b3m18_green",
+      "mts:pwic_ovd.t72b_green",
+      "mts:pwic_ovd.t72ba_green",
+      "mts:pwic_ovd.t72m_green"
+    ],
+    "order": []
+  }
+]

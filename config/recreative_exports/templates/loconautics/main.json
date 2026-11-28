@@ -1,0 +1,43 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "loconautics:main"
+    ],
+    "icon": "loconautics:red_analog_controller",
+    "remove_items": [],
+    "add_items": [
+      "loconautics:red_analog_controller",
+      "loconautics:bearing_axle",
+      "loconautics:transmission",
+      "loconautics:locomotive_gauge",
+      "loconautics:locomotive_valve",
+      "loconautics:gauge_button",
+      "loconautics:gauge_lever",
+      "loconautics:gauge_switch",
+      "loconautics:red_dashboard",
+      "create:track_station",
+      "create:track_signal",
+      "create:track_observer",
+      "create:red_postbox",
+      "create:track",
+      "create:railway_casing",
+      "create:schedule",
+      "loconautics:turntable_bearing",
+      "simulated:rope_connector",
+      "loconautics:steel_cable",
+      "loconautics:copycat_headstock",
+      "loconautics:knuckle",
+      "loconautics:red_buffer",
+      "loconautics:hose_winch",
+      "loconautics:hose_nozzle",
+      "loconautics:hose_connector",
+      "loconautics:hose",
+      "loconautics:fluid_hatch_gray",
+      "loconautics:red_conductors_hat",
+      "loconautics:red_conductors_goggles",
+      "loconautics:creative_train_relocator"
+    ],
+    "order": []
+  }
+]

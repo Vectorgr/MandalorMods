@@ -1,0 +1,28 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:amx10p"
+    ],
+    "icon": "mts:amx10p.amx10p_camo",
+    "remove_items": [],
+    "add_items": [
+      "mts:amx10p.amx10p_brown",
+      "mts:amx10p.amx10p_camo",
+      "mts:amx10p.amx10p_desert",
+      "mts:amx10p.amx10p_desert_bicolour",
+      "mts:amx10p.amx10p_forad",
+      "mts:amx10p.amx10p_olive",
+      "mts:amx10p.amx10p_un",
+      "mts:amx10p.amx10p_engine",
+      "mts:amx10p.amx10p_float",
+      "mts:amx10p.amx10p_propeller",
+      "mts:amx10p.amx10p_track",
+      "mts:amx10p.amx10p_turret",
+      "mts:amx10p.amx10p_turret_hot",
+      "mts:amx10p.bullet20mm",
+      "mts:amx10p.hot_missile"
+    ],
+    "order": []
+  }
+]

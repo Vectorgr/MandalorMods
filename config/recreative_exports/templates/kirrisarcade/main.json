@@ -1,0 +1,37 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "kirrisarcade:main"
+    ],
+    "icon": "kirrisarcade:cabinet_phantom_raid",
+    "remove_items": [],
+    "add_items": [
+      "kirrisarcade:cabinet_cave_chase",
+      "kirrisarcade:cabinet_deep_dig",
+      "kirrisarcade:cabinet_phantom_raid",
+      "kirrisarcade:cabinet_ender_serpent",
+      "kirrisarcade:cabinet_brick_blast",
+      "kirrisarcade:cabinet_rail_rush",
+      "kirrisarcade:arcade_token",
+      "kirrisarcade:arcade_ticket",
+      "kirrisarcade:prize_counter",
+      "kirrisarcade:plush_creeper",
+      "kirrisarcade:plush_phantom",
+      "kirrisarcade:plush_serpent",
+      "kirrisarcade:plush_slime",
+      "kirrisarcade:plush_miner",
+      "kirrisarcade:plush_pig",
+      "kirrisarcade:giant_plush_creeper",
+      "kirrisarcade:giant_plush_slime",
+      "kirrisarcade:trophy_bronze",
+      "kirrisarcade:trophy_silver",
+      "kirrisarcade:trophy_gold",
+      "kirrisarcade:mini_arcade",
+      "kirrisarcade:arcade_neon_sign",
+      "kirrisarcade:arcade_carpet_cosmic",
+      "kirrisarcade:arcade_carpet_neon"
+    ],
+    "order": []
+  }
+]

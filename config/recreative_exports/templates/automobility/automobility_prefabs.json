@@ -1,0 +1,397 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "automobility:automobility_prefabs"
+    ],
+    "icon": "automobility:automobile",
+    "remove_items": [],
+    "add_items": [
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:wooden_motorcar",
+            "frame": "automobility:wooden_motorcar",
+            "wheels": "automobility:carriage",
+            "engine": "automobility:stone"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.wooden_motorcar\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:copper_motorcar",
+            "frame": "automobility:copper_motorcar",
+            "wheels": "automobility:plated",
+            "engine": "automobility:copper"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.copper_motorcar\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:steel_motorcar",
+            "frame": "automobility:steel_motorcar",
+            "wheels": "automobility:street",
+            "engine": "automobility:iron"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.steel_motorcar\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:golden_motorcar",
+            "frame": "automobility:golden_motorcar",
+            "wheels": "automobility:gilded",
+            "engine": "automobility:gold"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.golden_motorcar\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:bejeweled_motorcar",
+            "frame": "automobility:bejeweled_motorcar",
+            "wheels": "automobility:bejeweled",
+            "engine": "automobility:diamond"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.bejeweled_motorcar\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:standard_white",
+            "frame": "automobility:standard_white",
+            "wheels": "automobility:standard",
+            "engine": "automobility:iron"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.standard_white\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:standard_orange",
+            "frame": "automobility:standard_orange",
+            "wheels": "automobility:standard",
+            "engine": "automobility:iron"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.standard_orange\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:standard_magenta",
+            "frame": "automobility:standard_magenta",
+            "wheels": "automobility:standard",
+            "engine": "automobility:iron"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.standard_magenta\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:standard_light_blue",
+            "frame": "automobility:standard_light_blue",
+            "wheels": "automobility:standard",
+            "engine": "automobility:iron"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.standard_light_blue\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:standard_yellow",
+            "frame": "automobility:standard_yellow",
+            "wheels": "automobility:standard",
+            "engine": "automobility:iron"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.standard_yellow\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:standard_lime",
+            "frame": "automobility:standard_lime",
+            "wheels": "automobility:standard",
+            "engine": "automobility:iron"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.standard_lime\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:standard_pink",
+            "frame": "automobility:standard_pink",
+            "wheels": "automobility:standard",
+            "engine": "automobility:iron"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.standard_pink\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:standard_gray",
+            "frame": "automobility:standard_gray",
+            "wheels": "automobility:standard",
+            "engine": "automobility:iron"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.standard_gray\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:standard_light_gray",
+            "frame": "automobility:standard_light_gray",
+            "wheels": "automobility:standard",
+            "engine": "automobility:iron"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.standard_light_gray\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:standard_cyan",
+            "frame": "automobility:standard_cyan",
+            "wheels": "automobility:standard",
+            "engine": "automobility:iron"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.standard_cyan\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:standard_purple",
+            "frame": "automobility:standard_purple",
+            "wheels": "automobility:standard",
+            "engine": "automobility:iron"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.standard_purple\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:standard_blue",
+            "frame": "automobility:standard_blue",
+            "wheels": "automobility:standard",
+            "engine": "automobility:iron"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.standard_blue\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:standard_brown",
+            "frame": "automobility:standard_brown",
+            "wheels": "automobility:standard",
+            "engine": "automobility:iron"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.standard_brown\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:standard_green",
+            "frame": "automobility:standard_green",
+            "wheels": "automobility:standard",
+            "engine": "automobility:iron"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.standard_green\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:standard_red",
+            "frame": "automobility:standard_red",
+            "wheels": "automobility:standard",
+            "engine": "automobility:iron"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.standard_red\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:standard_black",
+            "frame": "automobility:standard_black",
+            "wheels": "automobility:standard",
+            "engine": "automobility:iron"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.standard_black\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:amethyst_rickshaw",
+            "frame": "automobility:amethyst_rickshaw",
+            "wheels": "automobility:bejeweled",
+            "engine": "automobility:stone"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.amethyst_rickshaw\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:quartz_rickshaw",
+            "frame": "automobility:quartz_rickshaw",
+            "wheels": "automobility:gilded",
+            "engine": "automobility:gold"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.quartz_rickshaw\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:prismarine_rickshaw",
+            "frame": "automobility:prismarine_rickshaw",
+            "wheels": "automobility:plated",
+            "engine": "automobility:copper"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.prismarine_rickshaw\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:echo_rickshaw",
+            "frame": "automobility:echo_rickshaw",
+            "wheels": "automobility:street",
+            "engine": "automobility:diamond"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.echo_rickshaw\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:red_tractor",
+            "frame": "automobility:red_tractor",
+            "wheels": "automobility:tractor",
+            "engine": "automobility:copper"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.red_tractor\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:yellow_tractor",
+            "frame": "automobility:yellow_tractor",
+            "wheels": "automobility:tractor",
+            "engine": "automobility:copper"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.yellow_tractor\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:green_tractor",
+            "frame": "automobility:green_tractor",
+            "wheels": "automobility:tractor",
+            "engine": "automobility:copper"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.green_tractor\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:blue_tractor",
+            "frame": "automobility:blue_tractor",
+            "wheels": "automobility:tractor",
+            "engine": "automobility:copper"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.blue_tractor\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:shopping_cart",
+            "frame": "automobility:shopping_cart",
+            "wheels": "automobility:steel",
+            "engine": "automobility:stone"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.shopping_cart\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:c_arr",
+            "frame": "automobility:c_arr",
+            "wheels": "automobility:off_road",
+            "engine": "automobility:diamond"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.c_arr\"}"
+        }
+      },
+      {
+        "item": "automobility:automobile",
+        "components": {
+          "automobility:automobile_data": {
+            "prefab_id": "automobility:pineapple",
+            "frame": "automobility:pineapple",
+            "wheels": "automobility:tractor",
+            "engine": "automobility:gold"
+          },
+          "minecraft:item_name": "{\"translate\":\"prefab.automobility.pineapple\"}"
+        }
+      }
+    ],
+    "order": []
+  }
+]

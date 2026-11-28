@@ -1,0 +1,35 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "nenus_pop_plushies:pop_plushies_tab"
+    ],
+    "icon": "nenus_pop_plushies:string_roll",
+    "remove_items": [],
+    "add_items": [
+      "nenus_pop_plushies:sewing_needle",
+      "nenus_pop_plushies:string_roll",
+      "nenus_pop_plushies:green_patch",
+      "nenus_pop_plushies:lime_patch",
+      "nenus_pop_plushies:cyan_patch",
+      "nenus_pop_plushies:light_blue_patch",
+      "nenus_pop_plushies:blue_patch",
+      "nenus_pop_plushies:purple_patch",
+      "nenus_pop_plushies:magenta_patch",
+      "nenus_pop_plushies:pink_patch",
+      "nenus_pop_plushies:yellow_patch",
+      "nenus_pop_plushies:orange_patch",
+      "nenus_pop_plushies:red_patch",
+      "nenus_pop_plushies:brown_patch",
+      "nenus_pop_plushies:black_patch",
+      "nenus_pop_plushies:gray_patch",
+      "nenus_pop_plushies:light_gray_patch",
+      "nenus_pop_plushies:white_patch",
+      "nenus_pop_plushies:plush_filler",
+      "nenus_pop_plushies:compact_plush_filler",
+      "nenus_pop_plushies:high_quality_plush_filler",
+      "nenus_pop_plushies:special_plush_filler"
+    ],
+    "order": []
+  }
+]

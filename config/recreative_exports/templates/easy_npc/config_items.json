@@ -1,0 +1,37 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "easy_npc:config_items"
+    ],
+    "icon": "easy_npc:move_easy_npc",
+    "remove_items": [],
+    "add_items": [
+      "easy_npc:easy_npc_preset_empty",
+      "easy_npc:easy_npc_preset",
+      "easy_npc:boss_spawner",
+      "easy_npc:default_spawner",
+      "easy_npc:group_spawner",
+      "easy_npc:single_spawner",
+      "easy_npc:world_spawner",
+      "easy_npc:move_easy_npc",
+      {
+        "item": "easy_npc:custom_data_test",
+        "components": {
+          "easy_npc:test_item_data": {
+            "quote": "This is a test quote to verify custom data!",
+            "numberValue": 42,
+            "powerLevel": 9001,
+            "usageCounter": 0
+          }
+        }
+      },
+      "easy_npc:npc_coin",
+      "easy_npc:npc_key",
+      "easy_npc:npc_red_token",
+      "easy_npc_config_ui:easy_npc_wand",
+      "easy_npc_config_ui:preset_browser"
+    ],
+    "order": []
+  }
+]

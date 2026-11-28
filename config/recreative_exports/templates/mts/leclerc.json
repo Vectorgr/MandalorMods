@@ -1,0 +1,26 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:leclerc"
+    ],
+    "icon": "mts:leclerc.leclerc_camo",
+    "remove_items": [],
+    "add_items": [
+      "mts:leclerc.leclerc_brown",
+      "mts:leclerc.leclerc_camo",
+      "mts:leclerc.leclerc_desert",
+      "mts:leclerc.leclerc_desert_bicolour",
+      "mts:leclerc.leclerc_olive",
+      "mts:leclerc.leclerc_snow",
+      "mts:leclerc.leclerc_un",
+      "mts:leclerc.leclerc_autoloader",
+      "mts:leclerc.leclerc_engine",
+      "mts:leclerc.leclerc_track",
+      "mts:leclerc.leclerc_turret",
+      "mts:leclerc.120mm_ap",
+      "mts:leclerc.120mm_he"
+    ],
+    "order": []
+  }
+]

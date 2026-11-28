@@ -1,0 +1,52 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "herbalbrews:herbalbrews"
+    ],
+    "icon": "herbalbrews:tea_kettle",
+    "remove_items": [],
+    "add_items": [
+      "herbalbrews:stove",
+      "herbalbrews:tea_leaf_crate",
+      "herbalbrews:green_tea_leaf_block",
+      "herbalbrews:dried_green_tea_leaf_block",
+      "herbalbrews:black_tea_leaf_block",
+      "herbalbrews:mixed_tea_leaf_block",
+      "herbalbrews:oolong_tea_leaf_block",
+      "herbalbrews:witch_hat",
+      "herbalbrews:top_hat",
+      "herbalbrews:wild_coffee_plant",
+      "herbalbrews:wild_yerba_mate_plant",
+      "herbalbrews:wild_rooibos_plant",
+      "herbalbrews:hibiscus",
+      "herbalbrews:lavender",
+      "herbalbrews:tea_blossom",
+      "herbalbrews:green_tea_leaf",
+      "herbalbrews:yerba_mate_leaf",
+      "herbalbrews:rooibos_leaf",
+      "herbalbrews:coffee_beans",
+      "herbalbrews:dried_green_tea",
+      "herbalbrews:dried_black_tea",
+      "herbalbrews:dried_oolong_tea",
+      "herbalbrews:lavender_blossom",
+      "herbalbrews:tea_kettle",
+      "herbalbrews:copper_tea_kettle",
+      "herbalbrews:cauldron",
+      "herbalbrews:jug",
+      "herbalbrews:green_tea",
+      "herbalbrews:black_tea",
+      "herbalbrews:hibiscus_tea",
+      "herbalbrews:lavender_tea",
+      "herbalbrews:coffee",
+      "herbalbrews:milk_coffee",
+      "herbalbrews:rooibos_tea",
+      "herbalbrews:oolong_tea",
+      "herbalbrews:yerba_mate_tea",
+      "herbalbrews:flask",
+      "herbalbrews:herbal_infusion",
+      "herbalbrews:herbalbrews_banner"
+    ],
+    "order": []
+  }
+]

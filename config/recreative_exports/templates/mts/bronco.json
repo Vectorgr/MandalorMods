@@ -1,0 +1,35 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mts:bronco"
+    ],
+    "icon": "mts:bronco.bronco_olive",
+    "remove_items": [],
+    "add_items": [
+      "mts:bronco.bronco_desert",
+      "mts:bronco.bronco_fire",
+      "mts:bronco.bronco_grey",
+      "mts:bronco.bronco_jungle",
+      "mts:bronco.bronco_olive",
+      "mts:bronco.bronco_orange",
+      "mts:bronco.bronco_shark",
+      "mts:bronco.bronco_white_wing",
+      "mts:bronco.bronco_aim9",
+      "mts:bronco.bronco_bomb",
+      "mts:bronco.bronco_engine",
+      "mts:bronco.bronco_hardpoints",
+      "mts:bronco.bronco_propeller",
+      "mts:bronco.bronco_recon_camera",
+      "mts:bronco.bronco_rocket_small",
+      "mts:bronco.bronco_tank",
+      "mts:bronco.bronco_turret",
+      "mts:bronco.bronco_wheel",
+      "mts:bronco.bronco_zuni_pod",
+      "mts:bronco.aim9",
+      "mts:bronco.bombmk81",
+      "mts:bronco.bulletzuni"
+    ],
+    "order": []
+  }
+]

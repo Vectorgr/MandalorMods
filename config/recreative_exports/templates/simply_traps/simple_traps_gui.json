@@ -1,0 +1,20 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "simply_traps:simple_traps_gui"
+    ],
+    "icon": "simply_traps:spike_trap",
+    "remove_items": [],
+    "add_items": [
+      "simply_traps:stake_wall",
+      "simply_traps:stake",
+      "simply_traps:spike_trap",
+      "simply_traps:slime_trap",
+      "simply_traps:circular_barbed_wire_ivy",
+      "simply_traps:circular_barbed_wire_iron",
+      "simply_traps:grass_trap"
+    ],
+    "order": []
+  }
+]

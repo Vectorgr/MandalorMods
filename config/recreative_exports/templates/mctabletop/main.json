@@ -1,0 +1,49 @@
+[
+  {
+    "action": "modify_tab",
+    "tab": [
+      "mctabletop:main"
+    ],
+    "icon": "mctabletop:small_game_table",
+    "remove_items": [],
+    "add_items": [
+      "mctabletop:game_chair",
+      "mctabletop:large_game_table",
+      "mctabletop:small_game_table",
+      "mctabletop:chess_board",
+      "mctabletop:checkers_board",
+      "mctabletop:reversi_board",
+      "mctabletop:connect_four_board",
+      "mctabletop:go_board",
+      "mctabletop:go_13_board",
+      "mctabletop:go_19_board",
+      "mctabletop:morris_board",
+      "mctabletop:mancala_board",
+      "mctabletop:backgammon_board",
+      "mctabletop:crazy_eights_board",
+      "mctabletop:go_fish_board",
+      "mctabletop:hearts_board",
+      "mctabletop:dominoes_board",
+      "mctabletop:ludo_board",
+      "mctabletop:gin_rummy_board",
+      "mctabletop:cribbage_board",
+      "mctabletop:spades_board",
+      "mctabletop:gomoku_board",
+      "mctabletop:sea_battle_board",
+      "mctabletop:farkle_board",
+      "mctabletop:klondike_board",
+      "mctabletop:shogi_board",
+      "mctabletop:dots_boxes_board",
+      "mctabletop:poker_board",
+      "mctabletop:blackjack_board",
+      "mctabletop:yahtzee_board",
+      "mctabletop:spider_board",
+      "mctabletop:chinese_checkers_board",
+      "mctabletop:president_board",
+      "mctabletop:mahjong_board",
+      "mctabletop:carrom_board",
+      "mctabletop:truco_board"
+    ],
+    "order": []
+  }
+]
